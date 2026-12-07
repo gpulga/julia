@@ -34,7 +34,7 @@
   <link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="fonts/crimson-text-600-latin.woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  <link rel="preload" as="image" href="img/physio-dog-home-session.webp">
+  <link rel="preload" as="image" href="img/physio-home-visit-greeting.webp">
 
   <script type="application/ld+json">
   {
@@ -264,6 +264,14 @@
       },
       {
         "@type": "Question",
+        "name": "Quanto custa a fisioterapia veterinária?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O valor depende do caso e do plano definido na avaliação. Envie uma mensagem pelo WhatsApp e informo os valores."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Como saber se meu pet precisa de fisioterapia?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -317,14 +325,6 @@
           "@type": "Answer",
           "text": "Médica veterinária formada pela UniBrasil em 2023, com especialização em Fisioterapia Veterinária pela Fisiocare. Registro no CRMV/SC sob o número 12253."
         }
-      },
-      {
-        "@type": "Question",
-        "name": "Quanto custa a fisioterapia veterinária?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "O valor depende do caso e do plano definido na avaliação. Me chame no WhatsApp que eu passo os valores."
-        }
       }
     ]
   }
@@ -352,6 +352,7 @@
   <symbol id="i-clipboard-text" viewBox="0 0 256 256"><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></symbol>
   <symbol id="i-lightning" viewBox="0 0 256 256"><path d="M215.79,118.17a8,8,0,0,0-5-5.66L153.18,90.9l14.66-73.33a8,8,0,0,0-13.69-7l-112,120a8,8,0,0,0,3,13l57.63,21.61L88.16,238.43a8,8,0,0,0,13.69,7l112-120A8,8,0,0,0,215.79,118.17ZM109.37,214l10.47-52.38a8,8,0,0,0-5-9.06L62,132.71l84.62-90.66L136.16,94.43a8,8,0,0,0,5,9.06l52.8,19.8Z"/></symbol>
   <symbol id="i-barbell" viewBox="0 0 256 256"><path d="M248,120h-8V88a16,16,0,0,0-16-16H208V64a16,16,0,0,0-16-16H168a16,16,0,0,0-16,16v56H104V64A16,16,0,0,0,88,48H64A16,16,0,0,0,48,64v8H32A16,16,0,0,0,16,88v32H8a8,8,0,0,0,0,16h8v32a16,16,0,0,0,16,16H48v8a16,16,0,0,0,16,16H88a16,16,0,0,0,16-16V136h48v56a16,16,0,0,0,16,16h24a16,16,0,0,0,16-16v-8h16a16,16,0,0,0,16-16V136h8a8,8,0,0,0,0-16ZM32,168V88H48v80Zm56,24H64V64H88V192Zm104,0H168V64h24V175.82c0,.06,0,.12,0,.18s0,.12,0,.18V192Zm32-24H208V88h16Z"/></symbol>
+  <symbol id="i-dog" viewBox="0 0 256 256"><path d="M239.71,125l-16.42-88a16,16,0,0,0-19.61-12.58l-.31.09L150.85,40h-45.7L52.63,24.56l-.31-.09A16,16,0,0,0,32.71,37.05L16.29,125a15.77,15.77,0,0,0,9.12,17.52A16.26,16.26,0,0,0,32.12,144,15.48,15.48,0,0,0,40,141.84V184a40,40,0,0,0,40,40h96a40,40,0,0,0,40-40V141.85a15.5,15.5,0,0,0,7.87,2.16,16.31,16.31,0,0,0,6.72-1.47A15.77,15.77,0,0,0,239.71,125ZM32,128h0L48.43,40,90.5,52.37Zm144,80H136V195.31l13.66-13.65a8,8,0,0,0-11.32-11.32L128,180.69l-10.34-10.35a8,8,0,0,0-11.32,11.32L120,195.31V208H80a24,24,0,0,1-24-24V123.11L107.92,56h40.15L200,123.11V184A24,24,0,0,1,176,208Zm48-80L165.5,52.37,207.57,40,224,128ZM104,140a12,12,0,1,1-12-12A12,12,0,0,1,104,140Zm72,0a12,12,0,1,1-12-12A12,12,0,0,1,176,140Z"/></symbol>
 </svg>
 
 <header class="site-header">
@@ -381,12 +382,12 @@
 <main id="inicio">
 
   <section class="wrap hero">
-    <h1>Fisioterapia Veterinária e Reabilitação Animal<span class="hero__sub">Atendimento a domicílio – Florianópolis / Sul da Ilha</span></h1>
+    <h1>Fisioterapia Veterinária e Reabilitação Animal<span class="hero__sub">Atendimento a domicílio <span class="nowrap">– Florianópolis / Sul da Ilha</span></span></h1>
     <div class="split hero__body">
     <div class="hero__text">
       <p class="lead">Atendimento personalizado e acolhedor para cães e gatos, na sua casa. Sem transporte e sem sala de espera, o pet fica tranquilo, e cada exercício é pensado para o piso, as escadas e a rotina da família.<svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></p>
       <ul class="facts">
-        <li><svg class="icon" aria-hidden="true"><use href="#i-paw-print"/></svg>Cães e gatos de todas as idades</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-dog"/></svg>Cães e gatos de todas as idades</li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Campeche, Rio Tavares e região</li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-translate"/></svg>Português ou inglês</li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-identification-card"/></svg>CRMV/SC 12253</li>
@@ -421,8 +422,8 @@
     </div>
     <figure class="photo photo--hero">
       <a class="photo-rating" href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><strong>5,0</strong> no Google<span class="visually-hidden">: ver avaliações (abre em nova aba)</span></a>
-      <img src="img/cutout/physio-dog-home-session.webp" width="647" height="860" fetchpriority="high"
-           alt="Dra. Julia Gross, médica veterinária, em sessão de fisioterapia com um cão, na casa do tutor">
+      <img src="img/physio-home-visit-greeting.webp" width="1066" height="1334" fetchpriority="high"
+           alt="Dra. Julia Gross cumprimenta um cachorro na sala da casa do tutor, no início de um atendimento a domicílio">
     </figure>
     </div>
   </section>
@@ -471,44 +472,45 @@
           <li><svg class="icon" aria-hidden="true"><use href="#i-barbell"/></svg><div><strong>Materiais de cinesioterapia</strong><p>Materiais para os exercícios terapêuticos, também levados até você.</p></div></li>
         </ul>
       </div>
+      <div class="gallery">
+        <img src="img/physio-husky-exercise.webp" width="642" height="922" loading="lazy"
+             alt="Dra. Julia Gross conduz um exercício com um husky durante a sessão">
+        <img src="img/in-home-visit-chihuahua.webp" width="518" height="652" loading="lazy"
+             alt="Atendimento veterinário a domicílio: Dra. Julia Gross examina um cão pequeno na casa do tutor">
+        <img src="img/physio-cat-home-visit.webp" width="720" height="744" loading="lazy"
+             alt="Dra. Julia Gross com um gato no colo durante atendimento a domicílio">
+      </div>
+      <p class="gallery-note"><a href="https://www.instagram.com/juliagrossvet/" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"/></svg>Veja mais atendimentos no Instagram<span class="visually-hidden"> (abre em nova aba)</span></a></p>
       <div class="more">
         <p><strong>E muito mais!</strong> Agende uma consulta para conversarmos sobre o seu caso.</p>
         <a class="btn btn--whatsapp" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
       </div>
-      <div class="gallery">
-        <img src="img/cutout/veterinary-physiotherapy-labrador.webp" width="765" height="752" loading="lazy"
-             alt="Dra. Julia Gross, médica veterinária, examinando um labrador idoso durante atendimento de fisioterapia">
-        <img src="img/cutout/physio-cat-home-visit.webp" width="557" height="723" loading="lazy"
-             alt="Dra. Julia Gross com um gato no colo durante atendimento a domicílio">
-        <img src="img/cutout/physio-border-collie-puppy.webp" width="495" height="620" loading="lazy"
-             alt="Dra. Julia Gross segurando um filhote de border collie">
-      </div>
-      <p class="gallery-note"><a href="https://www.instagram.com/juliagrossvet/" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"/></svg>Veja mais atendimentos no Instagram<span class="visually-hidden"> (abre em nova aba)</span></a></p>
     </div>
   </section>
 
   <section id="como-funciona" class="section section--plum">
     <div class="wrap split split--reverse">
       <figure class="photo">
-        <img src="img/cutout/in-home-visit-chihuahua.webp" width="518" height="652" loading="lazy"
-             alt="Atendimento veterinário a domicílio: Dra. Julia Gross examina um cão pequeno na casa do tutor">
+        <img src="img/physio-home-visit-living-room.webp" width="640" height="784" loading="lazy"
+             alt="Dra. Julia Gross na sala de um tutor, com a bolsa de atendimento e o cachorro sentado ao lado">
       </figure>
       <div class="stack">
         <h2>Como funciona o atendimento em casa</h2>
         <p>Vou até você com todo o material necessário. Em casa, o pet fica mais tranquilo, o que faz diferença para idosos, pacientes em pós-operatório e gatos, e eu vejo de perto o lugar onde ele vive: o piso, as escadas, a cama, a rotina da família.</p>
         <ol class="steps" role="list">
-          <li><div><strong><a href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank">Conversa pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a></strong>Você me conta o histórico do pet e combinamos o melhor horário.</div></li>
+          <li><div><strong>Conversa pelo WhatsApp</strong>Você me conta o histórico do pet e combinamos o melhor horário.</div></li>
           <li><div><strong>Avaliação em casa</strong>Avalio dor, movimento, força e musculatura, e definimos juntos os objetivos do tratamento.</div></li>
           <li><div><strong>Plano de tratamento</strong>Indico a frequência das sessões e as técnicas certas para o caso.</div></li>
           <li><div><strong>Acompanhamento</strong>Registro a evolução, deixo exercícios para o dia a dia e, quando necessário, converso com o veterinário que acompanha o pet.</div></li>
         </ol>
+        <a class="btn btn--whatsapp steps__cta" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
       </div>
     </div>
     <div class="wrap">
       <aside class="promise">
         <h3>Cada caso é um caso.</h3>
         <div>
-          <p>Trato cada paciente como único, e o processo comigo é totalmente transparente. Quando você chega até mim, firmamos mais do que uma parceria profissional: o cuidado continua muito depois da última sessão e do fim do pacote. Pode contar comigo sempre. A minha porta está sempre aberta.</p>
+          <p>Cada paciente tem a sua história, o seu ritmo e o seu plano, e o processo comigo é totalmente transparente. Firmamos mais do que uma parceria profissional: o cuidado continua muito depois da última sessão. Pode contar comigo sempre, estou a uma mensagem de distância.</p>
           <span class="signature__name">Dra. Julia Gross</span>
         </div>
       </aside>
@@ -554,6 +556,12 @@
     <div class="wrap about">
       <div class="about__text">
         <h2>Sobre mim</h2>
+        <ul class="credentials" aria-label="Formação e experiência">
+          <li>Medicina Veterinária, UniBrasil (2023)</li>
+          <li>Especialização em Fisioterapia Veterinária, Fisiocare</li>
+          <li>CRMV/SC 12253</li>
+          <li>Estágio no Zoológico de Curitiba, Prefeitura de Piraquara, clínicas e plantões</li>
+        </ul>
         <h3>Trajetória</h3>
         <p>Sou a Julia, médica veterinária, natural de Curitiba. Cuidar de animais sempre foi a minha vocação: me formei em Medicina Veterinária pela UniBrasil em 2023 e me especializei em Fisioterapia Veterinária pela Fisiocare.</p>
         <p>Antes da fisioterapia, estagiei no Zoológico de Curitiba, com animais silvestres e exóticos, e trabalhei na Prefeitura de Piraquara, cuidando de animais em situação de vulnerabilidade. Também atuei em clínicas de Curitiba e da Grande Florianópolis, em clínica geral e em plantões. Foram muitos casos, e cada um deles me ensinou algo.</p>
@@ -566,11 +574,15 @@
           <span class="signature__name">Dra. Julia Gross</span>
           <span class="signature__title">Médica Veterinária, CRMV/SC 12253</span>
         </div>
-        <p class="referral">É veterinário(a) e quer encaminhar um caso? <a href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site.%20Sou%20veterin%C3%A1rio%28a%29%20e%20gostaria%20de%20encaminhar%20um%20caso." rel="noopener" target="_blank">Fale pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>.</p>
+        <div class="vets">
+          <h3>Para veterinários</h3>
+          <p>Recebo encaminhamentos de colegas e, quando necessário, converso com o veterinário que acompanha o pet.</p>
+          <a href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site.%20Sou%20veterin%C3%A1rio%28a%29%20e%20gostaria%20de%20encaminhar%20um%20caso." rel="noopener" target="_blank">Encaminhar um caso pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
+        </div>
       </div>
       <div class="about__photos">
+        <figure class="photo about__main"><img src="img/cutout/julia-gross-graduation.webp" width="427" height="384" loading="lazy" alt="Julia de beca na formatura, com um cachorro no colo"></figure>
         <figure class="photo about__run"><img src="img/cutout/julia-gross-running.webp" width="541" height="907" loading="lazy" alt="Julia em uma corrida de 5 km"></figure>
-        <figure class="photo about__tri"><img src="img/cutout/julia-gross-triathlon.webp" width="406" height="1049" loading="lazy" alt="Julia de roupa de neoprene antes de uma natação em águas abertas"></figure>
       </div>
     </div>
   </section>
@@ -593,7 +605,7 @@
         <li>Carianos</li>
         <li>Costeira do Pirajubaé</li>
       </ul>
-      <p class="area-note">Mora em outro bairro? <a href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site.%20Moro%20em%20outro%20bairro%20e%20gostaria%20de%20saber%20se%20h%C3%A1%20atendimento%3A" rel="noopener" target="_blank">Me chame no WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a> e vemos a possibilidade.</p>
+      <p class="area-note">Mora em outro bairro? <a href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site.%20Moro%20em%20outro%20bairro%20e%20gostaria%20de%20saber%20se%20h%C3%A1%20atendimento%3A" rel="noopener" target="_blank">Pergunte pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a> se há atendimento no seu bairro.</p>
     </div>
   </section>
 
@@ -608,6 +620,10 @@
         <details>
           <summary>O que é fisioterapia veterinária?<svg class="icon" aria-hidden="true"><use href="#i-caret-down"/></svg></summary>
           <p>É a área da medicina veterinária que usa exercícios terapêuticos, técnicas manuais e recursos físicos para aliviar a dor, recuperar o movimento e devolver qualidade de vida a cães e gatos. É indicada em problemas ortopédicos e neurológicos, no pós-operatório e no cuidado de pets idosos.</p>
+        </details>
+        <details>
+          <summary>Quanto custa a fisioterapia veterinária?<svg class="icon" aria-hidden="true"><use href="#i-caret-down"/></svg></summary>
+          <p>O valor depende do caso e do plano definido na avaliação. Envie uma mensagem pelo WhatsApp e informo os valores.</p>
         </details>
         <details>
           <summary>Como saber se meu pet precisa de fisioterapia?<svg class="icon" aria-hidden="true"><use href="#i-caret-down"/></svg></summary>
@@ -637,10 +653,6 @@
           <summary>Qual é a formação da Dra. Julia Gross?<svg class="icon" aria-hidden="true"><use href="#i-caret-down"/></svg></summary>
           <p>Médica veterinária formada pela UniBrasil em 2023, com especialização em Fisioterapia Veterinária pela Fisiocare. Registro no CRMV/SC sob o número 12253.</p>
         </details>
-        <details>
-          <summary>Quanto custa a fisioterapia veterinária?<svg class="icon" aria-hidden="true"><use href="#i-caret-down"/></svg></summary>
-          <p>O valor depende do caso e do plano definido na avaliação. Me chame no WhatsApp que eu passo os valores.</p>
-        </details>
       </div>
     </div>
   </section>
@@ -651,14 +663,13 @@
         <h2>Vamos conversar sobre o seu pet?</h2>
         <p>Me conte o que está acontecendo. Respondo pelo WhatsApp e combinamos a primeira avaliação na sua casa.</p>
         <div class="cta__action">
-          <a class="btn btn--whatsapp" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Chamar no WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
-          <a class="cta__phone" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank">WhatsApp (48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a>
-          <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank">Ver avaliações no Google<span class="visually-hidden"> (abre em nova aba)</span></a>
+          <a class="btn btn--whatsapp" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
+          <p class="cta__number">WhatsApp (48) 99210-6721</p>
         </div>
       </div>
       <figure class="photo cta__photo">
-        <img src="img/cutout/julia-gross-dogs-garden.webp" width="608" height="597" loading="lazy"
-             alt="Dra. Julia Gross rindo com três cães no gramado">
+        <img src="img/julia-gross-labrador-outdoors.webp" width="640" height="784" loading="lazy"
+             alt="Dra. Julia Gross sorrindo ao lado de um labrador preto, sentados na grama">
       </figure>
     </div>
   </section>
@@ -682,7 +693,7 @@
   </div>
 </footer>
 
-<button class="whatsapp-float" type="submit" form="agendar" aria-label="Conversar no WhatsApp (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp-fill"/></svg></button>
+<button class="whatsapp-float" type="submit" form="agendar" aria-label="Agendar pelo WhatsApp (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp-fill"/></svg></button>
 
 <script>
   // Language switch keeps the reader's place: maps the section in view to the other page's anchor.
@@ -714,7 +725,7 @@
     form.querySelectorAll("[data-enhanced]").forEach(function (el) { el.hidden = false; });
 
     function syncOther() { otherField.hidden = area.value !== "other"; }
-    area.addEventListener("change", syncOther);
+    area.addEventListener("change", function () { syncOther(); if (!otherField.hidden) other.focus(); });
     syncOther();
 
     // The fields have no name, so only "text" reaches wa.me.
@@ -723,7 +734,7 @@
       var petName = pet.value.trim();
       if (petName) lines.push(d.petLabel + ": " + petName);
       var where = area.value;
-      if (where === "other") where = other.value.trim() || area.options[area.selectedIndex].text;
+      if (where === "other") where = other.value.trim();
       if (where) lines.push(d.areaLabel + ": " + where);
       text.value = lines.join("\n");
     });
@@ -754,6 +765,28 @@
     track.addEventListener("scroll", sync, { passive: true });
     addEventListener("resize", sync);
     sync();
+  })();
+</script>
+<script>
+  // Desktop and strip nav: marks the link of the section in view.
+  (function () {
+    var links = document.querySelectorAll('.nav a[href^="#"]');
+    if (!links.length || !("IntersectionObserver" in window)) return;
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var a = byId[e.target.id];
+        if (!a) return;
+        if (e.isIntersecting) {
+          links.forEach(function (l) { l.removeAttribute("aria-current"); });
+          a.setAttribute("aria-current", "true");
+        } else if (a.getAttribute("aria-current")) {
+          a.removeAttribute("aria-current");
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
   })();
 </script>
 </body>

@@ -64,7 +64,7 @@ a { color: var(--plum); text-underline-offset: .22em; text-decoration-thickness:
 h1, h2, h3 { color: var(--plum); font-weight: 600; line-height: 1.15; margin: 0; text-wrap: balance; }
 /* Headings in Crimson Text, the serif of her signature; Inter carries everything else */
 h1, h2, h3 { font-family: var(--serif); letter-spacing: -.01em; }
-h1 { font-size: clamp(2.6rem, 6.2vw, 5rem); line-height: 1.02; letter-spacing: -.015em; }
+h1 { font-size: clamp(2.4rem, 4.8vw, 4rem); line-height: 1.02; letter-spacing: -.015em; }
 h2 { font-size: clamp(2.15rem, 4vw, 3.4rem); line-height: 1.05; }
 h3 { font-size: 1.5rem; line-height: 1.15; letter-spacing: 0; }
 p { margin: 0; text-wrap: pretty; }
@@ -111,6 +111,7 @@ p { margin: 0; text-wrap: pretty; }
   color: var(--lilac); text-decoration: none; font-size: .98rem; font-weight: 500; padding: var(--space-2) 0;
   text-underline-offset: 8px; text-decoration-thickness: 2px;
 }
+.nav a[aria-current="true"] { color: var(--white); text-decoration: underline; }
 .lang-switch { display: flex; border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px; padding: 3px; }
 .lang-switch a {
   position: relative;
@@ -135,28 +136,25 @@ p { margin: 0; text-wrap: pretty; }
 /* WhatsApp green on every button that books or opens WhatsApp; white text passes AA (5:1) */
 :root { --wa: #15803D; --wa-deep: #116B33; }
 .btn--whatsapp { background: var(--wa); border-color: var(--wa); color: var(--white); }
-.booking .btn--whatsapp { min-height: 56px; font-size: 1.05rem; font-weight: 700; box-shadow: 0 6px 18px rgba(21, 128, 61, .25); }
+.booking .btn--whatsapp { white-space: nowrap; min-height: 56px; font-size: 1.05rem; font-weight: 700; box-shadow: 0 6px 18px rgba(21, 128, 61, .25); }
 .booking .btn--whatsapp .icon { width: 26px; height: 26px; }
 
-/* Photos: Julia and the pets cut out of the background, set in a lilac leaf with an offset plum ring.
-   The cutout keeps its own proportions, so any edge where the original photo cropped the subject
-   lands on a straight side of the leaf. */
+/* Photos: full photos with soft corners. The lilac leaf with the offset plum ring is kept for two moments,
+   the hero and the cut-out photos in About. */
 :root { --leaf: 34% 18px 34% 18px / 26% 18px 26% 18px; }
 .photo { margin: 0; }
-.photo img {
-  display: block; width: 100%; height: auto;
-  background: var(--lilac); border-radius: var(--leaf);
-  outline: 2px solid var(--plum); outline-offset: 10px;
-}
+.photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; }
+.photo--hero img { border-radius: var(--leaf); outline: 2px solid var(--plum); outline-offset: 10px; object-position: 50% 30%; }
+.nowrap { white-space: nowrap; }
 
 /* Hero */
-.hero { padding-top: var(--space-8); padding-bottom: var(--space-9); }
-.hero h1 { max-width: 13em; margin-bottom: var(--space-7); }
+.hero { padding-top: var(--space-7); padding-bottom: var(--space-8); }
+.hero h1 { max-width: 15em; margin-bottom: var(--space-5); }
 .hero__sub { display: block; margin-top: var(--space-4); font-family: var(--sans); font-size: clamp(1.05rem, 1.7vw, 1.35rem); font-weight: 500; line-height: 1.4; letter-spacing: 0; color: var(--muted); }
 .hero__body { align-items: start; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
 .photo--hero { margin: 12px 12px 0 0; }
-.hero__text { display: flex; flex-direction: column; gap: var(--space-5); }
-.lead { font-size: 1.25rem; line-height: 1.55; max-width: 28em; }
+.hero__text { display: flex; flex-direction: column; gap: var(--space-4); }
+.lead { font-size: 1.15rem; line-height: 1.55; max-width: 30em; }
 .heart { width: 18px; height: 18px; fill: none; stroke: var(--plum); stroke-width: 2; vertical-align: -2px; margin-left: 6px; }
 
 .facts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
@@ -184,7 +182,7 @@ p { margin: 0; text-wrap: pretty; }
 .stars { display: inline-flex; gap: 2px; color: var(--star); }
 .stars svg { width: 18px; height: 18px; fill: currentColor; }
 .photo-rating {
-  position: absolute; left: var(--space-5); bottom: var(--space-5);
+  position: absolute; right: var(--space-5); top: var(--space-5);
   display: inline-flex; align-items: center; gap: var(--space-2);
   min-height: 48px; padding: 0 var(--space-4) 0 var(--space-3);
   background: var(--white); color: var(--ink); border-radius: 999px; text-decoration: none; font-weight: 600;
@@ -220,11 +218,8 @@ p { margin: 0; text-wrap: pretty; }
 .resources__list p { margin: 0; color: var(--muted); }
 
 /* Real photos, set inside one plum frame */
-.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-7); align-items: start; margin-top: var(--space-8); padding: 12px; }
-.gallery img {
-  width: 100%; aspect-ratio: 4 / 5; object-fit: contain; object-position: 50% 100%;
-  background: var(--lilac); border-radius: var(--leaf); outline: 2px solid var(--plum); outline-offset: 10px;
-}
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); align-items: start; margin-top: var(--space-8); }
+.gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; }
 .gallery img:nth-child(2) { margin-top: var(--space-8); }
 .gallery-note { margin-top: var(--space-4); }
 .gallery-note a { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 500; min-height: 44px; }
@@ -258,15 +253,19 @@ p { margin: 0; text-wrap: pretty; }
 .about__text h3 { margin-top: var(--space-7); }
 .about__text h2 + h3 { margin-top: var(--space-5); }
 .about__text p { max-width: 36em; }
-.about__jump {
-  float: left; width: min(30%, 180px); height: auto; margin: var(--space-2) var(--space-4) var(--space-2) 0;
-  shape-outside: url("../img/cutout/julia-gross-travel-shape.webp"); shape-image-threshold: .3; shape-margin: 6px;
-}
+.about__jump { float: left; width: min(26%, 160px); height: auto; margin: var(--space-1) var(--space-5) var(--space-2) 0; }
 .about .signature { clear: left; padding-top: var(--space-3); }
 .about__photos { position: sticky; top: 120px; display: flex; flex-direction: column; align-items: flex-end; padding: 12px 12px 0 0; }
-.about__run { width: 80%; }
-.about__tri { width: 42%; align-self: flex-start; margin-top: -58%; position: relative; }
-.about__tri img { box-shadow: 0 0 0 10px var(--white); }
+.about__photos img { aspect-ratio: auto; object-fit: fill; background: var(--lilac); border-radius: var(--leaf); outline: 2px solid var(--plum); outline-offset: 10px; }
+.about__main { width: 88%; }
+.about__run { width: 46%; align-self: flex-start; margin-top: -24%; position: relative; }
+.about__run img { box-shadow: 0 0 0 10px var(--white); }
+.credentials { list-style: none; margin: var(--space-5) 0 0; padding: 0; border-top: 1px solid var(--line); max-width: 36em; }
+.credentials li { padding: var(--space-3) 0; border-bottom: 1px solid var(--line); font-weight: 500; color: var(--ink); }
+.vets { margin-top: var(--space-7); padding: var(--space-5) var(--space-6); background: var(--lavender); border-radius: var(--radius); max-width: 36em; }
+.about__text .vets h3 { margin: 0 0 var(--space-2); }
+.vets p { margin-bottom: var(--space-2); }
+.vets a { font-weight: 600; }
 
 /* Sign-off in the About section */
 .sign-off { margin-top: var(--space-3); }
@@ -334,10 +333,13 @@ p { margin: 0; text-wrap: pretty; }
 .section--plum .photo img { outline-color: var(--lilac); }
 .section--plum :focus-visible { outline-color: var(--white); }
 
+.steps__cta { margin-top: var(--space-5); }
+.more p { max-width: none; }
+
 /* Promise card at the end of How it works */
 .promise {
-  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-7); align-items: center;
-  margin-top: var(--space-9); padding: var(--space-8) var(--space-8);
+  display: grid; gap: var(--space-4); max-width: 52rem; margin-inline: auto;
+  margin-top: var(--space-9); padding: var(--space-7) var(--space-8);
   background: var(--lilac); color: var(--ink); border-radius: 120px 18px 120px 18px;
   outline: 2px solid var(--lilac); outline-offset: 10px;
 }
@@ -353,12 +355,11 @@ p { margin: 0; text-wrap: pretty; }
 }
 .cta .wrap { position: relative; }
 .cta .split { align-items: center; }
-.cta__photo img { outline-color: var(--lilac); }
+.cta__number { font-size: .95rem; }
 .cta h2 { color: var(--white); }
 .cta p { color: var(--lilac); font-size: 1.1rem; }
 .cta__action { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); margin-top: var(--space-4); }
-.cta__phone { font-size: 1.15rem; font-weight: 600; color: var(--white); text-decoration: none; }
-.cta a:not(.btn):not(.cta__phone) { color: var(--white); }
+.cta a:not(.btn) { color: var(--white); }
 .cta :focus-visible { outline-color: var(--white); }
 
 /* Footer */
@@ -399,28 +400,43 @@ p { margin: 0; text-wrap: pretty; }
   .social a:hover { background: rgba(255, 255, 255, .12); }
 }
 @media (max-width: 960px) {
-  .nav { display: none; }
+  .site-header__inner { flex-wrap: wrap; row-gap: 0; padding-bottom: 0; }
+  .nav {
+    order: 10; flex-basis: 100%; margin: var(--space-3) calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter);
+    gap: var(--space-5); overflow-x: auto; scrollbar-width: none; border-top: 1px solid rgba(255, 255, 255, .14);
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
+  .nav a { white-space: nowrap; padding: 12px 0; font-size: .92rem; }
   .lang-switch { margin-left: auto; }
   .split { gap: var(--space-6); }
   .section-head, .faq-layout { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
   .hero { padding-top: var(--space-6); }
   .hero h1 { margin-bottom: var(--space-5); }
   .facts, .booking, .resources__list { grid-template-columns: minmax(0, 1fr); }
+  .booking .btn--whatsapp { padding: 0 var(--space-4); }
   .faq-layout .stack { position: static; }
   .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .about { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); }
   .about__photos { position: static; width: min(86%, 400px); margin: 0 auto; }
-  .promise { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); padding: var(--space-7) var(--space-6); border-radius: 72px 18px 72px 18px; }
+  .promise { padding: var(--space-7) var(--space-6); border-radius: 72px 18px 72px 18px; }
 }
 @media (max-width: 700px) {
   .split { grid-template-columns: minmax(0, 1fr); }
   .hero .photo, .split--reverse .photo { order: -1; }
-  .hero .photo img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 0; }
+  .hero .photo img { aspect-ratio: 1 / 1; object-position: 50% 0; }
 }
 @media (max-width: 600px) {
   body { font-size: 16px; }
   h1 { font-size: 2.2rem; }
-  .photo-rating { left: var(--space-4); bottom: var(--space-4); }
+  html { scroll-padding-top: 16px; }
+  .site-header { position: static; }
+  .site-header .signature__name { font-size: 1.2rem; white-space: nowrap; }
+  .site-header .signature__title { display: none; }
+  .photo-rating { top: auto; right: auto; left: var(--space-4); bottom: var(--space-4); }
+  .promise { outline-offset: 6px; }
+  .photo--hero { margin: 8px 8px 0; }
+  .photo--hero img { outline-offset: 6px; }
   .testimonials__track { grid-auto-columns: 84%; }
   .lead { font-size: 1.125rem; }
   :root { --gutter: 20px; }
@@ -430,8 +446,12 @@ p { margin: 0; text-wrap: pretty; }
   .conditions { grid-template-columns: minmax(0, 1fr); }
   .condition:nth-child(odd), .condition:nth-child(even) { padding-left: 0; padding-right: 0; border-right: 0; }
   .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-7); }
-  .gallery img:first-child { grid-column: 1 / -1; aspect-ratio: auto; }
+  .gallery {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; gap: var(--space-3);
+    margin: var(--space-7) calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter); overflow-x: auto; scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter); scrollbar-width: none;
+  }
+  .gallery img { scroll-snap-align: start; }
   .gallery img:nth-child(2) { margin-top: 0; }
   .about__jump { width: 36%; }
   .brand img { height: 36px; }
