@@ -365,7 +365,7 @@
       </span>
     </a>
     <nav class="nav" aria-label="Seções">
-      <a href="#atendimentos">Serviços</a>
+      <a href="#servicos">Serviços</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#sobre">Sobre</a>
       <a href="#regiao">Região</a>
@@ -434,7 +434,8 @@
     </div>
   </section>
 
-  <section id="atendimentos" class="section section--white">
+  <div id="atendimentos" class="anchor-alias" aria-hidden="true"></div>
+  <section id="servicos" class="section section--white">
     <div class="wrap">
       <div class="section-head">
         <h2>Serviços que ofereço</h2>
@@ -703,7 +704,7 @@
 <script>
   // Language switch keeps the reader's place: maps the section in view to the other page's anchor.
   (function () {
-    var map = {"atendimentos": "conditions", "como-funciona": "how-it-works", "sobre": "about", "regiao": "area", "duvidas": "faq", "contato": "contact", "avaliacoes": "reviews"};
+    var map = {"servicos": "services", "como-funciona": "how-it-works", "sobre": "about", "regiao": "area", "duvidas": "faq", "contato": "contact", "avaliacoes": "reviews"};
     var other = document.querySelector('.lang-switch a:not([aria-current])');
     if (!other) return;
     other.addEventListener("click", function () {
@@ -902,6 +903,17 @@
   })();
 </script>
 <script>
+  // Menu jumps clear the sticky header at any width (it wraps to two rows on tablets).
+  (function () {
+    var header = document.querySelector(".site-header");
+    if (!header) return;
+    function pad() {
+      var sticky = getComputedStyle(header).position === "sticky";
+      document.documentElement.style.scrollPaddingTop = sticky ? header.offsetHeight + 8 + "px" : "";
+    }
+    pad();
+    window.addEventListener("resize", pad);
+  })();
   // Desktop and strip nav: marks the link of the section in view.
   (function () {
     var links = document.querySelectorAll('.nav a[href^="#"]');
