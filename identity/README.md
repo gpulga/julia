@@ -60,6 +60,7 @@ Purpose comes before the name: the service is read first, and the name closes th
 
 - **Inter** for all body text: SemiBold for headings and region, Medium for cards and the pill, Regular for subtitles, Bold for the phone number.
 - **Crimson Text** for the footer signature only: Bold for "Dra. Julia Gross", SemiBold Italic for "Médica Veterinária · CRMV".
+- **Name in English:** the signature stays "Dra. Julia Gross" (it is the brand); English running text, titles and alt text say "Dr. Julia Gross".
 - **Font Awesome** (Regular) for the outline heart.
 
 ### Elements
