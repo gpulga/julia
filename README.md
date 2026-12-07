@@ -1,6 +1,6 @@
 # Dra. Julia Gross · Veterinary Physiotherapy
 
-I made this website for my fiancée, who works as a veterinary physiotherapist doing in-home rehab for dogs and cats in Florianópolis, Brazil. The site is in Portuguese and built for local search.
+I made this website for my fiancée, who works as a veterinary physiotherapist doing in-home rehab for dogs and cats in Florianópolis, Brazil. The site is in Portuguese and English, built for local search.
 
 **Live:** https://gpulga.github.io/julia/
 
