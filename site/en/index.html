@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,700;1,600&family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../css/style.css">
-  <link rel="preload" as="image" href="../img/veterinary-physiotherapy-labrador.webp">
+  <link rel="preload" as="image" href="../img/physio-dog-home-session.webp">
 
   <script type="application/ld+json">
   {
@@ -343,7 +343,7 @@
     <h1>In-home veterinary physiotherapy in Florianópolis</h1>
     <div class="split hero__body">
     <div class="hero__text">
-      <p class="lead">Rehabilitation for dogs and cats, personalized and caring, in your home in the south of the island.<svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></p>
+      <p class="lead">Rehabilitation for dogs and cats, personalized and caring, in your home in the south of the island. No car ride and no waiting room, with exercises built around your floors, your stairs and your pet's routine.<svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></p>
       <ul class="facts">
         <li><svg class="icon" aria-hidden="true"><use href="#i-house-line"/></svg>Home visits</li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Sul da Ilha</li>
@@ -353,10 +353,10 @@
       <form id="book" class="booking" action="https://wa.me/5548992106721" method="get" target="_blank"
             data-greeting="Hi Dr. Julia! I found your website and would like to book an assessment." data-pet-label="Pet" data-area-label="Neighborhood">
         <input type="hidden" name="text" value="Hi Dr. Julia! I found your website and would like to book an assessment.">
-        <label data-enhanced hidden>Pet's name
+        <label data-enhanced hidden><span>Pet's name <span class="opt">(optional)</span></span>
           <input data-field="pet" type="text" autocomplete="off" maxlength="40">
         </label>
-        <label data-enhanced hidden>Neighborhood
+        <label data-enhanced hidden><span>Neighborhood <span class="opt">(optional)</span></span>
           <select data-field="area">
             <option value="">Select</option>
             <option>Campeche</option>
@@ -376,12 +376,13 @@
           <input data-field="area-other" type="text" maxlength="40">
         </label>
         <button class="btn" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Book on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></button>
+        <p class="booking__hint">Opens WhatsApp with the message ready. You can review it before sending.</p>
       </form>
       <a class="reviews" href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Google reviews<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
     <figure class="photo photo--tall">
-      <img src="../img/veterinary-physiotherapy-labrador.webp" width="765" height="1020" fetchpriority="high"
-           alt="Dr. Julia Gross, veterinarian, examining a senior labrador during a physiotherapy session in Florianópolis">
+      <img src="../img/physio-dog-home-session.webp" width="720" height="860" fetchpriority="high"
+           alt="Dr. Julia Gross, veterinarian, during an in-home physiotherapy session with a dog in Florianópolis">
     </figure>
     </div>
   </section>
@@ -423,8 +424,8 @@
         </article>
       </div>
       <div class="gallery">
-        <img src="../img/physio-dog-home-session.webp" width="720" height="860" loading="lazy" style="object-position: 60% 20%"
-             alt="Dr. Julia Gross during an in-home physiotherapy session with a dog">
+        <img src="../img/veterinary-physiotherapy-labrador.webp" width="765" height="1020" loading="lazy" style="object-position: 50% 45%"
+             alt="Dr. Julia Gross, veterinarian, examining a senior labrador during a physiotherapy session in Florianópolis">
         <img src="../img/physio-cat-home-visit.webp" width="720" height="744" loading="lazy" style="object-position: 60% 30%"
              alt="Dr. Julia Gross holding a cat during a home visit">
         <img src="../img/physio-border-collie-puppy.webp" width="720" height="738" loading="lazy" style="object-position: 45% 40%"
@@ -446,7 +447,7 @@
         <h2>How in-home visits work</h2>
         <p>No car ride and no waiting room, so pets stay calmer, which matters for seniors, post-surgical patients and cats. Exercises are adapted to the real home: the floors, the stairs, the bed and the family's routine.</p>
         <ol class="steps" role="list">
-          <li><div><strong>A chat on WhatsApp</strong>Tell me about your pet's history and we'll find a time.</div></li>
+          <li><div><strong><a href="https://wa.me/5548992106721?text=Hi%20Dr.%20Julia!%20I%20found%20your%20website%20and%20would%20like%20to%20book%20an%20assessment." rel="noopener" target="_blank">A chat on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></a></strong>Tell me about your pet's history and we'll find a time.</div></li>
           <li><div><strong>Assessment at home</strong>Pain, movement and strength evaluation, and goals set together with you.</div></li>
           <li><div><strong>Treatment plan</strong>Session frequency and the techniques suited to the case.</div></li>
           <li><div><strong>Follow-up</strong>Progress tracked, exercises for everyday life and, when needed, contact with your pet's regular vet.</div></li>
@@ -470,6 +471,7 @@
           <span class="signature__name">Dra. Julia Gross</span>
           <span class="signature__title">Veterinarian, CRMV/SC 12253</span>
         </div>
+        <p class="referral">Are you a vet referring a case? <a href="https://wa.me/5548992106721?text=Hi%20Dr.%20Julia!%20I%20found%20your%20website.%20I%27m%20a%20veterinarian%20and%20would%20like%20to%20refer%20a%20case." rel="noopener" target="_blank">Message me on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
       </div>
       <div class="mosaic">
         <img src="../img/julia-gross-running.webp" width="720" height="938" loading="lazy" style="object-position: 50% 20%"
@@ -502,7 +504,7 @@
         <li>Carianos</li>
         <li>Costeira do Pirajubaé</li>
       </ul>
-      <p class="area-note">Live in another part of Florianópolis? <a href="#book">Ask on WhatsApp</a>.</p>
+      <p class="area-note">Live in another part of Florianópolis? <a href="https://wa.me/5548992106721?text=Hi%20Dr.%20Julia!%20I%20found%20your%20website.%20I%20live%20in%20another%20neighborhood%20and%20would%20like%20to%20know%20if%20you%20can%20visit%3A" rel="noopener" target="_blank">Ask on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
     </div>
   </section>
 
@@ -510,7 +512,8 @@
     <div class="wrap faq-layout">
       <div class="stack">
         <h2>Frequently asked questions</h2>
-        <p>Can't find yours? <a href="#book">Ask on WhatsApp</a>.</p>
+        <p>Can't find yours?</p>
+        <a class="btn" href="https://wa.me/5548992106721?text=Hi%20Dr.%20Julia!%20I%20found%20your%20website%20and%20have%20a%20question%3A" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Ask on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
       <div class="faq">
         <details>
@@ -560,8 +563,8 @@
         <p>Book an in-home assessment in Florianópolis.</p>
       </div>
       <div class="cta__action">
-        <a class="cta__phone" href="https://wa.me/5548992106721?text=Hi%20Dr.%20Julia!%20I%20found%20your%20website%20and%20would%20like%20to%20book%20an%20assessment." rel="noopener" target="_blank">+55 48 99210-6721<span class="visually-hidden"> (opens in a new tab)</span></a>
         <a class="btn btn--light" href="https://wa.me/5548992106721?text=Hi%20Dr.%20Julia!%20I%20found%20your%20website%20and%20would%20like%20to%20book%20an%20assessment." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Message on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="cta__phone" href="https://wa.me/5548992106721?text=Hi%20Dr.%20Julia!%20I%20found%20your%20website%20and%20would%20like%20to%20book%20an%20assessment." rel="noopener" target="_blank">WhatsApp +55 48 99210-6721<span class="visually-hidden"> (opens in a new tab)</span></a>
         <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank">See Google reviews<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
     </div>
@@ -588,6 +591,21 @@
 
 <button class="floating-cta" type="submit" form="book"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Book on WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></button>
 
+<script>
+  // Language switch keeps the reader's place: maps the section in view to the other page's anchor.
+  (function () {
+    var map = {"conditions": "atendimentos", "how-it-works": "como-funciona", "about": "sobre", "area": "regiao", "faq": "duvidas", "contact": "contato"};
+    var other = document.querySelector('.lang-switch a:not([aria-current])');
+    if (!other) return;
+    other.addEventListener("click", function () {
+      var current = null;
+      document.querySelectorAll("main section[id]").forEach(function (s) {
+        if (s.getBoundingClientRect().top < innerHeight * 0.4) current = s.id;
+      });
+      if (current && map[current]) other.hash = map[current];
+    });
+  })();
+</script>
 <script>
   (function () {
     var form = document.querySelector("form.booking");
