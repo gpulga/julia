@@ -125,19 +125,29 @@ p { margin: 0; text-wrap: pretty; }
 }
 .btn:focus-visible { outline-color: var(--ink); }
 .btn--small { min-height: 40px; padding: 0 var(--space-4); font-size: .95rem; }
-.btn--light { background: var(--white); color: var(--plum); border-color: var(--white); }
+/* WhatsApp green on every button that books or opens WhatsApp; white text passes AA (5:1) */
+:root { --wa: #15803D; --wa-deep: #116B33; }
+.btn--whatsapp { background: var(--wa); border-color: var(--wa); color: var(--white); }
+.booking .btn--whatsapp { min-height: 56px; font-size: 1.05rem; font-weight: 700; box-shadow: 0 6px 18px rgba(21, 128, 61, .25); }
+.booking .btn--whatsapp .icon { width: 26px; height: 26px; }
 
-/* Photos: the plum frame from her cards */
+/* Photos: Julia and the pets cut out of the background, set in a lilac leaf with an offset plum ring.
+   The cutout keeps its own proportions, so any edge where the original photo cropped the subject
+   lands on a straight side of the leaf. */
+:root { --leaf: 34% 18px 34% 18px / 26% 18px 26% 18px; }
 .photo { margin: 0; }
-.photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: var(--frame); }
-.photo--tall img { aspect-ratio: 3 / 4; }
+.photo img {
+  display: block; width: 100%; height: auto;
+  background: var(--lilac); border-radius: var(--leaf);
+  outline: 2px solid var(--plum); outline-offset: 10px;
+}
 
 /* Hero */
 .hero { padding-top: var(--space-8); padding-bottom: var(--space-9); }
 .hero h1 { max-width: 13em; margin-bottom: var(--space-7); }
 .hero__sub { display: block; margin-top: var(--space-4); font-family: var(--sans); font-size: clamp(1.05rem, 1.7vw, 1.35rem); font-weight: 500; line-height: 1.4; letter-spacing: 0; color: var(--muted); }
 .hero__body { align-items: start; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
-.hero .photo--tall img { aspect-ratio: 4 / 5; }
+.photo--hero { margin: 12px 12px 0 0; }
 .hero__text { display: flex; flex-direction: column; gap: var(--space-5); }
 .lead { font-size: 1.25rem; line-height: 1.55; max-width: 28em; }
 .heart { width: 18px; height: 18px; fill: none; stroke: var(--plum); stroke-width: 2; vertical-align: -2px; margin-left: 6px; }
@@ -194,11 +204,22 @@ p { margin: 0; text-wrap: pretty; }
 .condition h3 { margin-bottom: var(--space-2); }
 .condition p { color: var(--muted); }
 
+/* Resources brought to each visit */
+.resources { margin-top: var(--space-8); }
+.resources h3 { margin-bottom: var(--space-5); }
+.resources__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+.resources__list li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--space-3); padding: var(--space-5); background: var(--lavender); border-radius: var(--radius); }
+.resources__list .icon { width: 28px; height: 28px; color: var(--plum); }
+.resources__list strong { display: block; margin-bottom: var(--space-1); font-weight: 600; color: var(--ink); }
+.resources__list p { margin: 0; color: var(--muted); }
+
 /* Real photos, set inside one plum frame */
-.gallery, .mosaic { display: grid; gap: var(--space-2); padding: var(--space-2); background: var(--plum); }
-.gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: var(--space-8) calc(50% - 50vw) 0; }
-.mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.gallery img, .mosaic img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-7); align-items: start; margin-top: var(--space-8); padding: 12px; }
+.gallery img {
+  width: 100%; aspect-ratio: 4 / 5; object-fit: contain; object-position: 50% 100%;
+  background: var(--lilac); border-radius: var(--leaf); outline: 2px solid var(--plum); outline-offset: 10px;
+}
+.gallery img:nth-child(2) { margin-top: var(--space-8); }
 .gallery-note { margin-top: var(--space-4); }
 .gallery-note a { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 500; min-height: 44px; }
 
@@ -216,9 +237,22 @@ p { margin: 0; text-wrap: pretty; }
 .steps strong { display: block; color: var(--ink); }
 
 /* About me */
-.split--top { align-items: start; }
-.split--top .mosaic { position: sticky; top: 112px; }
 .stack h3 { margin-top: var(--space-4); }
+/* About: one text column; the photos float into it and the text follows their outline */
+.about { max-width: calc(62rem + 2 * var(--gutter)); margin-left: max(0px, calc((100% - var(--max-width)) / 2)); }
+.about::after { content: ""; display: block; clear: both; }
+.about > * + * { margin-top: var(--space-4); }
+.about h3 { margin-top: var(--space-6); }
+.about p { max-width: none; }
+.about__float { float: right; margin: 12px 12px var(--space-5) var(--space-7); shape-outside: inset(0 round var(--leaf)); shape-margin: 26px; }
+.about__float--run { width: min(30%, 290px); }
+.about__float--tri { width: min(16%, 150px); margin-top: 18px; clear: right; }
+.about__jump {
+  float: left; width: min(18%, 170px); height: auto; margin: 0 var(--space-5) var(--space-3) 0;
+  shape-outside: url("../img/cutout/julia-gross-travel.webp"); shape-image-threshold: .4; shape-margin: 14px;
+}
+.about .signature { clear: left; }
+.about .referral { clear: both; }
 
 /* Sign-off in the About section */
 .sign-off { margin-top: var(--space-3); }
@@ -283,7 +317,7 @@ p { margin: 0; text-wrap: pretty; }
 .section--plum .steps li { border-top-color: rgba(255, 255, 255, .2); }
 .section--plum .steps li::before { color: var(--white); }
 .section--plum a { color: var(--white); }
-.section--plum .photo img { border-color: var(--lilac); }
+.section--plum .photo img { outline-color: var(--lilac); }
 .section--plum :focus-visible { outline-color: var(--white); }
 
 /* Closing call to action */
@@ -294,7 +328,7 @@ p { margin: 0; text-wrap: pretty; }
 }
 .cta .wrap { position: relative; }
 .cta .split { align-items: center; }
-.cta__photo img { aspect-ratio: 1 / 1; border-color: var(--lilac); object-position: 50% 35%; }
+.cta__photo img { outline-color: var(--lilac); }
 .cta h2 { color: var(--white); }
 .cta p { color: var(--lilac); font-size: 1.1rem; }
 .cta__action { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); margin-top: var(--space-4); }
@@ -316,17 +350,25 @@ p { margin: 0; text-wrap: pretty; }
 /* 404 */
 .not-found { display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; min-height: 70vh; justify-content: center; }
 
-/* Floating WhatsApp button (phones only) */
-.floating-cta { display: none; background: var(--plum); color: var(--white); }
+/* Floating WhatsApp button, bottom right */
+.whatsapp-float {
+  position: fixed; right: 20px; bottom: 20px; z-index: 20;
+  display: flex; align-items: center; justify-content: center; width: 62px; height: 62px; padding: 0;
+  background: var(--wa); color: var(--white); border: 0; border-radius: 50%; cursor: pointer;
+  box-shadow: 0 8px 24px rgba(46, 32, 50, .3); transition: transform .2s cubic-bezier(.16, 1, .3, 1), background-color .15s ease;
+}
+.whatsapp-float svg { width: 34px; height: 34px; fill: currentColor; }
+.whatsapp-float:focus-visible { outline-color: var(--ink); }
+.site-footer__inner { padding-bottom: 88px; }
 
 @media (hover: hover) {
   a:hover { text-decoration-thickness: 2px; }
   .nav a:hover { color: var(--plum); text-decoration: underline; }
   .lang-switch a:not([aria-current="page"]):hover { color: var(--plum); }
   .btn:hover { background: var(--plum-deep); border-color: var(--plum-deep); }
-  .btn--light:hover { background: var(--lavender); border-color: var(--lavender); }
   .cta__phone:hover { text-decoration: underline; }
-  .floating-cta:hover { background: var(--plum-deep); }
+  .btn--whatsapp:hover { background: var(--wa-deep); border-color: var(--wa-deep); }
+  .whatsapp-float:hover { background: var(--wa-deep); transform: scale(1.06); }
   .testimonials__nav button:not(:disabled):hover { background: var(--plum); color: var(--white); }
   .photo-rating:hover strong { text-decoration: underline; }
   .social a:hover { background: rgba(255, 255, 255, .12); }
@@ -338,14 +380,14 @@ p { margin: 0; text-wrap: pretty; }
   .section-head, .faq-layout { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
   .hero { padding-top: var(--space-6); }
   .hero h1 { margin-bottom: var(--space-5); }
-  .facts, .booking { grid-template-columns: minmax(0, 1fr); }
-  .faq-layout .stack, .split--top .mosaic { position: static; }
+  .facts, .booking, .resources__list { grid-template-columns: minmax(0, 1fr); }
+  .faq-layout .stack { position: static; }
   .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   .split { grid-template-columns: minmax(0, 1fr); }
   .hero .photo, .split--reverse .photo { order: -1; }
-  .hero .photo img { aspect-ratio: 4 / 3; object-position: 50% 10%; }
+  .hero .photo img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 0; }
 }
 @media (max-width: 600px) {
   body { font-size: 16px; }
@@ -360,22 +402,16 @@ p { margin: 0; text-wrap: pretty; }
   .conditions { grid-template-columns: minmax(0, 1fr); }
   .condition:nth-child(odd), .condition:nth-child(even) { padding-left: 0; padding-right: 0; border-right: 0; }
   .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--space-7); }
-  .gallery img:first-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-7); }
+  .gallery img:first-child { grid-column: 1 / -1; aspect-ratio: auto; }
+  .gallery img:nth-child(2) { margin-top: 0; }
+  .about__float--run { width: 44%; margin-left: var(--space-5); }
+  .about__float--tri { width: 30%; margin-left: var(--space-5); }
+  .about__jump { width: 34%; }
   .brand img { height: 36px; }
-  .site-footer__inner { padding-bottom: 96px; }
-  .floating-cta {
-    display: flex; align-items: center; justify-content: center; gap: var(--space-2);
-    position: fixed; left: 16px; bottom: 16px; z-index: 20; width: calc(100% - 32px);
-    min-height: 52px; padding: 0 var(--space-5); border: 0; border-radius: 999px;
-    font: inherit; font-weight: 600; cursor: pointer;
-    box-shadow: 0 6px 20px rgba(46, 32, 50, .25);
-    transition: opacity .2s cubic-bezier(.16, 1, .3, 1), transform .2s cubic-bezier(.16, 1, .3, 1), visibility .2s;
-  }
-  .floating-cta:focus-visible { outline-color: var(--ink); }
-  .floating-cta.is-hidden { opacity: 0; transform: translateY(12px); visibility: hidden; }
+  .whatsapp-float { right: 16px; bottom: 16px; width: 58px; height: 58px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .faq summary .icon, .floating-cta, .testimonials__nav button { transition: none; }
+  .btn, .faq summary .icon, .whatsapp-float, .testimonials__nav button { transition: none; }
 }
