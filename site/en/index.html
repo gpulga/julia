@@ -788,5 +788,49 @@
     Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
   })();
 </script>
+<script>
+  // FAQ: answers slide open and closed. Reduced motion keeps the native instant toggle.
+  (function () {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var ease = "cubic-bezier(.16, 1, .3, 1)";
+    document.querySelectorAll(".faq details").forEach(function (d) {
+      var summary = d.querySelector("summary"), answer = d.querySelector("p");
+      if (!summary || !answer || !answer.animate) return;
+      var anim = null, closing = false;
+      summary.addEventListener("click", function (e) {
+        if (reduce.matches) return;
+        e.preventDefault();
+        if (anim) { closing = !closing; d.classList.toggle("is-closing", closing); anim.reverse(); return; }
+        closing = d.open;
+        if (!closing) d.open = true;
+        d.classList.toggle("is-closing", closing);
+        var pad = getComputedStyle(answer).paddingBottom;
+        var shut = { height: "0px", paddingBottom: "0px", opacity: 0 };
+        var full = { height: answer.offsetHeight + "px", paddingBottom: pad, opacity: 1 };
+        answer.style.overflow = "hidden";
+        anim = answer.animate(closing ? [full, shut] : [shut, full], { duration: closing ? 240 : 320, easing: ease });
+        anim.onfinish = function () {
+          if (closing) d.open = false;
+          d.classList.remove("is-closing");
+          answer.style.overflow = "";
+          anim = null;
+        };
+      });
+    });
+  })();
+  // Promise card: the ring opens once, when the card scrolls into view.
+  (function () {
+    var card = document.querySelector(".promise");
+    if (!card || !("IntersectionObserver" in window)) return;
+    card.classList.add("ring-pending");
+    var io = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      card.classList.remove("ring-pending");
+      card.classList.add("ring-play");
+      io.disconnect();
+    }, { threshold: 0.35 });
+    io.observe(card);
+  })();
+</script>
 </body>
 </html>

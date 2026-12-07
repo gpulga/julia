@@ -129,8 +129,9 @@ p { margin: 0; text-wrap: pretty; }
   font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
   background: var(--plum); color: var(--white);
   border: 2px solid var(--plum); border-radius: 999px;
-  transition: background-color .15s ease, color .15s ease;
+  transition: background-color .15s ease, color .15s ease, transform .12s ease-out;
 }
+.btn:active { transform: scale(.97); }
 .btn:focus-visible { outline-color: var(--ink); }
 .btn--small { min-height: 40px; padding: 0 var(--space-4); font-size: .95rem; }
 /* WhatsApp green on every button that books or opens WhatsApp; white text passes AA (5:1) */
@@ -293,6 +294,7 @@ p { margin: 0; text-wrap: pretty; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary .icon { width: 20px; height: 20px; color: var(--plum); transition: transform .2s ease; }
 .faq details[open] summary .icon { transform: rotate(180deg); }
+.faq details.is-closing summary .icon { transform: none; }
 .faq details p { color: var(--muted); padding-bottom: var(--space-5); max-width: 36em; }
 
 /* Reviews: rating summary + carousel of anonymous quotes */
@@ -458,7 +460,22 @@ p { margin: 0; text-wrap: pretty; }
   .brand img { height: 36px; }
   .whatsapp-float { right: 16px; bottom: 16px; width: 58px; height: 58px; }
 }
+/* Motion. One authored moment: the plum ring opens around Julia's photo, the
+   brand's embrace. The promise card repeats it once, when it scrolls into view.
+   Everything is visible by default; the ring only animates from the photo's edge. */
+@keyframes ring-open { from { outline-color: transparent; outline-offset: 0; } }
+@keyframes ring-fade { from { outline-color: transparent; } }
+@keyframes rise-in { from { opacity: 0; transform: translateY(8px); } }
+@keyframes fade-in { from { opacity: 0; } }
+.photo--hero img { animation: ring-open .8s cubic-bezier(.16, 1, .3, 1) .2s backwards; }
+.photo--hero .photo-rating { animation: rise-in .45s cubic-bezier(.16, 1, .3, 1) .55s backwards; }
+.promise.ring-pending { outline-color: transparent; outline-offset: 0; }
+.promise.ring-play { animation: ring-open .8s cubic-bezier(.16, 1, .3, 1) .1s backwards; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .faq summary .icon, .whatsapp-float, .testimonials__nav button { transition: none; }
+  .faq summary .icon, .whatsapp-float { transition: none; }
+  .btn:active, .whatsapp-float:hover { transform: none; }
+  .photo--hero img, .promise.ring-play { animation-name: ring-fade; }
+  .photo--hero .photo-rating { animation-name: fade-in; }
 }
