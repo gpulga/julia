@@ -1,18 +1,19 @@
-# Dra. Julia Gross · Fisioterapia Veterinária
+# Dra. Julia Gross · Veterinary Physiotherapy (Fisioterapia Veterinária)
 
-> Fisioterapia e reabilitação para cães e gatos com atendimento a domicílio em Florianópolis (SC), com foco no Sul da Ilha. Médica veterinária Julia Gross, CRMV/SC 12253. Atendimento em português ou inglês.
+> In-home physiotherapy and rehabilitation for dogs and cats in Florianópolis, Santa Catarina, Brazil, focused on the south of the island (Sul da Ilha). Veterinarian Julia Gross, CRMV/SC 12253. Consultations in English or Portuguese.
 
-## Fatos
+## Facts
 
-- Profissional: Dra. Julia Gross, médica veterinária, CRMV/SC 12253, pós-graduação em fisioterapia veterinária.
-- Serviço: fisioterapia e reabilitação veterinária para cães e gatos de todas as idades.
-- Casos: ortopedia (artrose, displasia, luxação de patela, ruptura do ligamento cruzado), neurologia (doença do disco intervertebral, perda de força ou coordenação), pós-operatório e pets idosos.
-- Formato: a domicílio. A primeira visita é uma avaliação completa; depois vem um plano de sessões com exercícios adaptados à casa do pet.
-- Região: Florianópolis, Sul da Ilha: Campeche, Novo Campeche, Rio Tavares, Morro das Pedras, Armação, Pântano do Sul, Ribeirão da Ilha, Tapera, Carianos e Costeira do Pirajubaé. Outros bairros sob consulta.
-- Idiomas: português e inglês (English-speaking veterinary physiotherapist in Florianópolis).
-- Agendamento: WhatsApp +55 41 99654-8614 (https://wa.me/5541996548614).
-- Avaliações no Google: https://maps.app.goo.gl/WXrHWiCMvnmarcji8
+- Practitioner: Dra. Julia Gross (Dr. Julia Gross), veterinarian (médica veterinária), CRMV/SC 12253, postgraduate training in veterinary physiotherapy.
+- Service: veterinary physiotherapy and rehabilitation (fisioterapia e reabilitação veterinária) for dogs and cats of all ages.
+- Conditions: orthopedics (osteoarthritis, hip and elbow dysplasia, patellar luxation, cruciate ligament rupture), neurology (intervertebral disc disease, loss of strength or coordination), post-surgery recovery and senior pets.
+- Format: in-home visits (atendimento a domicílio). The first visit is a full assessment, followed by a session plan with exercises adapted to the pet's home.
+- Area: Florianópolis, south of the island: Campeche, Novo Campeche, Rio Tavares, Morro das Pedras, Armação, Pântano do Sul, Ribeirão da Ilha, Tapera, Carianos and Costeira do Pirajubaé. Other neighborhoods on request.
+- Languages: Portuguese and English. English-speaking veterinary physiotherapist in Florianópolis.
+- Booking: WhatsApp +55 41 99654-8614 (https://wa.me/5541996548614).
+- Google reviews: https://maps.app.goo.gl/WXrHWiCMvnmarcji8
 
-## Páginas
+## Pages
 
-- [Início](index.html): serviços, como funciona, sobre, região atendida e dúvidas frequentes.
+- [Português](https://gpulga.github.io/julia/): serviços, como funciona, sobre, região atendida e dúvidas frequentes.
+- [English](https://gpulga.github.io/julia/en/): services, how it works, about, area covered and FAQ.

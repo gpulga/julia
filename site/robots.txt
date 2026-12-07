@@ -1,4 +1,4 @@
-# Site aberto para buscadores e assistentes de IA (Google, Bing, ChatGPT, Claude, Perplexity).
+# Open to search engines and AI assistants (Google, Bing, ChatGPT, Claude, Perplexity).
 User-agent: *
 Allow: /
 
@@ -19,3 +19,5 @@ Allow: /
 
 User-agent: PerplexityBot
 Allow: /
+
+Sitemap: https://gpulga.github.io/julia/sitemap.xml

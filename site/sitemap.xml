@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gpulga.github.io/julia/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gpulga.github.io/julia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gpulga.github.io/julia/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gpulga.github.io/julia/"/>
+  </url>
+  <url>
+    <loc>https://gpulga.github.io/julia/en/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gpulga.github.io/julia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gpulga.github.io/julia/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gpulga.github.io/julia/"/>
+  </url>
+</urlset>
