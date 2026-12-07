@@ -270,7 +270,6 @@ p { margin: 0; text-wrap: pretty; }
 /* Sign-off in the About section */
 .sign-off { margin-top: var(--space-3); }
 .sign-off .signature__title { font-size: 1rem; }
-.referral { margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--line); }
 
 /* Area */
 .area-intro { display: flex; align-items: center; gap: var(--space-3); }
@@ -330,7 +329,7 @@ p { margin: 0; text-wrap: pretty; }
 .section--plum .steps li { border-top-color: rgba(255, 255, 255, .2); }
 .section--plum .steps li::before { color: var(--white); }
 .section--plum a { color: var(--white); }
-.section--plum .photo img { outline-color: var(--lilac); }
+#como-funciona .split, #how-it-works .split { align-items: start; }
 .section--plum :focus-visible { outline-color: var(--white); }
 
 .steps__cta { margin-top: var(--space-5); }
@@ -392,7 +391,6 @@ p { margin: 0; text-wrap: pretty; }
   .nav a:hover { color: var(--white); text-decoration: underline; }
   .site-header .lang-switch a:not([aria-current="page"]):hover { color: var(--white); }
   .btn:hover { background: var(--plum-deep); border-color: var(--plum-deep); }
-  .cta__phone:hover { text-decoration: underline; }
   .btn--whatsapp:hover { background: var(--wa-deep); border-color: var(--wa-deep); }
   .whatsapp-float:hover { background: var(--wa-deep); transform: scale(1.06); }
   .testimonials__nav button:not(:disabled):hover { background: var(--plum); color: var(--white); }
@@ -406,7 +404,7 @@ p { margin: 0; text-wrap: pretty; }
     gap: var(--space-5); overflow-x: auto; scrollbar-width: none; border-top: 1px solid rgba(255, 255, 255, .14);
   }
   .nav::-webkit-scrollbar { display: none; }
-  .nav { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
+  .nav { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent); }
   .nav a { white-space: nowrap; padding: 12px 0; font-size: .92rem; }
   .lang-switch { margin-left: auto; }
   .split { gap: var(--space-6); }
@@ -416,7 +414,7 @@ p { margin: 0; text-wrap: pretty; }
   .facts, .booking, .resources__list { grid-template-columns: minmax(0, 1fr); }
   .booking .btn--whatsapp { padding: 0 var(--space-4); }
   .faq-layout .stack { position: static; }
-  .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); }
   .about__photos { position: static; width: min(86%, 400px); margin: 0 auto; }
   .promise { padding: var(--space-7) var(--space-6); border-radius: 72px 18px 72px 18px; }
