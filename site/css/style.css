@@ -65,6 +65,9 @@ p { margin: 0; text-wrap: pretty; }
 .signature__name { font-family: var(--serif); font-weight: 700; font-size: 1.45rem; color: var(--plum); }
 .signature__title { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: .98rem; color: var(--muted); }
 
+.brand { display: flex; align-items: center; gap: var(--space-3); text-decoration: none; }
+.brand img { height: 44px; width: auto; }
+
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 10;
@@ -99,7 +102,6 @@ p { margin: 0; text-wrap: pretty; }
 .photo { margin: 0; }
 .photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: var(--frame); }
 .photo--tall img { aspect-ratio: 3 / 4; }
-.photo--square img { aspect-ratio: 1 / 1; object-position: 50% 0; }
 
 /* Hero */
 .hero { padding-top: var(--space-8); padding-bottom: var(--space-9); }
@@ -147,6 +149,14 @@ p { margin: 0; text-wrap: pretty; }
 .condition h3 { margin-bottom: var(--space-2); }
 .condition p { color: var(--muted); }
 
+/* Real photos, set inside one plum frame */
+.gallery, .mosaic { display: grid; gap: var(--space-2); padding: var(--space-2); background: var(--plum); }
+.gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: var(--space-7); }
+.mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gallery img, .mosaic img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.gallery-note { margin-top: var(--space-4); }
+.gallery-note a { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 500; min-height: 44px; }
+
 /* Steps */
 .steps { list-style: none; counter-reset: step; margin: var(--space-3) 0 0; padding: 0; }
 .steps li {
@@ -160,6 +170,11 @@ p { margin: 0; text-wrap: pretty; }
   font-variant-numeric: tabular-nums;
 }
 .steps strong { display: block; color: var(--ink); }
+
+/* About me */
+.split--top { align-items: start; }
+.split--top .mosaic { position: sticky; top: 112px; }
+.stack h3 { margin-top: var(--space-4); }
 
 /* Sign-off in the About section */
 .sign-off { margin-top: var(--space-3); }
@@ -202,6 +217,13 @@ p { margin: 0; text-wrap: pretty; }
 .site-footer p { font-size: .9rem; }
 .signature--footer .signature__name { color: var(--white); }
 .signature--footer .signature__title { color: var(--lilac); }
+.site-footer .brand img { height: 48px; }
+.social { display: flex; gap: var(--space-1); }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; color: var(--white); }
+.social :focus-visible { outline-color: var(--white); }
+
+/* 404 */
+.not-found { display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; min-height: 70vh; justify-content: center; }
 
 /* Floating WhatsApp button (phones only) */
 .floating-cta { display: none; }
@@ -213,6 +235,7 @@ p { margin: 0; text-wrap: pretty; }
   .btn:hover { background: var(--plum-deep); border-color: var(--plum-deep); }
   .btn--light:hover { background: var(--lavender); border-color: var(--lavender); }
   .cta__phone:hover { text-decoration: underline; }
+  .social a:hover { background: rgba(255, 255, 255, .12); }
 }
 @media (max-width: 960px) {
   .nav { display: none; }
@@ -224,7 +247,7 @@ p { margin: 0; text-wrap: pretty; }
   .hero .photo img { aspect-ratio: 4 / 3; object-position: 50% 45%; }
   .photo { max-width: 440px; }
   .split--reverse .photo { order: -1; }
-  .faq-layout .stack { position: static; }
+  .faq-layout .stack, .split--top .mosaic { position: static; }
   .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
@@ -237,6 +260,8 @@ p { margin: 0; text-wrap: pretty; }
   .conditions { grid-template-columns: minmax(0, 1fr); }
   .condition:nth-child(odd), .condition:nth-child(even) { padding-left: 0; padding-right: 0; border-right: 0; }
   .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand img { height: 36px; }
   .site-footer__inner { padding-bottom: 96px; }
   .floating-cta {
     display: flex; align-items: center; justify-content: center; gap: var(--space-2);

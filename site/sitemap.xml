@@ -1,11 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gpulga.github.io/julia/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gpulga.github.io/julia/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gpulga.github.io/julia/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gpulga.github.io/julia/"/>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/veterinary-physiotherapy-labrador.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/physio-dog-home-session.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/physio-cat-home-visit.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/physio-border-collie-puppy.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/in-home-visit-chihuahua.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/julia-gross-dogs-garden.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gpulga.github.io/julia/en/</loc>
@@ -13,5 +31,23 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gpulga.github.io/julia/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gpulga.github.io/julia/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gpulga.github.io/julia/"/>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/veterinary-physiotherapy-labrador.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/physio-dog-home-session.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/physio-cat-home-visit.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/physio-border-collie-puppy.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/in-home-visit-chihuahua.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gpulga.github.io/julia/img/julia-gross-dogs-garden.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
