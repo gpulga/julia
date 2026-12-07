@@ -98,21 +98,28 @@ p { margin: 0; text-wrap: pretty; }
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(238, 233, 242, .95);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--line);
+  background: var(--plum); color: var(--white);
+  box-shadow: 0 6px 24px rgba(46, 32, 50, .22);
 }
-.site-header__inner { display: flex; align-items: center; gap: var(--space-5); padding-top: var(--space-3); padding-bottom: var(--space-3); }
-.nav { display: flex; gap: var(--space-5); margin-left: auto; }
-.nav a { color: var(--ink); text-decoration: none; font-size: .95rem; font-weight: 500; padding: var(--space-2) 0; }
-.lang-switch { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--white); }
+.site-header__inner { display: flex; align-items: center; gap: var(--space-6); padding-top: var(--space-4); padding-bottom: var(--space-4); }
+.site-header .brand img { height: 48px; }
+.site-header .signature__name { color: var(--white); font-size: 1.55rem; }
+.site-header .signature__title { color: var(--lilac); }
+.site-header :focus-visible { outline-color: var(--white); }
+.nav { display: flex; gap: var(--space-6); margin-left: auto; }
+.nav a {
+  color: var(--lilac); text-decoration: none; font-size: .98rem; font-weight: 500; padding: var(--space-2) 0;
+  text-underline-offset: 8px; text-decoration-thickness: 2px;
+}
+.lang-switch { display: flex; border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px; padding: 3px; }
 .lang-switch a {
   position: relative;
   font-size: .8rem; font-weight: 600; letter-spacing: .03em; text-decoration: none;
   color: var(--muted); padding: 5px 11px; border-radius: 999px;
 }
 .lang-switch a::after { content: ""; position: absolute; inset: -8px -2px; } /* 44px touch target */
-.lang-switch a[aria-current="page"] { background: var(--plum); color: var(--white); }
+.lang-switch a[aria-current="page"] { background: var(--white); color: var(--plum); }
+.site-header .lang-switch a:not([aria-current="page"]) { color: var(--lilac); }
 
 /* Buttons */
 .btn {
@@ -164,7 +171,6 @@ p { margin: 0; text-wrap: pretty; }
 }
 .booking label { display: flex; flex-direction: column; gap: 6px; font-size: .9rem; font-weight: 600; }
 .booking .opt { font-weight: 400; color: var(--muted); }
-.booking__hint { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); text-align: center; text-wrap: balance; }
 .booking input, .booking select {
   font: inherit; font-size: 16px; font-weight: 400; color: var(--ink);
   width: 100%; min-width: 0; min-height: 48px; padding: 0 var(--space-3);
@@ -223,6 +229,14 @@ p { margin: 0; text-wrap: pretty; }
 .gallery-note { margin-top: var(--space-4); }
 .gallery-note a { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 500; min-height: 44px; }
 
+/* "And much more": closes the services list with the booking action */
+.more {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-5); flex-wrap: wrap;
+  margin-top: var(--space-6); padding: var(--space-5) 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.more p { font-size: 1.15rem; max-width: 34em; }
+.more strong { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; color: var(--plum); margin-right: var(--space-2); }
+
 /* Steps */
 .steps { list-style: none; counter-reset: step; margin: var(--space-3) 0 0; padding: 0; }
 .steps li {
@@ -238,21 +252,21 @@ p { margin: 0; text-wrap: pretty; }
 
 /* About me */
 .stack h3 { margin-top: var(--space-4); }
-/* About: one text column; the photos float into it and the text follows their outline */
-.about { max-width: calc(62rem + 2 * var(--gutter)); margin-left: max(0px, calc((100% - var(--max-width)) / 2)); }
-.about::after { content: ""; display: block; clear: both; }
-.about > * + * { margin-top: var(--space-4); }
-.about h3 { margin-top: var(--space-6); }
-.about p { max-width: none; }
-.about__float { float: right; margin: 12px 12px var(--space-5) var(--space-7); shape-outside: inset(0 round var(--leaf)); shape-margin: 26px; }
-.about__float--run { width: min(30%, 290px); }
-.about__float--tri { width: min(16%, 150px); margin-top: 18px; clear: right; }
+/* About: text column + overlapping photo pair; the jump photo floats into the text along a soft matte */
+.about { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-9); align-items: start; }
+.about__text > * + * { margin-top: var(--space-4); }
+.about__text h3 { margin-top: var(--space-7); }
+.about__text h2 + h3 { margin-top: var(--space-5); }
+.about__text p { max-width: 36em; }
 .about__jump {
-  float: left; width: min(18%, 170px); height: auto; margin: 0 var(--space-5) var(--space-3) 0;
-  shape-outside: url("../img/cutout/julia-gross-travel.webp"); shape-image-threshold: .4; shape-margin: 14px;
+  float: left; width: min(30%, 180px); height: auto; margin: var(--space-2) var(--space-4) var(--space-2) 0;
+  shape-outside: url("../img/cutout/julia-gross-travel-shape.webp"); shape-image-threshold: .3; shape-margin: 6px;
 }
-.about .signature { clear: left; }
-.about .referral { clear: both; }
+.about .signature { clear: left; padding-top: var(--space-3); }
+.about__photos { position: sticky; top: 120px; display: flex; flex-direction: column; align-items: flex-end; padding: 12px 12px 0 0; }
+.about__run { width: 80%; }
+.about__tri { width: 42%; align-self: flex-start; margin-top: -58%; position: relative; }
+.about__tri img { box-shadow: 0 0 0 10px var(--white); }
 
 /* Sign-off in the About section */
 .sign-off { margin-top: var(--space-3); }
@@ -320,6 +334,17 @@ p { margin: 0; text-wrap: pretty; }
 .section--plum .photo img { outline-color: var(--lilac); }
 .section--plum :focus-visible { outline-color: var(--white); }
 
+/* Promise card at the end of How it works */
+.promise {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-7); align-items: center;
+  margin-top: var(--space-9); padding: var(--space-8) var(--space-8);
+  background: var(--lilac); color: var(--ink); border-radius: 120px 18px 120px 18px;
+  outline: 2px solid var(--lilac); outline-offset: 10px;
+}
+.promise h3 { font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.05; color: var(--plum); }
+.section--plum .promise p { color: var(--ink); font-size: 1.15rem; line-height: 1.6; }
+.promise .signature__name { display: block; margin-top: var(--space-4); }
+
 /* Closing call to action */
 .cta { position: relative; overflow: hidden; background: var(--plum); color: var(--white); }
 .cta::before {
@@ -363,8 +388,8 @@ p { margin: 0; text-wrap: pretty; }
 
 @media (hover: hover) {
   a:hover { text-decoration-thickness: 2px; }
-  .nav a:hover { color: var(--plum); text-decoration: underline; }
-  .lang-switch a:not([aria-current="page"]):hover { color: var(--plum); }
+  .nav a:hover { color: var(--white); text-decoration: underline; }
+  .site-header .lang-switch a:not([aria-current="page"]):hover { color: var(--white); }
   .btn:hover { background: var(--plum-deep); border-color: var(--plum-deep); }
   .cta__phone:hover { text-decoration: underline; }
   .btn--whatsapp:hover { background: var(--wa-deep); border-color: var(--wa-deep); }
@@ -383,6 +408,9 @@ p { margin: 0; text-wrap: pretty; }
   .facts, .booking, .resources__list { grid-template-columns: minmax(0, 1fr); }
   .faq-layout .stack { position: static; }
   .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .about { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); }
+  .about__photos { position: static; width: min(86%, 400px); margin: 0 auto; }
+  .promise { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); padding: var(--space-7) var(--space-6); border-radius: 72px 18px 72px 18px; }
 }
 @media (max-width: 700px) {
   .split { grid-template-columns: minmax(0, 1fr); }
@@ -405,9 +433,7 @@ p { margin: 0; text-wrap: pretty; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-7); }
   .gallery img:first-child { grid-column: 1 / -1; aspect-ratio: auto; }
   .gallery img:nth-child(2) { margin-top: 0; }
-  .about__float--run { width: 44%; margin-left: var(--space-5); }
-  .about__float--tri { width: 30%; margin-left: var(--space-5); }
-  .about__jump { width: 34%; }
+  .about__jump { width: 36%; }
   .brand img { height: 36px; }
   .whatsapp-float { right: 16px; bottom: 16px; width: 58px; height: 58px; }
 }
