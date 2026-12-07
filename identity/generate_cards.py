@@ -23,7 +23,7 @@ OUTPUT_DIR = HERE / "output"
 # ---------------------------------------------------------------- data
 NAME = "Dra. Julia Gross"
 CREDENTIAL = "Médica Veterinária  ·  CRMV/SC 12253"
-PHONE = "(41) 99654-8614"
+PHONE = "(48) 99210-6721"
 REGION = "Região de Florianópolis / Sul da Ilha"
 GOOGLE_URL = "https://maps.app.goo.gl/WXrHWiCMvnmarcji8"
 CASES = ["Ortopedia", "Neurologia", "Pós-operatório", "Todas as idades"]

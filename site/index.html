@@ -55,10 +55,10 @@
       "https://gpulga.github.io/julia/img/physio-dog-home-session.webp",
       "https://gpulga.github.io/julia/img/physio-cat-home-visit.webp"
     ],
-    "telephone": "+55 41 99654-8614",
+    "telephone": "+55 48 99210-6721",
     "hasMap": "https://maps.app.goo.gl/WXrHWiCMvnmarcji8",
     "sameAs": [
-      "https://www.instagram.com/motrizfisiovet/",
+      "https://www.instagram.com/juliagrossvet/",
       "https://maps.app.goo.gl/WXrHWiCMvnmarcji8"
     ],
     "address": {
@@ -164,7 +164,7 @@
       },
       "image": "https://gpulga.github.io/julia/img/veterinary-physiotherapy-labrador.webp",
       "sameAs": [
-        "https://www.instagram.com/motrizfisiovet/"
+        "https://www.instagram.com/juliagrossvet/"
       ]
     },
     "hasOfferCatalog": {
@@ -295,6 +295,7 @@
   </script>
 </head>
 <body>
+<a class="skip-link" href="#inicio">Pular para o conteúdo</a>
 <!-- Icons: Phosphor Icons (MIT), phosphoricons.com -->
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
   <symbol id="i-bandaids" viewBox="0 0 256 256"><path d="M184.57,128l27.71-27.72a40,40,0,1,0-56.56-56.56L128,71.43,100.28,43.72a40,40,0,1,0-56.56,56.56L71.43,128,43.72,155.72a40,40,0,1,0,56.56,56.56L128,184.57l27.72,27.71a40,40,0,1,0,56.56-56.56ZM167,55A24,24,0,1,1,201,89l-27.72,27.72L139.31,82.75Zm-5.09,73L128,161.94,94.06,128,128,94.06ZM55,89h0A24,24,0,1,1,89,55l27.72,27.72L82.75,116.69ZM89,201A24,24,0,1,1,55,167l27.72-27.72,33.94,33.94Zm112,0A24,24,0,0,1,167,201l-27.72-27.72,33.94-33.94L201,167A24,24,0,0,1,201,201Zm-85-73a12,12,0,1,1,12,12A12,12,0,0,1,116,128Z"/></symbol>
@@ -329,8 +330,8 @@
       <a href="#duvidas">Dúvidas</a>
     </nav>
     <nav class="lang-switch" aria-label="Idioma">
-      <a href="./" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT</a>
-      <a href="en/" hreflang="en" lang="en">EN</a>
+      <a href="./" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT<span class="visually-hidden"> · Português</span></a>
+      <a href="en/" hreflang="en" lang="en">EN<span class="visually-hidden"> · English</span></a>
     </nav>
     <a class="btn btn--small" href="#agendar">Agendar</a>
   </div>
@@ -349,14 +350,14 @@
         <li><svg class="icon" aria-hidden="true"><use href="#i-translate"/></svg>Português ou inglês</li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-identification-card"/></svg>CRMV/SC 12253</li>
       </ul>
-      <form id="agendar" class="booking" action="https://wa.me/5541996548614" method="get" target="_blank"
+      <form id="agendar" class="booking" action="https://wa.me/5548992106721" method="get" target="_blank"
             data-greeting="Olá, Dra. Julia! Vim pelo site e gostaria de agendar uma avaliação." data-pet-label="Pet" data-area-label="Bairro">
         <input type="hidden" name="text" value="Olá, Dra. Julia! Vim pelo site e gostaria de agendar uma avaliação.">
-        <label>Nome do pet
-          <input name="pet" type="text" autocomplete="off" maxlength="40">
+        <label data-enhanced hidden>Nome do pet
+          <input data-field="pet" type="text" autocomplete="off" maxlength="40">
         </label>
-        <label>Bairro
-          <select name="area">
+        <label data-enhanced hidden>Bairro
+          <select data-field="area">
             <option value="">Selecione</option>
             <option>Campeche</option>
             <option>Novo Campeche</option>
@@ -368,12 +369,15 @@
             <option>Tapera</option>
             <option>Carianos</option>
             <option>Costeira do Pirajubaé</option>
-            <option>Outro bairro</option>
+            <option value="other">Outro bairro</option>
           </select>
         </label>
-        <button class="btn" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp</button>
+        <label class="booking__other" hidden>Qual bairro?
+          <input data-field="area-other" type="text" maxlength="40">
+        </label>
+        <button class="btn" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></button>
       </form>
-      <a class="reviews" href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Avaliações no Google</a>
+      <a class="reviews" href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Avaliações no Google<span class="visually-hidden"> (abre em nova aba)</span></a>
     </div>
     <figure class="photo photo--tall">
       <img src="img/veterinary-physiotherapy-labrador.webp" width="765" height="1020" fetchpriority="high"
@@ -428,7 +432,7 @@
         <img src="img/julia-gross-dogs-garden.webp" width="720" height="663" loading="lazy" style="object-position: 50% 30%"
              alt="Dra. Julia Gross rindo com três cães no gramado">
       </div>
-      <p class="gallery-note"><a href="https://www.instagram.com/motrizfisiovet/" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"/></svg>Mais atendimentos no Instagram</a></p>
+      <p class="gallery-note"><a href="https://www.instagram.com/juliagrossvet/" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"/></svg>Mais atendimentos no Instagram<span class="visually-hidden"> (abre em nova aba)</span></a></p>
     </div>
   </section>
 
@@ -556,9 +560,9 @@
         <p>Agende uma avaliação a domicílio em Florianópolis.</p>
       </div>
       <div class="cta__action">
-        <a class="cta__phone" href="https://wa.me/5541996548614?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank">(41) 99654-8614</a>
-        <a class="btn btn--light" href="https://wa.me/5541996548614?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Chamar no WhatsApp</a>
-        <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank">Ver avaliações no Google</a>
+        <a class="cta__phone" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank">(48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a>
+        <a class="btn btn--light" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Chamar no WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
+        <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank">Ver avaliações no Google<span class="visually-hidden"> (abre em nova aba)</span></a>
       </div>
     </div>
   </section>
@@ -576,29 +580,59 @@
     </div>
     <p>Fisioterapia e reabilitação para cães e gatos a domicílio, em Florianópolis.</p>
     <nav class="social" aria-label="Redes">
-      <a href="https://www.instagram.com/motrizfisiovet/" rel="noopener" target="_blank" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"/></svg></a>
-      <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank" aria-label="Avaliações no Google"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg></a>
+      <a href="https://www.instagram.com/juliagrossvet/" rel="noopener" target="_blank" aria-label="Instagram (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"/></svg></a>
+      <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank" aria-label="Avaliações no Google (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg></a>
     </nav>
   </div>
 </footer>
 
-<a class="floating-cta" href="https://wa.me/5541996548614?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp</a>
+<button class="floating-cta" type="submit" form="agendar"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></button>
 
 <script>
-  document.querySelectorAll("form.booking").forEach(function (form) {
+  (function () {
+    var form = document.querySelector("form.booking");
+    if (!form) return;
+    var d = form.dataset;
+    var text = form.elements.text;
+    var pet = form.querySelector('[data-field="pet"]');
+    var area = form.querySelector('[data-field="area"]');
+    var other = form.querySelector('[data-field="area-other"]');
+    var otherField = other.closest("label");
+
+    // Without this script the fields stay hidden and the button sends the greeting alone.
+    form.querySelectorAll("[data-enhanced]").forEach(function (el) { el.hidden = false; });
+
+    function syncOther() { otherField.hidden = area.value !== "other"; }
+    area.addEventListener("change", syncOther);
+    syncOther();
+
+    // The fields have no name, so only "text" reaches wa.me.
     form.addEventListener("submit", function () {
-      var f = form.elements, d = form.dataset, lines = [d.greeting];
-      var pet = f.pet.value.trim();
-      if (pet) lines.push(d.petLabel + ": " + pet);
-      if (f.area.value) lines.push(d.areaLabel + ": " + f.area.value);
-      f.text.value = lines.join("\n");
-      f.pet.disabled = f.area.disabled = true;
-      setTimeout(function () {
-        f.pet.disabled = f.area.disabled = false;
-        f.text.value = d.greeting;
-      }, 0);
+      var lines = [d.greeting];
+      var petName = pet.value.trim();
+      if (petName) lines.push(d.petLabel + ": " + petName);
+      var where = area.value;
+      if (where === "other") where = other.value.trim() || area.options[area.selectedIndex].text;
+      if (where) lines.push(d.areaLabel + ": " + where);
+      text.value = lines.join("\n");
     });
-  });
+
+    // Phones: the floating button steps aside while the form's own button or the closing call to action is on screen.
+    var pill = document.querySelector(".floating-cta");
+    if (!pill || !("IntersectionObserver" in window)) return;
+    var visible = [];
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var i = visible.indexOf(e.target);
+        if (e.isIntersecting && i < 0) visible.push(e.target);
+        if (!e.isIntersecting && i >= 0) visible.splice(i, 1);
+      });
+      pill.classList.toggle("is-hidden", visible.length > 0);
+    });
+    io.observe(form.querySelector('button[type="submit"]'));
+    var cta = document.querySelector(".cta");
+    if (cta) io.observe(cta);
+  })();
 </script>
 </body>
 </html>
