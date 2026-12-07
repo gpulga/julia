@@ -1,0 +1,86 @@
+# Visual identity · Dra. Julia Gross
+
+In-home physiotherapy and rehabilitation for dogs and cats in Florianópolis, Brazil.
+
+This folder holds the identity rules, the source assets and a script that renders the WhatsApp marketing cards from code. Card copy is in Portuguese, the language of her clients.
+
+## Contents
+
+| Path | What it is |
+| --- | --- |
+| `examples/` | The four rendered cards (promo and partnership, square and Status) |
+| `generate_cards.py` | Renders the cards. Copy, colors and contact data live at the top of the file |
+| `assets/photos/` | Original photos of Julia with patients |
+| `assets/logo/` | Veterinary logo, used as a watermark |
+| `assets/icons/` | Brazil and USA flags |
+| `fonts/` | Inter, Crimson Text and Font Awesome, with their licenses |
+| `copy/messages.md` | Messages sent along with the cards |
+
+## Rendering the cards
+
+Requires Python 3.
+
+```
+pip install -r requirements.txt
+python generate_cards.py
+```
+
+Images are written to `output/`. To render a single card: `python generate_cards.py partnership`.
+
+To add a card, copy one of the blocks in `PIECES` at the end of the file, give it a new key and change the copy. Phone, region, treated conditions and license number are set once at the top of the file and apply to every card.
+
+## Identity rules
+
+### Reading order
+
+1. **Photo** of Julia with a patient, with an 8 px plum border
+2. **What she does**, as the headline: "Fisioterapia e Reabilitação para Cães e Gatos"
+3. A light subtitle about the service, with an outline heart
+4. **Treated conditions** as white cards in a 2×2 grid
+5. **Region** in bold, with a pin
+6. Right column: language pill ("Consultas em 🇧🇷 ou 🇺🇸"), Google QR code, five stars and "Avaliações no Google"
+7. **Plum footer**: name and license on the left as a signature, WhatsApp on the right
+
+Purpose comes before the name: the service is read first, and the name closes the card as a signature.
+
+### Colors: plum and lavender
+
+| Name | Hex | Use |
+| --- | --- | --- |
+| Lavender | `#EEE9F2` | Background |
+| Plum | `#4C2A52` | Headings, footer, photo border, QR code, icons |
+| Ink | `#2E2032` | Body text, region, card text |
+| Muted | `#6E6272` | Subtitles |
+| Line | `#DAD0E0` | Card outlines |
+| Light lilac | `#E2D2E8` | Secondary text in the footer |
+| White | `#FFFFFF` | Cards, pill, QR background, footer name |
+| Star | `#F5B400` | The five stars only |
+
+### Typography
+
+- **Inter** for all body text: SemiBold for headings and region, Medium for cards and the pill, Regular for subtitles, Bold for the phone number.
+- **Crimson Text** for the footer signature only: Bold for "Dra. Julia Gross", SemiBold Italic for "Médica Veterinária · CRMV".
+- **Font Awesome** (Regular) for the outline heart.
+
+### Elements
+
+- **Watermark**: the logo in plum at about 10% opacity, centered behind the text.
+- **Language pill**: white pill with a plum outline, Brazilian flag before the US flag.
+- **Label** (partnership cards only): plum "PARCERIA" pill over the corner of the photo.
+- **QR code**: plum on white, linking to her Google Maps profile. Verified to scan after WhatsApp compression.
+
+### Keep it simple
+
+- No decorative badges, arcs or textures
+- No cream backgrounds or generic blue and green palettes
+- Cards instead of running lists
+- Single-weight icons: the heart stays alone, outline only
+
+## Formats
+
+| Format | Size | Use |
+| --- | --- | --- |
+| Square | 1080 × 1080 | Chats and groups |
+| Status | 1080 × 1920 | WhatsApp Status |
+
+When sending on WhatsApp, tap **HD** before sending so the small text and the QR code stay sharp.
