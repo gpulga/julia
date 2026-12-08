@@ -288,16 +288,16 @@ for i, post in enumerate(POSTS):
 
 # ---------- landing preview ----------
 p = ""
-preview = f"""<section id="blog" class="section" aria-labelledby="blog-title">
-    <div class="wrap">
-      <div class="section-head">
+preview = f"""<section id="blog" class="section section--compact" aria-labelledby="blog-title">
+    <div class="wrap blog-band">
+      <div class="blog-band__intro">
         <h2 id="blog-title">Blog</h2>
         <p>{INTRO}</p>
+        <p class="blog-more"><a class="btn" href="blog/">Ver todos os artigos</a></p>
       </div>
       <ul class="post-list post-list--grid" role="list">
         {chr(10).join('        ' + mini(p, x) for x in POSTS[:4]).strip()}
       </ul>
-      <p class="blog-more"><a class="btn" href="blog/">Ver todos os artigos</a></p>
     </div>
   </section>
 
