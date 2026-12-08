@@ -179,7 +179,7 @@ rows = "\n".join(f"""      <li class="post-row">
         <div class="post-media">{img(p, post, alt=False)}</div>
         <div class="post-row__text">
           <h2><a href="{post['slug']}/">{post['title']}</a></h2>
-          <p class="post-meta">Dra. Julia Gross · <time datetime="{post['date']}">{post['date_pt']}</time> · {post['min']} min de leitura</p>
+          <p class="post-meta">Por Julia Gross · <time datetime="{post['date']}">{post['date_pt']}</time> · {post['min']} min de leitura</p>
           <p>{post['excerpt']}</p>
         </div>
       </li>""" for post in POSTS)
@@ -257,7 +257,7 @@ for i, post in enumerate(POSTS):
         </ol>
       </nav>
       <h1>{post['title']}</h1>
-      <p class="article__meta">Por Dra. Julia Gross · <time datetime="{post['date']}">{post['date_pt']}</time> · {post['min']} min de leitura</p>
+      <p class="article__meta">Por Julia Gross · <time datetime="{post['date']}">{post['date_pt']}</time> · {post['min']} min de leitura</p>
       <figure class="article__cover">{img(p, post, lazy=False)}</figure>
       <div class="prose">
           {render_body(post['body'])}
