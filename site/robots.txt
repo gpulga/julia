@@ -20,4 +20,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://gpulga.github.io/julia/sitemap.xml
+Sitemap: https://fisiovetfloripa.com.br/sitemap.xml

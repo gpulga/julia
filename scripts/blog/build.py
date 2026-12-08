@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from posts import POSTS
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "site")
-BASE = "https://gpulga.github.io/julia/"
+BASE = "https://fisiovetfloripa.com.br/"
 MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 WA = "https://wa.me/5548992106721?text="
 INTRO = "Orientações sobre reabilitação, cuidados em casa e qualidade de vida para cães e gatos."
@@ -331,7 +331,7 @@ open(f"{ROOT}/index.html", "w").write(t)
 
 # ---------- sitemap ----------
 sm = open(f"{ROOT}/sitemap.xml").read()
-sm = re.sub(r'\s*<url>\s*<loc>https://gpulga\.github\.io/julia/blog/.*?</url>', '', sm, flags=re.S)
+sm = re.sub(r'\s*<url>\s*<loc>' + re.escape(BASE) + r'blog/.*?</url>', '', sm, flags=re.S)
 entries = [(BASE + "blog/", POSTS[0]["date"], [BASE + "img/" + x["image"] for x in POSTS])] + [(x["url"], x["date"], [BASE + "img/" + x["image"]]) for x in POSTS]
 add = "".join(f"\n  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>" + "".join(f"\n    <image:image>\n      <image:loc>{im}</image:loc>\n    </image:image>" for im in ims) + "\n  </url>" for u, d, ims in entries)
 sm = sm.replace("\n</urlset>", add + "\n</urlset>")

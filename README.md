@@ -2,7 +2,7 @@
 
 I built this for my fiancée's veterinary physiotherapy practice: in-home rehab for dogs and cats in Florianópolis, Brazil. Website, brand assets and local search, in Portuguese and English.
 
-**Live:** https://gpulga.github.io/julia/
+**Live:** https://fisiovetfloripa.com.br
 
 <p>
   <img src="docs/screenshots/landing.jpg" alt="Landing page: hero with booking form and Google rating" width="49%">
