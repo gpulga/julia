@@ -9,7 +9,7 @@ POSTS = [
 "image": "blog/fisioterapia-veterinaria-florianopolis.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2026-06-30",
 "alt": "Ilustração em traço: M.V. Julia Gross salta de braços abertos no meio de uma estrada",
 "body": [
-("p", "Sou a Julia Gross, médica veterinária (CRMV/SC 12253) com especialização em Fisioterapia Veterinária. Atendo cães e gatos a domicílio em Florianópolis, com foco no Sul da Ilha, em português ou em inglês. Neste artigo, explico como funciona o meu trabalho e para quem ele é indicado."),
+("p", "Sou a Julia Gross, médica veterinária (CRMV/SC 12253) com especialização em Fisioterapia e Reabilitação Veterinária. Atendo cães e gatos a domicílio em Florianópolis, com foco no Sul da Ilha, em português ou em inglês. Neste artigo, explico como funciona o meu trabalho e para quem ele é indicado."),
 ("h2", "O que é a fisioterapia veterinária"),
 ("p", "É a área da medicina veterinária que usa exercícios terapêuticos, técnicas manuais e recursos físicos para aliviar a dor, recuperar o movimento e devolver qualidade de vida a cães e gatos. Ela complementa o acompanhamento clínico e cirúrgico, e o tratamento é sempre feito em conjunto com o veterinário que acompanha o caso."),
 ("h2", "O que eu trato"),
@@ -19,7 +19,7 @@ POSTS = [
   "<strong>Pós-operatório:</strong> recuperação depois de cirurgias ortopédicas, de coluna e outras. Veja também os <a href=\"../pos-operatorio-cuidados-essenciais/\">cuidados essenciais no pós-operatório</a>.",
   "<strong>Pets idosos:</strong> rigidez, dor crônica, perda de massa muscular e dificuldade para levantar, subir escadas ou passear. Leia mais em <a href=\"../pets-idosos-como-cuidar/\">pets idosos: como cuidar da mobilidade e do conforto</a>."
 ]),
-("p", "No atendimento, também faço a avaliação clínica e a leitura dos exames do pet, e uso recursos como a <a href=\"../eletroterapia-e-laserterapia/\">eletroterapia e a laserterapia</a> e os materiais de <a href=\"../cinesioterapia-exercicios-terapeuticos/\">cinesioterapia</a>, todos levados até a sua casa."),
+("p", "No atendimento, também faço a avaliação clínica e a interpretação dos exames do pet, e uso recursos como a <a href=\"../eletroterapia-e-laserterapia/\">eletroterapia e a laserterapia</a> e os materiais de <a href=\"../cinesioterapia-exercicios-terapeuticos/\">cinesioterapia</a>, todos levados até a sua casa."),
 ("h2", "Por que o atendimento é em casa"),
 ("p", "Sem transporte e sem sala de espera, o pet fica mais tranquilo, o que é especialmente importante para gatos, pets idosos e pacientes no pós-operatório. Em casa, também consigo avaliar o ambiente real do pet, como o piso, as escadas e os móveis, e adaptar os exercícios à rotina da família. Expliquei cada etapa em <a href=\"../atendimento-humanizado-fisioterapia-em-casa/\">como funciona a fisioterapia veterinária em casa</a>."),
 ("h2", "Bairros atendidos em Florianópolis"),
@@ -27,7 +27,7 @@ POSTS = [
 ("h2", "Atendimento em português e em inglês"),
 ("p", "As consultas podem ser em português ou em inglês, o que facilita o atendimento de famílias estrangeiras que vivem em Florianópolis."),
 ("h2", "Formação"),
-("p", "Sou formada em Medicina Veterinária pela UniBrasil, em 2023, e especializada em Fisioterapia Veterinária pela Fisiocare. Antes da fisioterapia, atuei em clínica geral e em plantões, em Curitiba e na Grande Florianópolis."),
+("p", "Sou formada em Medicina Veterinária pela UniBrasil, em 2023, e especializada em Fisioterapia e Reabilitação Veterinária pela Fisiocare. Antes da fisioterapia, atuei em clínica geral e em plantões, em Curitiba e na Grande Florianópolis."),
 ("h2", "Como agendar"),
 ("p", "O agendamento é feito pelo WhatsApp, no (48) 99210-6721. A primeira visita é uma avaliação completa e, a partir dela, montamos o plano de sessões. O valor depende do caso e do plano definido na avaliação, e informo os valores pelo WhatsApp."),
 ]},
@@ -76,7 +76,7 @@ POSTS = [
 ("h2", "Como funciona, passo a passo"),
 ("ol", [
   "<strong>Conversa pelo WhatsApp.</strong> Você me conta o histórico do pet e combinamos o melhor horário.",
-  "<strong>Avaliação em casa.</strong> Avalio dor, movimento, força e musculatura, leio os exames e relatórios disponíveis e definimos juntos os objetivos do tratamento.",
+  "<strong>Avaliação em casa.</strong> Avalio dor, movimento, força e musculatura, interpreto os exames e relatórios disponíveis e definimos juntos os objetivos do tratamento.",
   "<strong>Plano de tratamento.</strong> Indico a frequência das sessões e as técnicas adequadas para o caso.",
   "<strong>Acompanhamento.</strong> Registro a evolução, deixo exercícios para o dia a dia e, quando necessário, converso com o veterinário que acompanha o pet."
 ]),
@@ -191,7 +191,7 @@ POSTS = [
 ("h2", "Peso e movimento na medida certa"),
 ("p", "O excesso de peso aumenta a carga sobre as articulações, por isso vale conversar com o veterinário sobre a alimentação adequada para essa fase. Quanto à atividade, passeios mais curtos e frequentes costumam funcionar melhor do que um passeio longo, e exercícios de impacto devem ser evitados. A constância vale mais do que a intensidade."),
 ("h2", "Acompanhamento regular"),
-("p", "Consultas periódicas com o veterinário clínico ajudam a identificar cedo doenças comuns nessa fase. E um cuidado importante: nunca ofereça remédios de uso humano para aliviar a dor do pet. Alguns são tóxicos para cães e gatos, e qualquer medicação deve ser prescrita pelo veterinário."),
+("p", "Consultas periódicas com o veterinário clínico ajudam a identificar cedo doenças comuns nessa fase. E um cuidado importante: nunca ofereça medicações sem orientação de um médico veterinário capacitado."),
 ("h2", "Como a fisioterapia ajuda"),
 ("p", "A fisioterapia contribui para aliviar a dor, manter a força e a amplitude dos movimentos e melhorar o equilíbrio, o que reduz escorregões e quedas. Também oriento a família sobre os cuidados e os exercícios do dia a dia. Em casa, o pet idoso é poupado do transporte e da espera, e o tratamento leva em conta o ambiente onde ele realmente vive."),
 ("p", "Se você reconheceu algum desses sinais no seu pet, me chame no WhatsApp. Uma avaliação ajuda a entender o que está acontecendo e o que pode ser feito."),
@@ -216,7 +216,7 @@ POSTS = [
 ("h2", "O que é a laserterapia"),
 ("p", "A laserterapia, também chamada de fotobiomodulação, usa luz de baixa potência para estimular processos das células. É indicada para ajudar no alívio da dor, na redução da inflamação e na cicatrização de tecidos. Não tem relação com o laser cirúrgico: não corta e não deve causar desconforto."),
 ("h2", "Como é uma sessão de laserterapia"),
-("p", "O aparelho é posicionado sobre a região a ser tratada por alguns minutos. A aplicação é indolor, e muitos pets relaxam durante o procedimento. O feixe nunca é direcionado aos olhos, e a proteção ocular faz parte da rotina de segurança. A laserterapia pode ser combinada com exercícios e outras técnicas na mesma sessão."),
+("p", "O aparelho é posicionado sobre a região a ser tratada por alguns segundos. A aplicação é indolor, e muitos pets relaxam durante o procedimento. O feixe nunca é direcionado aos olhos, e a proteção ocular faz parte da rotina de segurança. A laserterapia pode ser combinada com exercícios e outras técnicas na mesma sessão."),
 ("h2", "Quando esses recursos não são indicados"),
 ("p", "Como qualquer tratamento, eles têm contraindicações, e é por isso que a avaliação vem antes. Alguns exemplos:"),
 ("ul", [
