@@ -1,11 +1,12 @@
 """Blog cover generator. Usage (needs pillow, numpy, scipy):
-    python3 scripts/blog/illustrate.py <photo> site/img/blog/<slug>.webp <vertical focus 0-1> <seed> [ink threshold, default -0.004; lower = fewer lines]
+    python3 scripts/blog/illustrate.py <photo> site/img/blog/<slug>.webp <seed> [ink threshold, default -0.004; lower = fewer lines]
 
 Also writes a JPEG copy to site/img/blog/og/ for share previews.
 
-Turns a photo into a hand-drawn editorial illustration in the site palette:
-plum ink outlines (XDoG) with wobble, cross-hatching in the shadows, lavender/lilac
-watercolor washes with painted (noisy) edges and granulation, on lightly textured paper."""
+Turns a photo into a hand-drawn editorial illustration in the site palette: the whole photo is
+fitted to the height of a 1200x800 sheet, drawn with plum ink outlines (XDoG) with wobble,
+hatching in the shadows and lavender/lilac washes, and fades into the paper toward the edges
+(a vignette with an irregular, painted border), so every cover shares one layout."""
 import os
 import sys
 import numpy as np
@@ -33,24 +34,34 @@ def smoothstep(a, b, x):
     return t * t * (3 - 2 * t)
 
 
-def draw(src, dst, fy, seed, ink_eps=-0.004):
+def draw(src, dst, seed, ink_eps=-0.004):
     rng = np.random.default_rng(seed)
     im = Image.open(src).convert("RGB")
     w, h = im.size
-    if w / h > W / H:
-        cw = round(h * W / H); x0 = (w - cw) // 2; im = im.crop((x0, 0, x0 + cw, h))
-    else:
-        ch = round(w * H / W); y0 = round((h - ch) * fy); im = im.crop((0, y0, w, y0 + ch))
-    im = im.resize((W, H), Image.LANCZOS)
+    pw = min(W, round(w * H / h))
+    ph = min(H, round(h * pw / w))
+    im = im.resize((pw, ph), Image.LANCZOS)
     a = np.asarray(im, float) / 255
-    L = a @ [0.299, 0.587, 0.114]
-    lo, hi = np.percentile(L, [2, 98])
-    L = np.clip((L - lo) / (hi - lo), 0, 1)
+    Lp = a @ [0.299, 0.587, 0.114]
+    lo, hi = np.percentile(Lp, [2, 98])
+    Lp = np.clip((Lp - lo) / (hi - lo), 0, 1)
+    x0, y0 = (W - pw) // 2, (H - ph) // 2
+    L = np.ones((H, W))
+    L[y0:y0 + ph, x0:x0 + pw] = Lp
+    # edge-padded copy for filtering, so the photo border does not draw a line
+    Lf = np.pad(Lp, ((y0, H - ph - y0), (x0, W - pw - x0)), mode="edge")
+    # vignette: drawing fades into the paper toward the photo's sides, with a painted edge
+    yy0, xx0 = np.mgrid[0:H, 0:W].astype(float)
+    rx, ry = pw / 2 * 0.98, H / 2 * 1.35
+    r = ((np.abs(xx0 - W / 2) / rx) ** 4 + (np.abs(yy0 - H / 2) / ry) ** 4) ** 0.25
+    r += noise(rng, 22, 0.035) + noise(rng, 6, 0.012)
+    vig = smoothstep(0.98, 0.7, r)
 
     # watercolor washes: soft tone, posterized with painted, noisy thresholds
-    base = smooth(ndi.median_filter(L, 9), 4)
-    t = base + noise(rng, 40, 0.03) + noise(rng, 9, 0.008)
-    levels = [0.6, 0.33]
+    base = smooth(ndi.median_filter(Lf, 13), 5)
+    t = base + noise(rng, 40, 0.025) + noise(rng, 9, 0.006)
+    t = 1 - (1 - t) * vig
+    levels = [0.56, 0.3]
     col = np.broadcast_to(PAPER, (H, W, 3)).copy()
     edge = np.zeros((H, W))
     for thr, c in zip(levels, WASH):
@@ -74,10 +85,10 @@ def draw(src, dst, fy, seed, ink_eps=-0.004):
     ts = base
     h1 = hatch(np.pi / 3.2, 6.0, seed + 1) * smoothstep(0.26, 0.14, ts)
     h2 = hatch(-np.pi / 4, 6.5, seed + 2) * smoothstep(0.1, 0.03, ts)
-    hat = np.clip(h1 + h2, 0, 1) * 0.5
+    hat = np.clip(h1 + h2, 0, 1) * 0.5 * smoothstep(0.85, 0.6, r)
 
     # ink outlines: XDoG on the lightly smoothed image, wobbled and cleaned of specks
-    Ls = smooth(ndi.median_filter(L, 5), 0.8)
+    Ls = smooth(ndi.median_filter(Lf, 5), 0.8)
     D = smooth(Ls, 1.8) - 0.985 * smooth(Ls, 2.9)
     ink = np.clip(-np.tanh(160 * (D - ink_eps)), 0, 1)
     lab, n = ndi.label(ink > 0.35)
@@ -87,7 +98,7 @@ def draw(src, dst, fy, seed, ink_eps=-0.004):
         ink *= ndi.binary_dilation(keep[lab], iterations=1)
     dx, dy = noise(rng, 10, 1.1), noise(rng, 10, 1.1)
     ink = ndi.map_coordinates(ink, [yy + dy, xx + dx], order=1, mode="nearest")
-    ink *= 0.72 + 0.28 * smoothstep(-1, 1, noise(rng, 14))
+    ink *= (0.72 + 0.28 * smoothstep(-1, 1, noise(rng, 14))) * smoothstep(0.96, 0.78, r)
 
     out = col * (1 - hat[..., None]) + INK * hat[..., None]
     out = out * (1 - ink[..., None]) + INK * ink[..., None]
@@ -101,4 +112,4 @@ def draw(src, dst, fy, seed, ink_eps=-0.004):
 
 
 if __name__ == "__main__":
-    draw(sys.argv[1], sys.argv[2], float(sys.argv[3]), int(sys.argv[4]), *(float(x) for x in sys.argv[5:]))
+    draw(sys.argv[1], sys.argv[2], int(sys.argv[3]), *(float(x) for x in sys.argv[4:]))

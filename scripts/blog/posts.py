@@ -7,7 +7,7 @@ POSTS = [
 "short": "Fisioterapia veterinária em Florianópolis",
 "excerpt": "Fisioterapia e reabilitação para cães e gatos a domicílio no Sul da Ilha, em Florianópolis: quem sou, o que trato, os bairros atendidos e como agendar a primeira avaliação.",
 "image": "blog/fisioterapia-veterinaria-florianopolis.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2026-06-30",
-"alt": "Ilustração em traço: Dra. Julia Gross mostra o estetoscópio em primeiro plano",
+"alt": "Ilustração em traço: Dra. Julia Gross salta de braços abertos no meio de uma estrada",
 "body": [
 ("p", "Sou a Dra. Julia Gross, médica veterinária (CRMV/SC 12253) com especialização em Fisioterapia Veterinária. Atendo cães e gatos a domicílio em Florianópolis, com foco no Sul da Ilha, em português ou em inglês. Neste artigo, explico como funciona o meu trabalho e para quem ele é indicado."),
 ("h2", "O que é a fisioterapia veterinária"),
@@ -202,7 +202,7 @@ POSTS = [
 "short": "Eletroterapia e laserterapia",
 "excerpt": "Dois recursos que complementam os exercícios no controle da dor, da inflamação e da força muscular. Entenda o que são, quando são indicados e como é a sessão.",
 "image": "blog/eletroterapia-e-laserterapia.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2024-09-10",
-"alt": "Ilustração em traço: Dra. Julia Gross sorri com um cachorro preto no colo",
+"alt": "Ilustração em traço: Dra. Julia Gross mostra o estetoscópio em primeiro plano",
 "body": [
 ("p", "Além dos exercícios e das técnicas manuais, a fisioterapia veterinária conta com recursos físicos que ajudam no controle da dor, da inflamação e da força muscular. Dois dos mais usados são a eletroterapia e a laserterapia. Eles complementam o tratamento, não o substituem, e só são indicados depois da avaliação."),
 ("h2", "O que é a eletroterapia"),
