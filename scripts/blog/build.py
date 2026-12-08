@@ -88,7 +88,7 @@ def header(p, current):
   <div class="wrap topbar__inner">
     <ul class="topbar__info" role="list" aria-label="Contato">
       <li><a href="{wa_link(GREETING)}" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>(48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a></li>
-      <li class="topbar__more"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Sul da Ilha, Florianópolis</li>
+      <li class="topbar__more"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Florianópolis, SC</li>
       <li class="topbar__more topbar__visit"><svg class="icon" aria-hidden="true"><use href="#i-house-line"/></svg>Atendimento a domicílio com horário marcado</li>
     </ul>
     <div class="topbar__social">
