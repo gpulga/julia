@@ -435,6 +435,21 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 .cta a:not(.btn) { color: var(--white); }
 .cta :focus-visible { outline-color: var(--white); }
 
+/* Top strip: contact line above the header, in the palette's lightest tone */
+.topbar { background: var(--lilac); color: var(--plum-deep); font-size: .85rem; font-weight: 500; }
+.topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 40px; }
+.topbar__info { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-6); list-style: none; margin: 0; padding: 0; }
+.topbar__info li, .topbar__info a { display: inline-flex; align-items: center; gap: var(--space-2); }
+.topbar a { color: inherit; text-decoration: none; }
+.topbar a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.topbar .icon { width: 18px; height: 18px; color: var(--plum); }
+.topbar__social { display: flex; gap: var(--space-1); margin-right: calc(var(--space-2) * -1); }
+.topbar__social a { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 999px; }
+.topbar__social a:hover { background: rgba(76, 42, 82, .1); }
+.topbar :focus-visible { outline-color: var(--plum); }
+@media (max-width: 960px) { .topbar__info .topbar__visit { display: none; } }
+@media (max-width: 600px) { .topbar__info .topbar__more { display: none; } }
+
 /* Footer */
 .site-footer { background: var(--ink); color: var(--lilac); }
 .site-footer__inner { display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: space-between; align-items: center; padding-top: var(--space-6); padding-bottom: var(--space-6); }
@@ -563,7 +578,9 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
   html { scroll-padding-top: 16px; }
   .site-header { position: static; }
   .site-header .signature__name { font-size: 1.2rem; white-space: nowrap; }
-  .site-header .signature__title { display: none; }
+  .site-header .brand img { height: 38px; }
+  .site-header__inner { column-gap: var(--space-4); }
+  .site-header .signature__title { font-size: .82rem; }
   .photo-rating { top: auto; right: auto; left: var(--space-4); bottom: var(--space-4); }
   .promise { outline-offset: 6px; }
   .photo--hero { margin: 8px 8px 0; }

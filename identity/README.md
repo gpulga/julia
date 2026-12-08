@@ -60,7 +60,7 @@ Purpose comes before the name: the service is read first, and the name closes th
 
 - **Cards (WhatsApp pieces):** **Inter** for body text (SemiBold for headings and region, Medium for cards and the pill, Regular for subtitles, Bold for the phone number) and **Crimson Text** for the signature (Bold "Dra. Julia Gross", SemiBold Italic "Médica Veterinária · CRMV").
 - **Website:** **Lora** (500 to 700) for headings, the name and license in the signature, step numbers (italic) and neighborhood names; **DM Sans** (400 to 700) for body text, the menu, buttons and forms. Both are self-hosted variable WOFF2 files in `site/fonts/`.
-- **Name in English:** the signature stays "Dra. Julia Gross" (it is the brand); English running text, titles and alt text say "Dr. Julia Gross".
+- **Name on the website (since 07/12):** brand "Fisio Vet Floripa" with "M.V. Julia Gross" below it, in the header and footer; "Dra." is no longer used on the site. English running text still says "Dr. Julia Gross". The WhatsApp cards still sign "Dra. Julia Gross" until they are regenerated.
 - **Font Awesome** (Regular) for the outline heart.
 
 ### Elements

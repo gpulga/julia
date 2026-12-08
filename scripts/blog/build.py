@@ -14,7 +14,7 @@ INTRO = "Orientações sobre reabilitação, cuidados em casa e qualidade de vid
 
 landing = open(f"{ROOT}/index.html").read()
 SPRITE = "\n".join(re.search(r'<symbol id="%s".*?</symbol>' % i, landing, re.S).group(0)
-                   for i in ("i-whatsapp-logo", "i-whatsapp-fill", "i-instagram-logo", "i-google-logo"))
+                   for i in ("i-whatsapp-logo", "i-whatsapp-fill", "i-instagram-logo", "i-google-logo", "i-map-pin", "i-house-line"))
 
 
 def words(post):
@@ -56,7 +56,7 @@ def head(title, desc, canonical, p, jsonld, og_img, preload_img=None):
   <meta property="og:type" content="article">
   <meta property="og:url" content="{canonical}">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="Dra. Julia Gross · Fisioterapia Veterinária">
+  <meta property="og:site_name" content="Fisio Vet Floripa">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
   <meta property="og:image" content="{BASE}img/{og_img}">
@@ -84,13 +84,26 @@ def head(title, desc, canonical, p, jsonld, og_img, preload_img=None):
 def header(p, current):
     cur = ' aria-current="page"' if current == "index" else ' aria-current="true"'
     return f"""
+<div class="topbar">
+  <div class="wrap topbar__inner">
+    <ul class="topbar__info" role="list" aria-label="Contato">
+      <li><a href="{wa_link(GREETING)}" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>(48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a></li>
+      <li class="topbar__more"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Sul da Ilha, Florianópolis</li>
+      <li class="topbar__more topbar__visit"><svg class="icon" aria-hidden="true"><use href="#i-house-line"/></svg>Atendimento a domicílio com horário marcado</li>
+    </ul>
+    <div class="topbar__social">
+      <a href="https://www.instagram.com/juliagrossvet/" rel="noopener" target="_blank" aria-label="Instagram (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"/></svg></a>
+      <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank" aria-label="Avaliações no Google (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg></a>
+    </div>
+  </div>
+</div>
 <header class="site-header">
   <div class="wrap site-header__inner">
-    <a class="brand" href="{p}" aria-label="Dra. Julia Gross, início">
+    <a class="brand" href="{p}" aria-label="Fisio Vet Floripa, M.V. Julia Gross, início">
       <img src="{p}img/logo-mark-light.svg" alt="" width="66" height="44">
       <span class="signature">
-        <span class="signature__name">Dra. Julia Gross</span>
-        <span class="signature__title">Fisioterapia Veterinária</span>
+        <span class="signature__name">Fisio Vet Floripa</span>
+        <span class="signature__title">M.V. Julia Gross</span>
       </span>
     </a>
     <nav class="nav" aria-label="Seções">
@@ -135,8 +148,8 @@ def footer(p, message):
     <div class="brand">
       <img src="{p}img/logo-mark-light.svg" alt="" width="72" height="48">
       <div class="signature signature--footer">
-        <span class="signature__name">Dra. Julia Gross</span>
-        <span class="signature__title">Médica Veterinária, CRMV/SC 12253</span>
+        <span class="signature__name">Fisio Vet Floripa</span>
+        <span class="signature__title">M.V. Julia Gross · CRMV/SC 12253</span>
       </div>
     </div>
     <p>Fisioterapia e reabilitação para cães e gatos a domicílio, em Florianópolis.</p>
@@ -147,7 +160,7 @@ def footer(p, message):
   </div>
   <nav class="wrap site-footer__nav" aria-label="Rodapé"><a href="{p}#servicos">Serviços</a><a href="{p}#como-funciona">Como funciona</a><a href="{p}#sobre">Sobre</a><a href="{p}#regiao">Região</a><a href="{p}#duvidas">Dúvidas</a><a href="{p}blog/">Blog</a></nav>
   <div class="wrap site-footer__legal">
-    <p>© 2026 Dra. Julia Gross. Todos os direitos reservados. · <a href="{p}privacidade/">Política de privacidade</a></p>
+    <p>© 2026 M.V. Julia Gross. Todos os direitos reservados. · <a href="{p}privacidade/">Política de privacidade</a></p>
     <p><a href="{wa_link(GREETING)}" rel="noopener" target="_blank">WhatsApp (48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a> · Florianópolis, SC</p>
   </div>
 </footer>
@@ -174,9 +187,9 @@ def mini(p, post, level="h3"):
         </li>"""
 
 
-GREETING = "Olá, Dra. Julia! Vim pelo site e gostaria de agendar uma avaliação."
-PUBLISHER = {"@type": "VeterinaryCare", "@id": BASE + "#practice", "name": "Dra. Julia Gross · Fisioterapia Veterinária", "url": BASE, "logo": BASE + "img/logo.png"}
-AUTHOR = {"@type": "Person", "name": "Julia Gross", "honorificPrefix": "Dra.", "jobTitle": "Médica Veterinária", "url": BASE + "#sobre"}
+GREETING = "Olá, Julia! Vim pelo site e gostaria de agendar uma avaliação."
+PUBLISHER = {"@type": "VeterinaryCare", "@id": BASE + "#practice", "name": "M.V. Julia Gross · Fisioterapia Veterinária", "url": BASE, "logo": BASE + "img/logo.png"}
+AUTHOR = {"@type": "Person", "name": "Julia Gross", "honorificPrefix": "M.V.", "jobTitle": "Médica Veterinária", "url": BASE + "#sobre"}
 
 # ---------- blog index ----------
 p = "../"
@@ -189,15 +202,15 @@ rows = "\n".join(f"""      <li class="post-row">
         </div>
       </li>""" for post in POSTS)
 blog_ld = [{
-    "@context": "https://schema.org", "@type": "Blog", "@id": BASE + "blog/#blog", "name": "Blog · Dra. Julia Gross",
+    "@context": "https://schema.org", "@type": "Blog", "@id": BASE + "blog/#blog", "name": "Blog · M.V. Julia Gross",
     "description": INTRO, "url": BASE + "blog/", "inLanguage": "pt-BR", "publisher": PUBLISHER,
     "blogPost": [{"@type": "BlogPosting", "headline": x["title"], "url": x["url"], "datePublished": x["date"], "image": BASE + "img/" + x["image"], "author": AUTHOR} for x in POSTS],
 }, {
     "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE},
         {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + "blog/"}]}]
-html = head("Blog · Fisioterapia Veterinária | Dra. Julia Gross",
-            "Artigos da Dra. Julia Gross sobre fisioterapia veterinária: pós-operatório, pets idosos, cinesioterapia, eletroterapia e laserterapia, e o atendimento a domicílio.",
+html = head("Blog · Fisioterapia Veterinária | M.V. Julia Gross",
+            "Artigos da M.V. Julia Gross sobre fisioterapia veterinária: pós-operatório, pets idosos, cinesioterapia, eletroterapia e laserterapia, e o atendimento a domicílio.",
             BASE + "blog/", p, blog_ld, og(POSTS[0]))
 html += header(p, "index")
 html += f"""
@@ -236,7 +249,7 @@ def render_body(blocks):
 p = "../../"
 for i, post in enumerate(POSTS):
     others = [POSTS[(i + k) % len(POSTS)] for k in (1, 2, 3)]
-    msg = f"Olá, Dra. Julia! Vim pelo site, li o artigo \"{post['short']}\" e gostaria de agendar uma avaliação."
+    msg = f"Olá, Julia! Vim pelo site, li o artigo \"{post['short']}\" e gostaria de agendar uma avaliação."
     ld = [{
         "@context": "https://schema.org", "@type": "BlogPosting", "@id": post["url"] + "#post",
         "headline": post["title"], "description": post["excerpt"], "image": [BASE + "img/" + post["image"]],
@@ -247,7 +260,7 @@ for i, post in enumerate(POSTS):
             {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + "blog/"},
             {"@type": "ListItem", "position": 3, "name": post["short"], "item": post["url"]}]}]
-    html = head(f"{post['title']} | Dra. Julia Gross", post["excerpt"], post["url"], p, ld, og(post), preload_img=f"{p}img/{post['image']}")
+    html = head(f"{post['title']} | M.V. Julia Gross", post["excerpt"], post["url"], p, ld, og(post), preload_img=f"{p}img/{post['image']}")
     html += header(p, "post")
     related = "\n        ".join(mini(p, o) for o in others)
     html += f"""
@@ -269,8 +282,8 @@ for i, post in enumerate(POSTS):
       </div>
       <div class="signature sign-off article__author">
         <img class="sign-off__seal" src="{p}img/vet-symbol-seal.png" width="52" height="52" loading="lazy" alt="">
-        <span class="signature__name">Dra. Julia Gross</span>
-        <span class="signature__title">Médica Veterinária, CRMV/SC 12253</span>
+        <span class="signature__name">M.V. Julia Gross</span>
+        <span class="signature__title">Fisioterapia Veterinária · CRMV/SC 12253</span>
       </div>
       <p class="article__note">Este conteúdo é informativo e não substitui a avaliação de um médico veterinário.</p>
     </div>

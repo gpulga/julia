@@ -7,9 +7,9 @@ POSTS = [
 "short": "Fisioterapia veterinária em Florianópolis",
 "excerpt": "Fisioterapia e reabilitação para cães e gatos a domicílio no Sul da Ilha, em Florianópolis: quem sou, o que trato, os bairros atendidos e como agendar a primeira avaliação.",
 "image": "blog/fisioterapia-veterinaria-florianopolis.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2026-06-30",
-"alt": "Ilustração em traço: Dra. Julia Gross salta de braços abertos no meio de uma estrada",
+"alt": "Ilustração em traço: M.V. Julia Gross salta de braços abertos no meio de uma estrada",
 "body": [
-("p", "Sou a Dra. Julia Gross, médica veterinária (CRMV/SC 12253) com especialização em Fisioterapia Veterinária. Atendo cães e gatos a domicílio em Florianópolis, com foco no Sul da Ilha, em português ou em inglês. Neste artigo, explico como funciona o meu trabalho e para quem ele é indicado."),
+("p", "Sou a Julia Gross, médica veterinária (CRMV/SC 12253) com especialização em Fisioterapia Veterinária. Atendo cães e gatos a domicílio em Florianópolis, com foco no Sul da Ilha, em português ou em inglês. Neste artigo, explico como funciona o meu trabalho e para quem ele é indicado."),
 ("h2", "O que é a fisioterapia veterinária"),
 ("p", "É a área da medicina veterinária que usa exercícios terapêuticos, técnicas manuais e recursos físicos para aliviar a dor, recuperar o movimento e devolver qualidade de vida a cães e gatos. Ela complementa o acompanhamento clínico e cirúrgico, e o tratamento é sempre feito em conjunto com o veterinário que acompanha o caso."),
 ("h2", "O que eu trato"),
@@ -37,7 +37,7 @@ POSTS = [
 "short": "Minha experiência no Sul da Ilha",
 "excerpt": "Como é atender cães e gatos em casa no Sul da Ilha: o carro que vira consultório, as casas perto da praia, o ritmo da região e o que muda quando a reabilitação acontece onde o pet vive.",
 "image": "blog/medica-veterinaria-no-sul-da-ilha.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2026-12-03",
-"alt": "Ilustração em traço: Dra. Julia Gross agachada ao lado de um cachorro branco e preto, sorrindo",
+"alt": "Ilustração em traço: M.V. Julia Gross agachada ao lado de um cachorro branco e preto, sorrindo",
 "body": [
 ("p", "Atender a domicílio no Sul da Ilha mudou a forma como eu trabalho. Em vez de esperar o paciente chegar, sou eu que chego até ele, e isso traz aprendizados que a rotina de clínica não mostra. Reuni aqui algumas observações desse dia a dia."),
 ("h2", "O consultório vai no carro"),
@@ -59,7 +59,7 @@ POSTS = [
 "short": "Atendimento humanizado em casa",
 "excerpt": "Sem transporte e sem sala de espera, a reabilitação acontece onde o pet vive. Veja como é cada etapa do atendimento a domicílio e por que o ambiente faz diferença no tratamento.",
 "image": "blog/atendimento-humanizado-fisioterapia-em-casa.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2026-04-14",
-"alt": "Ilustração em traço: Dra. Julia Gross sentada no chão acaricia um cachorro durante a sessão em casa",
+"alt": "Ilustração em traço: M.V. Julia Gross sentada no chão acaricia um cachorro durante a sessão em casa",
 "body": [
 ("p", "Para muitos cães e gatos, sair de casa já é parte do problema: a caixa de transporte, o carro, os cheiros e os sons da clínica. Quando o pet sente dor ou está se recuperando de uma cirurgia, esse estresse pesa ainda mais. O atendimento a domicílio parte de uma ideia simples: a reabilitação pode acontecer onde o pet vive, no ritmo dele."),
 ("h2", "O que significa um atendimento humanizado"),
@@ -92,7 +92,7 @@ POSTS = [
 "short": "Mitos e verdades",
 "excerpt": "Fisioterapia é só para depois de cirurgia? Gato pode fazer? Dói? Esclareço as dúvidas mais comuns de quem está pensando em começar o tratamento.",
 "image": "blog/mitos-e-verdades-fisioterapia-veterinaria.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2025-10-21",
-"alt": "Ilustração em traço: Dra. Julia Gross, de beca e capelo, recebe um beijo de um cachorro branco no colo",
+"alt": "Ilustração em traço: M.V. Julia Gross, de beca e capelo, recebe um beijo de um cachorro branco no colo",
 "body": [
 ("p", "A fisioterapia veterinária cresceu muito nos últimos anos, mas ainda gera dúvidas. Reuni aqui as perguntas que mais ouço dos tutores, separando o que é mito do que é verdade."),
 ("h2", "“A fisioterapia é só para depois de uma cirurgia.” Mito"),
@@ -121,7 +121,7 @@ POSTS = [
 "short": "Cuidados no pós-operatório",
 "excerpt": "Repouso na medida certa, piso seguro e atenção aos sinais de alerta. Um guia prático para as primeiras semanas depois da cirurgia e o papel da fisioterapia na recuperação.",
 "image": "blog/pos-operatorio-cuidados-essenciais.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2025-07-08",
-"alt": "Ilustração em traço: Dra. Julia Gross, de jaleco, segura um filhote malhado no colo",
+"alt": "Ilustração em traço: M.V. Julia Gross, de jaleco, segura um filhote malhado no colo",
 "body": [
 ("p", "A cirurgia é só uma parte do tratamento. O que acontece em casa nas semanas seguintes tem grande peso no resultado. Reuni aqui os cuidados mais importantes para esse período. Eles não substituem as orientações do cirurgião, que conhece os detalhes do caso e deve ser sempre a primeira referência."),
 ("h2", "Siga à risca as orientações do cirurgião"),
@@ -165,7 +165,7 @@ POSTS = [
 "short": "Pets idosos",
 "excerpt": "Rigidez ao levantar, medo de escada, cansaço no passeio: nem tudo é “coisa da idade”. Veja os sinais de dor, as adaptações simples em casa e como a fisioterapia ajuda.",
 "image": "blog/pets-idosos-como-cuidar.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2025-02-18",
-"alt": "Ilustração em traço: Dra. Julia Gross segura um yorkshire no colo",
+"alt": "Ilustração em traço: M.V. Julia Gross segura um yorkshire no colo",
 "body": [
 ("p", "Envelhecer traz mudanças naturais: o pet dorme mais, brinca menos e prefere passeios mais curtos. Mas dor e dificuldade para se movimentar não precisam ser aceitas como parte da idade. Muitas vezes, elas têm tratamento, e pequenas mudanças na rotina já fazem diferença."),
 ("h2", "Sinais de que algo incomoda"),
@@ -202,7 +202,7 @@ POSTS = [
 "short": "Eletroterapia e laserterapia",
 "excerpt": "Dois recursos que complementam os exercícios no controle da dor, da inflamação e da força muscular. Entenda o que são, quando são indicados e como é a sessão.",
 "image": "blog/eletroterapia-e-laserterapia.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2024-09-10",
-"alt": "Ilustração em traço: Dra. Julia Gross mostra o estetoscópio em primeiro plano",
+"alt": "Ilustração em traço: M.V. Julia Gross mostra o estetoscópio em primeiro plano",
 "body": [
 ("p", "Além dos exercícios e das técnicas manuais, a fisioterapia veterinária conta com recursos físicos que ajudam no controle da dor, da inflamação e da força muscular. Dois dos mais usados são a eletroterapia e a laserterapia. Eles complementam o tratamento, não o substituem, e só são indicados depois da avaliação."),
 ("h2", "O que é a eletroterapia"),
@@ -237,7 +237,7 @@ POSTS = [
 "short": "Cinesioterapia",
 "excerpt": "Exercícios planejados para recuperar força, equilíbrio e amplitude de movimento. Conheça os tipos de exercício, para quem a cinesioterapia é indicada e como continuar em casa.",
 "image": "blog/cinesioterapia-exercicios-terapeuticos.webp", "w": 1200, "h": 800, "pos": "50% 50%", "date": "2024-05-22",
-"alt": "Ilustração em traço: Dra. Julia Gross correndo em uma prova de rua",
+"alt": "Ilustração em traço: M.V. Julia Gross correndo em uma prova de rua",
 "body": [
 ("p", "Cinesioterapia quer dizer, literalmente, terapia pelo movimento. É a base da fisioterapia veterinária: exercícios terapêuticos planejados a partir da avaliação de cada pet, com objetivos claros e progressão gradual."),
 ("h2", "Para que serve"),
