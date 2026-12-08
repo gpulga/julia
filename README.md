@@ -8,14 +8,6 @@ Website and brand system for an in-home veterinary physiotherapy practice in Flo
 
 ![Blog preview and footer](docs/screenshots/blog-and-footer.jpg)
 
-## The idea
-
-The practice has no clinic to walk into: the vet goes to the patient's home, and every client starts as a search and becomes a WhatsApp conversation. The site has one job, which is turning that search into a message.
-
-- **One conversion path.** Every call to action opens WhatsApp. The booking form has no backend: it composes the message (pet's name, neighborhood) and hands it to WhatsApp, so the visitor only taps send.
-- **Lead attribution without tracking.** Each prefilled message carries a short marker that tells which page and language it came from. No cookies, no analytics, no third-party scripts.
-- **Readable on the first request.** All content is in the HTML the server returns, with no client-side rendering, so search crawlers and AI crawlers read the whole page on the first fetch.
-
 ## Design
 
 A calm, clinical-but-warm look, built to read as a professional practice rather than a template.
