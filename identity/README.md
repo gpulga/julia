@@ -13,7 +13,7 @@ The binary assets (`assets/`, `fonts/`, `examples/`) and `copy/messages.md` are 
 | `examples/` | The four rendered cards (promo and partnership, square and Status) |
 | `generate_cards.py` | Renders the cards. Copy, colors and contact data live at the top of the file |
 | `assets/photos/` | Original photos of Julia with patients |
-| `assets/logo/` | Veterinary logo, used as a watermark |
+| `assets/logo/` | Logo files (the cards no longer use the veterinary logo as a watermark) |
 | `assets/icons/` | Brazil and USA flags |
 | `fonts/` | Inter, Crimson Text and Font Awesome, with their licenses |
 | `copy/messages.md` | Messages sent along with the cards |
@@ -67,7 +67,10 @@ Purpose comes before the name: the service is read first, and the name closes th
 
 ### Elements
 
-- **Watermark**: the logo in plum at about 10% opacity, centered behind the text.
+- **Paws**: the site's paw pattern (`site/img/paw-pattern.svg`) tiled over the card in plum at about 6% opacity, as on the site's hero.
+- **Photo**: the site's "leaf" shape (large round corners top-left and bottom-right, small ones on the others) with a thin plum outline set off from the photo, like the site's hero photo.
+- **Site line**: globe icon and `fisiovetfloripa.com.br` under the region line.
+- **Size**: cards render at twice the 1080-wide design (2160x2160 and 2160x3840) so text, icons and the QR code stay sharp.
 - **Language pill**: white pill with a plum outline, Brazilian flag before the US flag.
 - **Label** (partnership cards only): plum "PARCERIA" pill over the corner of the photo.
 - **QR code**: plum on white, linking to her Google Maps profile. Verified to scan after WhatsApp compression.
