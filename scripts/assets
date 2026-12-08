@@ -1,0 +1,60 @@
+#!/bin/sh
+# Git for the private assets repo (gpulga/julia-assets). It shares this working tree
+# and tracks what .gitignore keeps out of the public repo: photos, logos, fonts, notes.
+#
+#   scripts/assets setup     first run on a machine: clone it and write the missing files
+#   scripts/assets status    after that, any git command: add, commit, push, pull, log...
+#
+# Push assets before the public change that uses them: the deploy reads julia-assets main.
+# A push that only changes assets needs a manual deploy: gh workflow run pages.yml
+set -e
+root=$(cd "$(dirname "$0")/.." && pwd)
+gitdir="$root/.git-assets"
+
+write_exclude() {
+  mkdir -p "$gitdir/info"
+  cat > "$gitdir/info/exclude" <<'PATTERNS'
+# Everything except the asset paths (the same list as the block in .gitignore)
+/*
+!/site/
+/site/*
+!/site/img/
+!/site/fonts/
+!/site/favicon.svg
+!/site/apple-touch-icon.png
+!/identity/
+/identity/*
+!/identity/assets/
+!/identity/fonts/
+!/identity/examples/
+!/identity/copy/
+/identity/copy/*
+!/identity/copy/messages.md
+!/ROADMAP.md
+!/PRODUCT.md
+.DS_Store
+PATTERNS
+}
+
+g() { git --git-dir="$gitdir" --work-tree="$root" "$@"; }
+
+case "${1:-}" in
+  setup)
+    if [ -d "$gitdir" ]; then echo "already set up: $gitdir"; exit 0; fi
+    tmp="$root/.git-assets-clone"
+    git clone --quiet --no-checkout https://github.com/gpulga/julia-assets.git "$tmp"
+    mv "$tmp/.git" "$gitdir" && rmdir "$tmp"
+    write_exclude
+    g reset --quiet            # index from main; files already on disk are kept
+    g checkout-index --all --quiet || true   # write the files that are missing
+    g status --short
+    ;;
+  clean)
+    echo "refused: git clean here would run over the public repo's files" >&2; exit 1
+    ;;
+  *)
+    [ -d "$gitdir" ] || { echo "run scripts/assets setup first" >&2; exit 1; }
+    write_exclude
+    g "$@"
+    ;;
+esac

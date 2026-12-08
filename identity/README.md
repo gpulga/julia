@@ -4,6 +4,8 @@ In-home physiotherapy and rehabilitation for dogs and cats in Florianópolis, Br
 
 This folder holds the identity rules, the source assets and a script that renders the WhatsApp marketing cards from code. Card copy is in Portuguese, the language of her clients.
 
+The binary assets (`assets/`, `fonts/`, `examples/`) and `copy/messages.md` are kept in a private repository and appear here once it is set up (see the root README).
+
 ## Contents
 
 | Path | What it is |

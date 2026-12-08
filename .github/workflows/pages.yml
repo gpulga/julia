@@ -21,6 +21,15 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      - name: Checkout assets (private repo)
+        uses: actions/checkout@v7
+        with:
+          repository: gpulga/julia-assets
+          ssh-key: ${{ secrets.ASSETS_DEPLOY_KEY }}
+          path: _assets
+          persist-credentials: false
+      - name: Merge assets into site/
+        run: cp -R _assets/site/. site/
       - name: Setup Pages
         uses: actions/configure-pages@v6
       - name: Upload site/

@@ -37,7 +37,7 @@ A calm, clinical-but-warm look, built to read as a professional practice rather 
 
 ## Brand assets
 
-`identity/` holds the logo marks (SVG, in fine and bold weights plus an app icon) and a Python script that renders the WhatsApp marketing cards from code with Pillow. Every card's QR code is checked by decoding it with OpenCV after downscaling and JPEG compression, the way WhatsApp would deliver it.
+`identity/` holds the identity rules and a Python script that renders the WhatsApp marketing cards from code with Pillow; the logo marks (SVG, in fine and bold weights plus an app icon), photos and fonts it draws on live in the private assets repository. Every card's QR code is checked by decoding it with OpenCV after downscaling and JPEG compression, the way WhatsApp would deliver it.
 
 ## Tools
 
@@ -53,13 +53,15 @@ A calm, clinical-but-warm look, built to read as a professional practice rather 
 ## Structure
 
 ```
-site/            the website (PT at /, EN at /en/, blog, legal pages, fonts, images)
+site/            the website (PT at /, EN at /en/, blog, legal pages)
 scripts/blog/    blog data and static generator
-identity/        logo, identity rules and WhatsApp card generator
+scripts/assets   git for the private assets repository
+identity/        identity rules and WhatsApp card generator
 docs/            README screenshots and palette
 .github/         deploy workflow
-ROADMAP.md       planned work: leads, partnerships, automation
 ```
+
+Photos, logos, fonts and private notes live in a private repository that mirrors these paths. The deploy workflow checks it out with a read-only deploy key and merges it into `site/` before publishing. Locally it is a second git directory over the same working tree: `scripts/assets setup` once, then `scripts/assets status`, `add`, `commit`, `push`. Without it the pages build but render without images and web fonts.
 
 ## Run locally
 
