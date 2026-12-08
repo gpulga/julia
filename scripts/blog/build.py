@@ -65,8 +65,8 @@ def head(title, desc, canonical, p, jsonld, og_img, preload_img=None):
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{BASE}img/{og_img}">
 
-  <link rel="icon" href="{p}favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="{p}apple-touch-icon.png?v=2">
+  <link rel="icon" href="{p}favicon.svg?v=3" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{p}apple-touch-icon.png?v=3">
   <link rel="preload" as="font" type="font/woff2" href="{p}fonts/dm-sans-latin.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="{p}fonts/lora-latin.woff2" crossorigin>
   <link rel="stylesheet" href="{p}css/style.css">{pre}
