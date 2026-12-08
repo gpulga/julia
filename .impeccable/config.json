@@ -33,6 +33,18 @@
         ],
         "createdAt": "2026-12-07T21:00:27.771Z",
         "reason": "false positive: .faq has only a 1px border-top hairline and its summary children have 16px top padding; rendered scans at 1280 and 390 do not flag it (critique 2026-12-07)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "site/blog/**/index.html",
+          "site/blog/index.html",
+          "site/en/privacy/index.html",
+          "site/privacidade/index.html"
+        ],
+        "createdAt": "2026-12-08T01:43:07.478Z",
+        "reason": "false positive: static scan reads the .topbar strip as flush; it has padding-block 4px plus a 32px min-height with centred content, and the rendered scan at 1280 is clean (07/12)"
       }
     ]
   }
