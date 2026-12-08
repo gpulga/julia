@@ -8,7 +8,7 @@ from posts import POSTS
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "site")
 BASE = "https://gpulga.github.io/julia/"
-DATE, DATE_PT = "2026-12-07", "7 de dezembro de 2026"
+MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 WA = "https://wa.me/5548992106721?text="
 INTRO = "Orientações sobre reabilitação, cuidados em casa e qualidade de vida para cães e gatos."
 
@@ -22,7 +22,10 @@ def words(post):
     return len(re.sub(r"<[^>]+>", "", text).split())
 
 
+POSTS.sort(key=lambda x: x["date"], reverse=True)
 for p in POSTS:
+    y, m, d = map(int, p["date"].split("-"))
+    p["date_pt"] = f"{d} de {MONTHS[m - 1]} de {y}"
     p["min"] = max(1, math.ceil(words(p) / 200))
     p["url"] = f"{BASE}blog/{p['slug']}/"
 
@@ -175,14 +178,14 @@ rows = "\n".join(f"""      <li class="post-row">
         <div class="post-media">{img(p, post, alt=False)}</div>
         <div class="post-row__text">
           <h2><a href="{post['slug']}/">{post['title']}</a></h2>
-          <p class="post-meta">Dra. Julia Gross · <time datetime="{DATE}">{DATE_PT}</time> · {post['min']} min de leitura</p>
+          <p class="post-meta">Dra. Julia Gross · <time datetime="{post['date']}">{post['date_pt']}</time> · {post['min']} min de leitura</p>
           <p>{post['excerpt']}</p>
         </div>
       </li>""" for post in POSTS)
 blog_ld = [{
     "@context": "https://schema.org", "@type": "Blog", "@id": BASE + "blog/#blog", "name": "Blog · Dra. Julia Gross",
     "description": INTRO, "url": BASE + "blog/", "inLanguage": "pt-BR", "publisher": PUBLISHER,
-    "blogPost": [{"@type": "BlogPosting", "headline": x["title"], "url": x["url"], "datePublished": DATE, "image": BASE + "img/" + x["image"], "author": AUTHOR} for x in POSTS],
+    "blogPost": [{"@type": "BlogPosting", "headline": x["title"], "url": x["url"], "datePublished": x["date"], "image": BASE + "img/" + x["image"], "author": AUTHOR} for x in POSTS],
 }, {
     "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE},
@@ -231,7 +234,7 @@ for i, post in enumerate(POSTS):
     ld = [{
         "@context": "https://schema.org", "@type": "BlogPosting", "@id": post["url"] + "#post",
         "headline": post["title"], "description": post["excerpt"], "image": [BASE + "img/" + post["image"]],
-        "datePublished": DATE, "dateModified": DATE, "inLanguage": "pt-BR", "wordCount": words(post),
+        "datePublished": post["date"], "dateModified": post["date"], "inLanguage": "pt-BR", "wordCount": words(post),
         "mainEntityOfPage": post["url"], "author": AUTHOR, "publisher": PUBLISHER, "isPartOf": {"@id": BASE + "blog/#blog"},
     }, {
         "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -253,7 +256,7 @@ for i, post in enumerate(POSTS):
         </ol>
       </nav>
       <h1>{post['title']}</h1>
-      <p class="article__meta">Por Dra. Julia Gross · <time datetime="{DATE}">{DATE_PT}</time> · {post['min']} min de leitura</p>
+      <p class="article__meta">Por Dra. Julia Gross · <time datetime="{post['date']}">{post['date_pt']}</time> · {post['min']} min de leitura</p>
       <figure class="article__cover">{img(p, post, lazy=False)}</figure>
       <div class="prose">
           {render_body(post['body'])}
@@ -314,8 +317,8 @@ open(f"{ROOT}/index.html", "w").write(t)
 # ---------- sitemap ----------
 sm = open(f"{ROOT}/sitemap.xml").read()
 sm = re.sub(r'\s*<url>\s*<loc>https://gpulga\.github\.io/julia/blog/.*?</url>', '', sm, flags=re.S)
-entries = [(BASE + "blog/", [BASE + "img/" + x["image"] for x in POSTS])] + [(x["url"], [BASE + "img/" + x["image"]]) for x in POSTS]
-add = "".join(f"\n  <url>\n    <loc>{u}</loc>\n    <lastmod>{DATE}</lastmod>" + "".join(f"\n    <image:image>\n      <image:loc>{im}</image:loc>\n    </image:image>" for im in ims) + "\n  </url>" for u, ims in entries)
+entries = [(BASE + "blog/", POSTS[0]["date"], [BASE + "img/" + x["image"] for x in POSTS])] + [(x["url"], x["date"], [BASE + "img/" + x["image"]]) for x in POSTS]
+add = "".join(f"\n  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>" + "".join(f"\n    <image:image>\n      <image:loc>{im}</image:loc>\n    </image:image>" for im in ims) + "\n  </url>" for u, d, ims in entries)
 sm = sm.replace("\n</urlset>", add + "\n</urlset>")
 open(f"{ROOT}/sitemap.xml", "w").write(sm)
 
