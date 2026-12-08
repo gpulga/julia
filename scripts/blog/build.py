@@ -145,6 +145,10 @@ def footer(p, message):
       <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank" aria-label="Avaliações no Google (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg></a>
     </nav>
   </div>
+  <div class="wrap site-footer__legal">
+    <p>© 2026 Dra. Julia Gross. Todos os direitos reservados.</p>
+    <p><a href="{wa_link(GREETING)}" rel="noopener" target="_blank">WhatsApp (48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a> · Florianópolis, SC</p>
+  </div>
 </footer>
 
 <a class="whatsapp-float" href="{wa_link(message)}" rel="noopener" target="_blank" aria-label="Agendar pelo WhatsApp (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp-fill"/></svg></a>
