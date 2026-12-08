@@ -457,7 +457,7 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
   -webkit-mask: url("../img/paw-pattern.svg") 0 0 / 720px repeat; mask: url("../img/paw-pattern.svg") 0 0 / 720px repeat;
 }
 .hero.paws::after { left: calc(50% - 50vw); right: calc(50% - 50vw); }
-.section--plum.paws, .cta.paws { --paw: rgba(226, 210, 232, .09); }
+.section--plum.paws { --paw: rgba(226, 210, 232, .09); }
 @media (max-width: 700px) { .paws::after { -webkit-mask-size: 460px; mask-size: 460px; } }
 
 /* Footer */
