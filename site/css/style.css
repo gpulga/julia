@@ -601,6 +601,7 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
 .prose strong { color: var(--ink); font-weight: 600; }
 .article__author { margin-top: var(--space-7); padding-top: var(--space-5); border-top: 1px solid var(--line); }
 .article__note { margin-top: var(--space-4); font-size: .9rem; color: var(--muted); }
+.prose.legal { margin-top: var(--space-6); }
 .related h2 { margin-bottom: var(--space-6); }
 .related .post-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-6); border-top: 0; }
 .related .post-mini { border-top: 1px solid var(--line); border-bottom: 0; }

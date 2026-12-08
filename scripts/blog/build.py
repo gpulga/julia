@@ -146,7 +146,7 @@ def footer(p, message):
     </nav>
   </div>
   <div class="wrap site-footer__legal">
-    <p>© 2026 Dra. Julia Gross. Todos os direitos reservados.</p>
+    <p>© 2026 Dra. Julia Gross. Todos os direitos reservados. · <a href="{p}privacidade/">Política de privacidade</a></p>
     <p><a href="{wa_link(GREETING)}" rel="noopener" target="_blank">WhatsApp (48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a> · Florianópolis, SC</p>
   </div>
 </footer>
