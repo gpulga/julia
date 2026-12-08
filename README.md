@@ -2,9 +2,10 @@
 
 **Live:** https://gpulga.github.io/julia/
 
-![Landing page: hero with booking form and Google rating](docs/screenshots/landing.jpg)
-
-![Blog preview and footer](docs/screenshots/blog-and-footer.jpg)
+<p>
+  <img src="docs/screenshots/landing.jpg" alt="Landing page: hero with booking form and Google rating" width="49%">
+  <img src="docs/screenshots/blog-and-footer.jpg" alt="Blog preview and footer" width="49%">
+</p>
 
 ## Design
 
