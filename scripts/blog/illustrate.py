@@ -1,9 +1,12 @@
 """Blog cover generator. Usage (needs pillow, numpy, scipy):
     python3 scripts/blog/illustrate.py <photo> site/img/blog/<slug>.webp <vertical focus 0-1> <seed> [ink threshold, default -0.004; lower = fewer lines]
 
+Also writes a JPEG copy to site/img/blog/og/ for share previews.
+
 Turns a photo into a hand-drawn editorial illustration in the site palette:
 plum ink outlines (XDoG) with wobble, cross-hatching in the shadows, lavender/lilac
 watercolor washes with painted (noisy) edges and granulation, on lightly textured paper."""
+import os
 import sys
 import numpy as np
 from PIL import Image
@@ -90,7 +93,11 @@ def draw(src, dst, fy, seed, ink_eps=-0.004):
     out = out * (1 - ink[..., None]) + INK * ink[..., None]
     fib = smooth(rng.standard_normal((H, W)), (0.6, 5)); fib /= fib.std()
     out *= (1 - 0.008 * fib)[..., None]
-    Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8)).save(dst, quality=80, method=6)
+    pic = Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
+    pic.save(dst, quality=80, method=6)
+    og_dir = os.path.join(os.path.dirname(dst), "og")
+    os.makedirs(og_dir, exist_ok=True)
+    pic.save(os.path.join(og_dir, os.path.splitext(os.path.basename(dst))[0] + ".jpg"), quality=82)
 
 
 if __name__ == "__main__":

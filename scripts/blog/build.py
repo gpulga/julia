@@ -34,7 +34,12 @@ def wa_link(text):
     return WA + quote(text, safe="")
 
 
-def head(title, desc, canonical, p, jsonld, preload_img=None):
+def og(post):
+    """Share image: JPEG copy of the cover (WhatsApp and social previews), written by illustrate.py."""
+    return f"blog/og/{post['slug']}.jpg"
+
+
+def head(title, desc, canonical, p, jsonld, og_img, preload_img=None):
     ld = "\n".join(f'  <script type="application/ld+json">\n{json.dumps(j, ensure_ascii=False, indent=2)}\n  </script>' for j in jsonld)
     pre = f'\n  <link rel="preload" as="image" href="{preload_img}">' if preload_img else ""
     return f"""<!DOCTYPE html>
@@ -54,11 +59,11 @@ def head(title, desc, canonical, p, jsonld, preload_img=None):
   <meta property="og:site_name" content="Dra. Julia Gross · Fisioterapia Veterinária">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
-  <meta property="og:image" content="{BASE}img/og-cover.jpg">
+  <meta property="og:image" content="{BASE}img/{og_img}">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:height" content="800">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="{BASE}img/og-cover.jpg">
+  <meta name="twitter:image" content="{BASE}img/{og_img}">
 
   <link rel="icon" href="{p}favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{p}apple-touch-icon.png">
@@ -108,8 +113,8 @@ def header(p, current):
 
 def cta(p, message):
     return f"""
-  <section class="section cta" aria-labelledby="contato-title">
-    <div class="wrap split">
+  <section class="section cta cta--text" aria-labelledby="contato-title">
+    <div class="wrap">
       <div class="stack">
         <h2 id="contato-title">Vamos conversar sobre o seu pet?</h2>
         <p>Me conte o que está acontecendo. Respondo pelo WhatsApp e combinamos a primeira avaliação na sua casa.</p>
@@ -118,10 +123,6 @@ def cta(p, message):
           <p class="cta__number">WhatsApp (48) 99210-6721</p>
         </div>
       </div>
-      <figure class="photo cta__photo">
-        <img src="{p}img/julia-gross-labrador-outdoors.webp" width="640" height="784" loading="lazy"
-             alt="Dra. Julia Gross sorrindo ao lado de um labrador preto, sentados na grama">
-      </figure>
     </div>
   </section>
 """
@@ -192,7 +193,7 @@ blog_ld = [{
         {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + "blog/"}]}]
 html = head("Blog · Fisioterapia Veterinária | Dra. Julia Gross",
             "Artigos da Dra. Julia Gross sobre fisioterapia veterinária: pós-operatório, pets idosos, cinesioterapia, eletroterapia e laserterapia, e o atendimento a domicílio.",
-            BASE + "blog/", p, blog_ld)
+            BASE + "blog/", p, blog_ld, og(POSTS[0]))
 html += header(p, "index")
 html += f"""
 <main id="conteudo">
@@ -241,7 +242,7 @@ for i, post in enumerate(POSTS):
             {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + "blog/"},
             {"@type": "ListItem", "position": 3, "name": post["short"], "item": post["url"]}]}]
-    html = head(f"{post['title']} | Dra. Julia Gross", post["excerpt"], post["url"], p, ld, preload_img=f"{p}img/{post['image']}")
+    html = head(f"{post['title']} | Dra. Julia Gross", post["excerpt"], post["url"], p, ld, og(post), preload_img=f"{p}img/{post['image']}")
     html += header(p, "post")
     related = "\n        ".join(mini(p, o) for o in others)
     html += f"""
