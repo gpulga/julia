@@ -67,8 +67,8 @@ def head(title, desc, canonical, p, jsonld, og_img, preload_img=None):
 
   <link rel="icon" href="{p}favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{p}apple-touch-icon.png">
-  <link rel="preload" as="font" type="font/woff2" href="{p}fonts/inter-latin.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="{p}fonts/crimson-text-600-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="{p}fonts/dm-sans-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="{p}fonts/lora-latin.woff2" crossorigin>
   <link rel="stylesheet" href="{p}css/style.css">{pre}
 {ld}
 </head>
