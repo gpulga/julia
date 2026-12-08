@@ -301,13 +301,9 @@ p { margin: 0; text-wrap: pretty; }
 /* Area */
 .area-intro { display: flex; align-items: center; gap: var(--space-3); }
 .area-intro .icon { color: var(--plum); }
-.section--plum .area-intro .icon { color: var(--lilac); }
-/* Region: the neighborhoods set as one large run of names on plum, split by small lilac leaves.
-   Each leaf leads its name; the list is shifted left by one leaf and clipped, so a line never starts with one. */
-.areas { list-style: none; margin: var(--space-7) 0 0 -.81em; padding: 0; clip-path: inset(-.5em 0 -.5em .81em); font-family: var(--serif); font-size: clamp(1.9rem, 4.6vw, 3.9rem); font-weight: 600; line-height: 1.18; letter-spacing: -.015em; color: var(--white); text-wrap: balance; }
-.areas li { display: inline; white-space: nowrap; }
-.areas li::before { content: ""; display: inline-block; width: .24em; height: .24em; margin: 0 .4em 0 .17em; vertical-align: .2em; background: var(--lilac); border-radius: 60% 12% 60% 12%; }
-.area-note { margin-top: var(--space-7); color: var(--muted); }
+.areas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.areas li { padding: var(--space-4) var(--space-3) var(--space-4) 0; border-bottom: 1px solid var(--line); font-family: var(--serif); font-size: 1.4rem; font-weight: 600; color: var(--plum); }
+.area-note { margin-top: var(--space-5); color: var(--muted); }
 
 /* FAQ */
 /* FAQ: heading top left, questions on the right, the "didn't find yours" action follows them */
@@ -460,6 +456,7 @@ p { margin: 0; text-wrap: pretty; }
   .booking .btn--whatsapp { padding: 0 var(--space-4); }
   .faq-title, .faq-layout .faq, .faq-cta { grid-column: auto; grid-row: auto; }
   .faq-cta { position: static; }
+  .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
   .about__photos { position: static; order: 1; width: min(86%, 400px); margin: 0 auto var(--space-3); }
   .about__text { order: 2; }
@@ -491,6 +488,7 @@ p { margin: 0; text-wrap: pretty; }
   .section[id], .anchor-alias { scroll-margin-top: calc(var(--space-5) - var(--space-8)); }
   .site-header .btn--small { display: none; }
   .photo { max-width: none; }
+  .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .gallery {
     grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; gap: var(--space-3);
     margin: var(--space-7) calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter); overflow-x: auto; scroll-snap-type: x mandatory;
