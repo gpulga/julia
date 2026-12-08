@@ -605,6 +605,38 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
   .post-mini h3 { font-size: 1.2rem; }
 }
 
+/* Hover on services rows, photos, reviews and neighborhoods. States change on any pointer;
+   the motion (and its transitions) only when reduced motion is off. */
+.areas li, .condition, .resources__list li { position: relative; }
+.areas li span { display: inline-block; }
+.areas li::after { content: ""; position: absolute; left: 0; right: var(--space-3); bottom: -1px; height: 2px; background: var(--plum); transform: scaleX(0); transform-origin: left; }
+.testimonial { position: relative; box-shadow: 0 14px 32px rgba(46, 32, 50, 0); }
+.condition::after, .resources__list li::before { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: var(--plum); transform: scaleX(0); transform-origin: left; }
+.condition::after { bottom: -1px; }
+.resources__list li::before { top: -1px; }
+.gallery img, .post-media, #como-funciona .photo img, #how-it-works .photo img, .cta__photo img { outline: 2px solid transparent; outline-offset: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .condition::after, .resources__list li::before { transition: transform .5s cubic-bezier(.16, 1, .3, 1); }
+  .condition .icon, .condition h3, .resources__list .icon, .areas li span { transition: transform .4s cubic-bezier(.16, 1, .3, 1); }
+  .areas li::after { transition: transform .45s cubic-bezier(.16, 1, .3, 1); }
+  .gallery img, .post-media, #como-funciona .photo img, #how-it-works .photo img, .cta__photo img { transition: outline-color .3s ease, outline-offset .45s cubic-bezier(.16, 1, .3, 1); }
+  .testimonial { transition: transform .4s cubic-bezier(.16, 1, .3, 1), box-shadow .4s ease, border-color .3s ease; }
+}
+@media (hover: hover) {
+  .condition:hover::after, .resources__list li:hover::before { transform: scaleX(1); }
+  .gallery img:hover, .post-feature:hover .post-media, .post-mini:hover .post-media, .post-row:hover .post-media { outline-color: var(--plum); outline-offset: 6px; }
+  #como-funciona .photo img:hover, #how-it-works .photo img:hover, .cta__photo img:hover { outline-color: var(--lilac); outline-offset: 6px; }
+  .testimonial:hover { z-index: 1; border-color: var(--lilac); box-shadow: 0 14px 32px rgba(46, 32, 50, .14); }
+  .areas li:hover::after { transform: scaleX(1); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .condition:hover .icon { transform: rotate(-8deg) scale(1.08); }
+  .condition:hover h3 { transform: translateX(10px); }
+  .resources__list li:hover .icon { transform: rotate(-8deg) scale(1.1); }
+  .testimonial:hover { transform: translateY(-4px) scale(1.02); }
+  .areas li:hover span { transform: translateX(4px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .bubble__line.is-typing::after { animation: none; }
