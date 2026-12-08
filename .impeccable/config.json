@@ -45,6 +45,16 @@
         ],
         "createdAt": "2026-12-08T01:43:07.478Z",
         "reason": "false positive: static scan reads the .topbar strip as flush; it has padding-block 4px plus a 32px min-height with centred content, and the rendered scan at 1280 is clean (07/12)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "site/en/terms/index.html",
+          "site/termos/index.html"
+        ],
+        "createdAt": "2026-12-08T01:59:38.888Z",
+        "reason": "false positive: same .topbar strip as the privacy pages; static scan reads it as flush, rendered scan at 390 is clean (07/12)"
       }
     ]
   }
