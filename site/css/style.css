@@ -114,9 +114,11 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 .nav { display: flex; gap: var(--space-6); margin-left: auto; }
 .nav a {
   color: var(--lilac); text-decoration: none; font-size: .98rem; font-weight: 500; padding: var(--space-2) 0;
-  text-underline-offset: 8px; text-decoration-thickness: 2px;
+  /* Underline drawn as a background so it can grow in from the left */
+  background: linear-gradient(currentColor, currentColor) 0 calc(100% - 3px) / 0 2px no-repeat;
+  transition: color .15s ease, background-size .32s cubic-bezier(.16, 1, .3, 1);
 }
-.nav a[aria-current="true"] { color: var(--white); text-decoration: underline; }
+.nav a[aria-current="true"] { color: var(--white); background-size: 100% 2px; }
 .lang-switch { display: flex; border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px; padding: 3px; }
 .lang-switch a {
   position: relative;
@@ -434,9 +436,33 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
   .section-head:has(+ .conditions) { grid-template-columns: calc(48px + 23rem + var(--space-6)) minmax(0, 1fr); column-gap: var(--space-6); }
 }
 
+/* Hover motion, one vocabulary: icons tilt toward the action, arrows nudge the way they point,
+   the Google stars pop in turn, links settle their underline. Pointer devices only, and never under reduced motion. */
+a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cubic-bezier(.16, 1, .3, 1); }
+.btn .icon, .whatsapp-float svg, .gallery-note .icon, .social a svg, a.brand img, .testimonials__nav .icon { transition: transform .28s cubic-bezier(.16, 1, .3, 1); }
+@keyframes star-pop { 45% { transform: scale(1.32) rotate(-10deg); } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  a:hover { text-underline-offset: .14em; }
+  .btn:hover .icon { transform: rotate(-12deg) scale(1.1); }
+  .whatsapp-float:hover svg { transform: rotate(-12deg); }
+  .gallery-note a:hover .icon { transform: rotate(-12deg) scale(1.12); }
+  .social a:hover svg { transform: translateY(-2px); }
+  a.brand:hover img { transform: rotate(-6deg); }
+  .testimonials__nav button[data-dir="-1"]:not(:disabled):hover .icon { transform: translateX(-3px); }
+  .testimonials__nav button[data-dir="1"]:not(:disabled):hover .icon { transform: translateX(3px); }
+  .photo-rating:hover .stars svg { animation: star-pop .46s cubic-bezier(.16, 1, .3, 1); }
+  .photo-rating:hover .stars svg:nth-child(2) { animation-delay: .04s; }
+  .photo-rating:hover .stars svg:nth-child(3) { animation-delay: .08s; }
+  .photo-rating:hover .stars svg:nth-child(4) { animation-delay: .12s; }
+  .photo-rating:hover .stars svg:nth-child(5) { animation-delay: .16s; }
+  .faq summary:hover .icon { transform: translateY(3px); }
+  .faq details[open] summary:hover .icon { transform: rotate(180deg) translateY(3px); }
+  .faq details.is-closing summary:hover .icon { transform: translateY(3px); }
+}
+
 @media (hover: hover) {
   a:hover { text-decoration-thickness: 2px; }
-  .nav a:hover { color: var(--white); text-decoration: underline; }
+  .nav a:hover { color: var(--white); background-size: 100% 2px; }
   .site-header .lang-switch a:not([aria-current="page"]):hover { color: var(--white); }
   .btn:hover { background: var(--plum-deep); border-color: var(--plum-deep); }
   .btn--whatsapp:hover { background: var(--wa-deep); border-color: var(--wa-deep); }
@@ -524,6 +550,7 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
   html { scroll-behavior: auto; }
   .bubble__line.is-typing::after { animation: none; }
   .faq summary .icon, .whatsapp-float { transition: none; }
+  .nav a { transition: color .15s ease; }
   .btn:active, .whatsapp-float:hover { transform: none; }
   .photo--hero img, .promise.ring-play { animation-name: ring-fade; }
   .photo--hero .photo-rating { animation-name: fade-in; }
