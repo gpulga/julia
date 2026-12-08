@@ -214,6 +214,7 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
   background: var(--plum); animation: caret 1s steps(1) infinite;
 }
 @keyframes caret { 50% { opacity: 0; } }
+.booking__hint { grid-column: 1 / -1; margin: 0; font-size: .9rem; line-height: 1.45; color: var(--muted); }
 .booking__note { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: var(--space-2); margin: var(--space-1) 0 0; font-size: .95rem; line-height: 1.45; color: var(--ink); }
 .booking__note[hidden] { display: none; }
 .booking__note .heart { flex: none; margin: 3px 0 0; }
@@ -244,13 +245,22 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 
 /* Conditions: a typographic index, one row per area of care */
 .conditions { border-top: 2px solid var(--plum); }
+/* Signs owners recognize, ahead of the clinical index */
+.signs {
+  display: grid; grid-template-columns: minmax(0, 16rem) minmax(0, 1fr); gap: var(--space-4) var(--space-7); align-items: start;
+  margin-bottom: var(--space-7); padding: var(--space-6) var(--space-7); background: var(--lavender); border-radius: var(--radius);
+}
+.signs h3 { font-size: 1.6rem; line-height: 1.15; color: var(--plum); }
+.signs ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3) var(--space-6); }
+.signs li { display: flex; align-items: flex-start; gap: var(--space-3); font-size: 1.05rem; font-weight: 500; color: var(--ink); }
+.signs li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: .6em; border-radius: 50%; background: var(--plum); }
 .condition {
   display: grid; grid-template-columns: 48px minmax(0, 23rem) minmax(0, 1fr); column-gap: var(--space-6); align-items: center;
   padding: var(--space-6) 0; border-bottom: 1px solid var(--line);
 }
 .condition > div { display: contents; }
 .condition .icon { width: 48px; height: 48px; color: var(--plum); }
-.condition h3 { font-size: clamp(1.85rem, 3.6vw, 3.25rem); line-height: 1; letter-spacing: -.015em; }
+.condition h3 { font-size: clamp(1.75rem, 2.9vw, 2.35rem); line-height: 1; letter-spacing: -.015em; }
 .condition p { margin: 0; max-width: 34em; font-size: 1.05rem; color: var(--ink); }
 
 /* Resources brought to each visit: quiet list under the index */
@@ -308,10 +318,13 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 .about__run img { box-shadow: 0 0 0 10px var(--white); }
 .credentials { list-style: none; margin: var(--space-5) 0 0; padding: 0; border-top: 1px solid var(--line); max-width: 36em; }
 .credentials li { padding: var(--space-3) 0; border-bottom: 1px solid var(--line); font-weight: 500; color: var(--ink); }
-.vets { margin-top: var(--space-7); padding: var(--space-5) var(--space-6); background: var(--lavender); border-radius: var(--radius); max-width: 36em; }
-.about__text .vets h3 { margin: 0 0 var(--space-2); }
-.vets p { margin-bottom: var(--space-2); }
-.vets a { font-weight: 600; }
+.vets {
+  display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: var(--space-2) var(--space-6);
+  max-width: 52rem; margin: var(--space-8) auto 0; padding-top: var(--space-5); border-top: 1px solid rgba(255, 255, 255, .2);
+}
+.vets h3 { grid-row: span 2; margin: 0; font-size: 1.6rem; line-height: 1.15; color: var(--white); }
+.vets p { margin: 0; }
+.vets a { justify-self: start; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 4px; }
 
 /* Sign-off in the About section */
 .sign-off { margin-top: var(--space-3); }
@@ -367,6 +380,8 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 .testimonial blockquote { margin: 0; flex: 1; font-family: var(--serif); font-size: 1.3rem; line-height: 1.35; color: var(--ink); }
 .testimonial figcaption { display: flex; align-items: center; gap: var(--space-2); font-size: .85rem; color: var(--muted); }
 .testimonial figcaption .icon { width: 16px; height: 16px; }
+.testimonial figcaption a { display: inline-flex; align-items: center; gap: var(--space-2); color: inherit; text-decoration: none; }
+.testimonial figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .testimonials__nav { display: flex; gap: var(--space-2); }
 .testimonials__nav button {
   display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px;
@@ -424,6 +439,10 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 .site-footer { background: var(--ink); color: var(--lilac); }
 .site-footer__inner { display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: space-between; align-items: center; padding-top: var(--space-6); padding-bottom: var(--space-6); }
 .site-footer p { font-size: .9rem; }
+.site-footer__nav { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); padding-bottom: var(--space-3); }
+.site-footer__nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--lilac); font-size: .9rem; font-weight: 500; text-decoration: none; }
+.site-footer__nav a:hover { color: var(--white); text-decoration: underline; text-underline-offset: 4px; }
+.site-footer__nav :focus-visible { outline-color: var(--white); }
 .site-footer__legal {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2) var(--space-5);
   padding-top: var(--space-4); padding-bottom: var(--space-5);
@@ -451,11 +470,17 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 }
 .whatsapp-float svg { width: 34px; height: 34px; fill: currentColor; }
 .whatsapp-float:focus-visible { outline-color: var(--ink); }
+.whatsapp-float { gap: var(--space-2); transition: transform .2s cubic-bezier(.16, 1, .3, 1), background-color .15s ease, opacity .25s ease, visibility .25s; }
+.whatsapp-float__label { display: none; }
+.whatsapp-float.is-wide { width: auto; padding: 0 var(--space-5) 0 var(--space-4); border-radius: 999px; }
+.whatsapp-float.is-wide svg { width: 28px; height: 28px; }
+.whatsapp-float.is-wide .whatsapp-float__label { display: inline; font-family: var(--sans); font-size: 1rem; font-weight: 700; white-space: nowrap; }
+.whatsapp-float.is-away { opacity: 0; visibility: hidden; transform: translateY(12px); pointer-events: none; }
 .site-footer__legal { padding-bottom: 88px; }
 
 /* Services: the intro shares the descriptions' column, so the list reads as one table */
 @media (min-width: 961px) {
-  .section-head:has(+ .conditions) { grid-template-columns: calc(48px + 23rem + var(--space-6)) minmax(0, 1fr); column-gap: var(--space-6); }
+  .section-head:has(+ .conditions), .section-head:has(+ .signs) { grid-template-columns: calc(48px + 23rem + var(--space-6)) minmax(0, 1fr); column-gap: var(--space-6); }
 }
 
 /* Hover motion, one vocabulary: icons tilt toward the action, arrows nudge the way they point,
@@ -494,6 +519,8 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
   .social a:hover { background: rgba(255, 255, 255, .12); }
 }
 @media (max-width: 960px) {
+  .signs, .vets { grid-template-columns: minmax(0, 1fr); }
+  .vets h3 { grid-row: auto; }
   .site-header__inner { flex-wrap: wrap; row-gap: 0; padding-bottom: 0; }
   .nav {
     order: 10; flex-basis: 100%; margin: var(--space-3) calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter);
@@ -529,6 +556,8 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
   .hero .photo img { aspect-ratio: 1 / 1; object-position: 50% 0; }
 }
 @media (max-width: 600px) {
+  .signs { padding: var(--space-5); }
+  .signs ul { grid-template-columns: minmax(0, 1fr); }
   body { font-size: 16px; }
   h1 { font-size: 2.2rem; }
   html { scroll-padding-top: 16px; }
@@ -591,6 +620,7 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
 .blog-band .blog-more { margin-top: var(--space-5); }
 .blog-band .post-mini { grid-template-columns: 88px minmax(0, 1fr); padding: var(--space-3) 0; }
 .blog-band .post-mini .post-media { width: 88px; height: 88px; border-radius: 16px; }
+.blog-band .post-mini .post-media img { scale: 1.45; transform-origin: 50% 35%; object-position: 50% 30%; filter: contrast(1.25); }
 .blog-band .post-mini h3 { font-size: 1.2rem; }
 .page-head { margin-bottom: var(--space-7); }
 .page-head h1 { margin-bottom: var(--space-4); }

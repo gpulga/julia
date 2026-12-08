@@ -310,7 +310,7 @@
         "name": "O atendimento pode ser em inglês?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim. As consultas podem ser em português ou em inglês."
+          "text": "Sim. Os atendimentos podem ser em português ou em inglês."
         }
       },
       {
@@ -365,28 +365,27 @@
       <a href="#sobre">Sobre</a>
       <a href="#regiao">Região</a>
       <a href="#duvidas">Dúvidas</a>
-      <a href="blog/">Blog</a>
     </nav>
     <nav class="lang-switch" aria-label="Idioma">
       <a href="./" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT<span class="visually-hidden"> · Português</span></a>
       <a href="en/" hreflang="en" lang="en">EN<span class="visually-hidden"> · English</span></a>
     </nav>
-    <a class="btn btn--small btn--whatsapp" href="#agendar">Agendar</a>
+    <button class="btn btn--small btn--whatsapp" type="submit" form="agendar"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></button>
   </div>
 </header>
 
 <main id="inicio">
 
   <section class="wrap hero">
-    <h1><span class="hero__kicker">Atendimento a domicílio em Florianópolis</span>Fisioterapia Veterinária e Reabilitação Animal</h1>
+    <h1><span class="hero__kicker">Atendimento a domicílio em Florianópolis<span class="visually-hidden">: </span></span>Fisioterapia Veterinária e Reabilitação Animal</h1>
     <div class="split hero__body">
     <div class="hero__text">
-      <p class="lead">Atendimento personalizado e acolhedor para cães e gatos, na sua casa. Sem transporte e sem sala de espera, o pet fica tranquilo, e cada exercício é pensado para o piso, as escadas e a rotina da família.<svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></p>
+      <p class="lead">Atendimento personalizado e acolhedor para cães e gatos, na sua casa. Sem transporte e sem sala de espera, o pet fica tranquilo, e cada exercício é pensado para o piso, as escadas e a rotina da família.</p>
       <ul class="facts">
         <li><svg class="icon" aria-hidden="true"><use href="#i-dog"/></svg>Cães e gatos de todas as idades</li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Sul da Ilha: Campeche, Rio Tavares e região</li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-translate"/></svg>Português ou inglês</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-identification-card"/></svg>CRMV/SC 12253</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-identification-card"/></svg>Especialização em Fisioterapia Veterinária · CRMV/SC 12253</li>
       </ul>
       <form id="agendar" class="booking" action="https://wa.me/5548992106721" method="get" target="_blank"
             data-greeting="Olá, Dra. Julia! Vim pelo site e gostaria de agendar uma avaliação." data-pet-label="Pet" data-area-label="Bairro" data-sent="Mensagem pronta">
@@ -417,7 +416,8 @@
           <figcaption>Sua mensagem no WhatsApp</figcaption>
           <p class="bubble"><span class="bubble__line" data-line="greeting"></span><span class="bubble__line" data-line="pet" hidden></span><span class="bubble__line" data-line="area" hidden></span></p>
         </figure>
-        <button class="btn btn--whatsapp" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span data-label>Agendar pelo WhatsApp</span><span class="visually-hidden"> (abre em nova aba)</span></button>
+        <button class="btn btn--whatsapp" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span data-label>Conversar pelo WhatsApp</span><span class="visually-hidden"> (abre em nova aba)</span></button>
+        <p class="booking__hint">Respondo pelo WhatsApp (48) 99210-6721, combinamos o melhor horário e informo os valores conforme o caso.</p>
         <p class="visually-hidden" role="status" data-sent-status></p>
         <p class="booking__note" hidden><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg><span>Obrigada pelo contato! No WhatsApp, é só tocar em enviar. Não abriu? <a data-again href="https://wa.me/5548992106721" rel="noopener" target="_blank">Abrir de novo<span class="visually-hidden"> (abre em nova aba)</span></a></span></p>
       </form>
@@ -436,6 +436,17 @@
       <div class="section-head">
         <h2>Serviços que ofereço</h2>
         <p>A fisioterapia alivia a dor e busca qualidade de vida para o seu pet.</p>
+      </div>
+      <div class="signs">
+        <h3>Sinais de que o pet pode precisar de fisioterapia</h3>
+        <ul role="list">
+          <li>Dificuldade para levantar</li>
+          <li>Mancar</li>
+          <li>Escorregar no piso</li>
+          <li>Evitar escadas ou pulos</li>
+          <li>Cansar rápido nos passeios</li>
+          <li>Perder força nas patas traseiras</li>
+        </ul>
       </div>
       <div class="conditions">
         <article class="condition">
@@ -456,7 +467,7 @@
           <svg class="icon icon--lg" aria-hidden="true"><use href="#i-bandaids"/></svg>
           <div>
             <h3>Pós-operatório</h3>
-            <p>Recuperação depois de cirurgias ortopédicas, de coluna e outras, para retomar movimento, força e confiança.</p>
+            <p>Recuperação depois de cirurgias ortopédicas, de coluna e outras, em conjunto com o veterinário que acompanha o caso, para retomar movimento, força e confiança.</p>
           </div>
         </article>
         <article class="condition">
@@ -485,8 +496,8 @@
       </div>
       <p class="gallery-note"><a href="https://www.instagram.com/juliagrossvet/" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-instagram-logo"/></svg>Veja mais atendimentos no Instagram<span class="visually-hidden"> (abre em nova aba)</span></a></p>
       <div class="more">
-        <p><strong>E muito mais!</strong> Agende uma consulta para conversarmos sobre o seu caso.</p>
-        <a class="btn btn--whatsapp" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
+        <p><strong>Não encontrou o caso do seu pet?</strong> Me conte pelo WhatsApp e conversamos sobre ele.</p>
+        <a class="btn btn--whatsapp" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Conversar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
       </div>
     </div>
   </section>
@@ -499,14 +510,14 @@
       </figure>
       <div class="stack">
         <h2>Como funciona o atendimento em casa</h2>
-        <p>Vou até você com todo o material necessário. Em casa, o pet fica mais tranquilo, o que faz diferença para idosos, pacientes em pós-operatório e gatos, e eu vejo de perto o lugar onde ele vive: o piso, as escadas, a cama, a rotina da família.</p>
+        <p>Vou até você com todo o material necessário, o que faz diferença para pets idosos, pacientes em pós-operatório e gatos. Do primeiro contato ao acompanhamento, são quatro passos:</p>
         <ol class="steps" role="list">
           <li><div><strong>Conversa pelo WhatsApp</strong>Você me conta o histórico do pet e combinamos o melhor horário.</div></li>
           <li><div><strong>Avaliação em casa</strong>Avalio dor, movimento, força e musculatura, e definimos juntos os objetivos do tratamento.</div></li>
           <li><div><strong>Plano de tratamento</strong>Indico a frequência das sessões e as técnicas certas para o caso.</div></li>
           <li><div><strong>Acompanhamento</strong>Registro a evolução, deixo exercícios para o dia a dia e, quando necessário, converso com o veterinário que acompanha o pet.</div></li>
         </ol>
-        <a class="btn btn--whatsapp steps__cta" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
+        <a class="btn btn--whatsapp steps__cta" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Conversar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
       </div>
     </div>
     <div class="wrap">
@@ -516,6 +527,11 @@
           <p>Cada paciente tem a sua história, o seu ritmo e o seu plano, e o processo comigo é totalmente transparente. Firmamos mais do que uma parceria profissional: o cuidado continua muito depois da última sessão. Pode contar comigo sempre, estou a uma mensagem de distância.</p>
           <span class="signature__name">Dra. Julia Gross</span>
         </div>
+      </aside>
+      <aside class="vets">
+        <h3>Para veterinários</h3>
+        <p>Recebo encaminhamentos de colegas em ortopedia, neurologia, pós-operatório e cuidado de pets idosos. Registro a evolução e, quando necessário, converso com o veterinário que acompanha o pet.</p>
+        <a href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site.%20Sou%20veterin%C3%A1rio%28a%29%20e%20gostaria%20de%20encaminhar%20um%20caso." rel="noopener" target="_blank">Encaminhar um caso pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
       </aside>
     </div>
   </section>
@@ -531,21 +547,21 @@
       </div>
     </div>
     <ul class="testimonials__track" role="list" tabindex="0" aria-label="Avaliações do Google">
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Com seu atendimento humanizado e excelência profissional, ela devolveu os movimentos e a alegria de viver do Charlie. Profissional exemplar!</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>A Júlia é uma ótima profissional e sempre pontual. Ela é muito paciente e respeita o tempo e espaço da minha cachorra. As consultas são bem completas e com muito cuidado.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Foi ótimo fazer a consulta em casa - nossa cachorra ficou muito tranquila.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>É extremamente cuidadosa, calma, educada e atenciosa. Trata nossos bichinhos com muito carinho, respeito e dedicação, transmitindo muita confiança e segurança.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>O atendimento a domicílio é ótimo para a calma dos pets. Recomendo muito!</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Quando precisei de atendimento ela prontamente me atendeu, me acompanhou e sempre buscava saber como estava o quadro da Gaia pós atendimento.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Júlia é uma veterinária muito cuidadosa, paciente e de escuta atenta. Teve um excelente manejo com minha cachorra neném!</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Explicou tudo com muitos detalhes e muita calma, minha cachorrinha se sentiu super confortável e à vontade no atendimento.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Excelente serviço! Competente, detalhista, pontual e objetiva além de ter sido muito querida com a Dora!</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Conheceu e avaliou as nossas filhas com todo cuidado e paciência, foi uma consulta maravilhosa.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Organizada e eficiente, atendeu nossos quatro gatos e um cachorro e ficamos muito satisfeitos e felizes.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Julia foi suuuuuuper atenciosa e cuidadosa, desde o pré atendimento, durante e após.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Profissional calma e habilidosa. (…) Foi muito paciente e extremamente carinhosa com os nossos dois gatinhos.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Uma veterinária excelente, muito atenciosa, dedicada e que tem amor pela profissão. (…) Total confiança na Dra. Julia.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
-        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Atendimento super profissional, completo, respeitando o animal e seu ambiente. (…) Eu recomendo de olhos fechados, pois ela realmente tem amor pelo que faz.</p></blockquote><figcaption><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google</figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Com seu atendimento humanizado e excelência profissional, ela devolveu os movimentos e a alegria de viver do Charlie. Profissional exemplar!</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>A Júlia é uma ótima profissional e sempre pontual. Ela é muito paciente e respeita o tempo e espaço da minha cachorra. As consultas são bem completas e com muito cuidado.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Foi ótimo fazer a consulta em casa - nossa cachorra ficou muito tranquila.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>É extremamente cuidadosa, calma, educada e atenciosa. Trata nossos bichinhos com muito carinho, respeito e dedicação, transmitindo muita confiança e segurança.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>O atendimento a domicílio é ótimo para a calma dos pets. Recomendo muito!</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Quando precisei de atendimento ela prontamente me atendeu, me acompanhou e sempre buscava saber como estava o quadro da Gaia pós atendimento.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Júlia é uma veterinária muito cuidadosa, paciente e de escuta atenta. Teve um excelente manejo com minha cachorra neném!</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Explicou tudo com muitos detalhes e muita calma, minha cachorrinha se sentiu super confortável e à vontade no atendimento.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Excelente serviço! Competente, detalhista, pontual e objetiva além de ter sido muito querida com a Dora!</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Conheceu e avaliou as nossas filhas com todo cuidado e paciência, foi uma consulta maravilhosa.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Organizada e eficiente, atendeu nossos quatro gatos e um cachorro e ficamos muito satisfeitos e felizes.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Julia foi suuuuuuper atenciosa e cuidadosa, desde o pré atendimento, durante e após.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Profissional calma e habilidosa. (…) Foi muito paciente e extremamente carinhosa com os nossos dois gatinhos.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Uma veterinária excelente, muito atenciosa, dedicada e que tem amor pela profissão. (…) Total confiança na Dra. Julia.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
+        <li><figure class="testimonial"><span class="stars" aria-hidden="true"><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg><svg><use href="#i-star-fill"/></svg></span><blockquote><p>Atendimento super profissional, completo, respeitando o animal e seu ambiente. (…) Eu recomendo de olhos fechados, pois ela realmente tem amor pelo que faz.</p></blockquote><figcaption><a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg>Avaliação no Google<span class="visually-hidden"> (abre em nova aba)</span></a></figcaption></figure></li>
     </ul>
     <div class="wrap">
       <div class="testimonials__nav" hidden>
@@ -576,11 +592,6 @@
           <img class="sign-off__seal" src="img/vet-symbol-seal.png" width="52" height="52" loading="lazy" alt="">
           <span class="signature__name">Dra. Julia Gross</span>
           <span class="signature__title">Médica Veterinária, CRMV/SC 12253</span>
-        </div>
-        <div class="vets">
-          <h3>Para veterinários</h3>
-          <p>Recebo encaminhamentos de colegas e, quando necessário, converso com o veterinário que acompanha o pet.</p>
-          <a href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site.%20Sou%20veterin%C3%A1rio%28a%29%20e%20gostaria%20de%20encaminhar%20um%20caso." rel="noopener" target="_blank">Encaminhar um caso pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
         </div>
       </div>
       <div class="about__photos">
@@ -646,7 +657,7 @@
         </details>
         <details>
           <summary>O atendimento pode ser em inglês?<svg class="icon" aria-hidden="true"><use href="#i-caret-down"/></svg></summary>
-          <p>Sim. As consultas podem ser em português ou em inglês.</p>
+          <p>Sim. Os atendimentos podem ser em português ou em inglês.</p>
         </details>
         <details>
           <summary>Qual é a formação da Dra. Julia Gross?<svg class="icon" aria-hidden="true"><use href="#i-caret-down"/></svg></summary>
@@ -657,6 +668,23 @@
         <p>Não encontrou a sua?</p>
         <a class="btn btn--whatsapp" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%3A" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Perguntar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
       </div>
+    </div>
+  </section>
+
+  <section id="contato" class="section cta">
+    <div class="wrap split">
+      <div class="stack">
+        <h2>Vamos conversar sobre o seu pet?</h2>
+        <p>Me conte o que está acontecendo. Respondo pelo WhatsApp e combinamos a primeira avaliação na sua casa.</p>
+        <div class="cta__action">
+          <a class="btn btn--whatsapp" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Conversar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
+          <p class="cta__number">WhatsApp (48) 99210-6721</p>
+        </div>
+      </div>
+      <figure class="photo cta__photo">
+        <img src="img/julia-gross-labrador-outdoors.webp" width="640" height="784" loading="lazy"
+             alt="Dra. Julia Gross sorrindo ao lado de um labrador preto, sentados na grama">
+      </figure>
     </div>
   </section>
 
@@ -700,23 +728,6 @@
     </div>
   </section>
 
-  <section id="contato" class="section cta">
-    <div class="wrap split">
-      <div class="stack">
-        <h2>Vamos conversar sobre o seu pet?</h2>
-        <p>Me conte o que está acontecendo. Respondo pelo WhatsApp e combinamos a primeira avaliação na sua casa.</p>
-        <div class="cta__action">
-          <a class="btn btn--whatsapp" href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
-          <p class="cta__number">WhatsApp (48) 99210-6721</p>
-        </div>
-      </div>
-      <figure class="photo cta__photo">
-        <img src="img/julia-gross-labrador-outdoors.webp" width="640" height="784" loading="lazy"
-             alt="Dra. Julia Gross sorrindo ao lado de um labrador preto, sentados na grama">
-      </figure>
-    </div>
-  </section>
-
 </main>
 
 <footer class="site-footer">
@@ -734,13 +745,14 @@
       <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank" aria-label="Avaliações no Google (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg></a>
     </nav>
   </div>
+  <nav class="wrap site-footer__nav" aria-label="Rodapé"><a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#sobre">Sobre</a><a href="#regiao">Região</a><a href="#duvidas">Dúvidas</a><a href="blog/">Blog</a></nav>
   <div class="wrap site-footer__legal">
     <p>© 2026 Dra. Julia Gross. Todos os direitos reservados. · <a href="privacidade/">Política de privacidade</a></p>
     <p><a href="https://wa.me/5548992106721?text=Ol%C3%A1%2C%20Dra.%20Julia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." rel="noopener" target="_blank">WhatsApp (48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a> · Florianópolis, SC</p>
   </div>
 </footer>
 
-<button class="whatsapp-float" type="submit" form="agendar" aria-label="Agendar pelo WhatsApp (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp-fill"/></svg></button>
+<button class="whatsapp-float" type="submit" form="agendar" aria-label="Conversar pelo WhatsApp (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp-fill"/></svg><span class="whatsapp-float__label" aria-hidden="true">Conversar pelo WhatsApp</span></button>
 
 <script>
   // Language switch keeps the reader's place: maps the section in view to the other page's anchor.
@@ -1018,6 +1030,28 @@
       io.disconnect();
     }, { threshold: 0.35 });
     io.observe(card);
+  })();
+</script>
+<script>
+  // Floating WhatsApp button: carries its label until the visitor reaches the form button,
+  // then shrinks to the icon, and steps aside while the form button or the closing call to action is on screen.
+  (function () {
+    var fab = document.querySelector(".whatsapp-float");
+    var hero = document.querySelector(".booking .btn");
+    var contact = document.getElementById("contato");
+    if (!fab || !hero || !("IntersectionObserver" in window)) return;
+    var near = [];
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var i = near.indexOf(e.target);
+        if (e.isIntersecting && i < 0) near.push(e.target);
+        if (!e.isIntersecting && i > -1) near.splice(i, 1);
+        if (e.target === hero) fab.classList.toggle("is-wide", !e.isIntersecting && e.boundingClientRect.top > 0);
+      });
+      fab.classList.toggle("is-away", near.length > 0);
+    });
+    io.observe(hero);
+    if (contact) io.observe(contact);
   })();
 </script>
 </body>

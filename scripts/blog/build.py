@@ -105,7 +105,7 @@ def header(p, current):
       <a href="{p}" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT<span class="visually-hidden"> · Português</span></a>
       <a href="{p}en/" hreflang="en" lang="en">EN<span class="visually-hidden"> · English</span></a>
     </nav>
-    <a class="btn btn--small btn--whatsapp" href="{p}#agendar">Agendar</a>
+    <a class="btn btn--small btn--whatsapp" href="{wa_link(GREETING)}" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
   </div>
 </header>
 """
@@ -119,7 +119,7 @@ def cta(p, message):
         <h2 id="contato-title">Vamos conversar sobre o seu pet?</h2>
         <p>Me conte o que está acontecendo. Respondo pelo WhatsApp e combinamos a primeira avaliação na sua casa.</p>
         <div class="cta__action">
-          <a class="btn btn--whatsapp" href="{wa_link(message)}" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Agendar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
+          <a class="btn btn--whatsapp" href="{wa_link(message)}" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Conversar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
           <p class="cta__number">WhatsApp (48) 99210-6721</p>
         </div>
       </div>
@@ -145,13 +145,14 @@ def footer(p, message):
       <a href="https://maps.app.goo.gl/WXrHWiCMvnmarcji8" rel="noopener" target="_blank" aria-label="Avaliações no Google (abre em nova aba)"><svg class="icon" aria-hidden="true"><use href="#i-google-logo"/></svg></a>
     </nav>
   </div>
+  <nav class="wrap site-footer__nav" aria-label="Rodapé"><a href="{p}#servicos">Serviços</a><a href="{p}#como-funciona">Como funciona</a><a href="{p}#sobre">Sobre</a><a href="{p}#regiao">Região</a><a href="{p}#duvidas">Dúvidas</a><a href="{p}blog/">Blog</a></nav>
   <div class="wrap site-footer__legal">
     <p>© 2026 Dra. Julia Gross. Todos os direitos reservados. · <a href="{p}privacidade/">Política de privacidade</a></p>
     <p><a href="{wa_link(GREETING)}" rel="noopener" target="_blank">WhatsApp (48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a> · Florianópolis, SC</p>
   </div>
 </footer>
 
-<a class="whatsapp-float" href="{wa_link(message)}" rel="noopener" target="_blank" aria-label="Agendar pelo WhatsApp (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp-fill"/></svg></a>
+<a class="whatsapp-float" href="{wa_link(message)}" rel="noopener" target="_blank" aria-label="Conversar pelo WhatsApp (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp-fill"/></svg></a>
 </body>
 </html>
 """
@@ -308,15 +309,11 @@ preview = f"""<section id="blog" class="section section--compact" aria-labelledb
 
   """
 t = landing
-if 'id="blog"' in t:
-    t = re.sub(r'<section id="blog".*?</section>\n\n  ', '', t, flags=re.S)
-a = '<section id="contato" class="section cta">'
+# The band sits after the closing call to action, so the last ask is not crowded by five exits.
+t = re.sub(r'  <section id="blog".*?</section>\n\n', '', t, flags=re.S)
+a = '\n</main>'
 assert t.count(a) == 1
-t = t.replace(a, preview + a)
-nav_a = '      <a href="#duvidas">Dúvidas</a>\n    </nav>'
-if '<a href="blog/">Blog</a>' not in t:
-    assert t.count(nav_a) == 1
-    t = t.replace(nav_a, '      <a href="#duvidas">Dúvidas</a>\n      <a href="blog/">Blog</a>\n    </nav>')
+t = t.replace(a, '\n  ' + preview.rstrip() + '\n' + a)
 open(f"{ROOT}/index.html", "w").write(t)
 
 # ---------- sitemap ----------
