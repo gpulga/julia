@@ -224,6 +224,9 @@ p { margin: 0; text-wrap: pretty; }
 .stack > .btn { align-self: flex-start; }
 
 /* Conditions: a typographic index, one row per area of care */
+/* Services: the veterinary medicine symbol, in plum at low strength, sits behind the list */
+.section--crest { position: relative; isolation: isolate; overflow: clip; }
+.section--crest::before { content: ""; position: absolute; z-index: -1; top: calc(var(--space-9) + var(--space-6)); right: -4vw; width: clamp(300px, 44vw, 620px); aspect-ratio: 1; background: url("../img/vet-symbol.png") center / contain no-repeat; opacity: .07; pointer-events: none; }
 .conditions { border-top: 2px solid var(--plum); }
 .condition {
   display: grid; grid-template-columns: 48px minmax(0, 23rem) minmax(0, 1fr); column-gap: var(--space-6); align-items: center;
