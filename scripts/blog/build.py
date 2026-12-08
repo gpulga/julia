@@ -112,7 +112,7 @@ def header(p, current):
       <a href="{p}#sobre">Sobre</a>
       <a href="{p}#regiao">Região</a>
       <a href="{p}#duvidas">Dúvidas</a>
-      <a href="{p}blog/"{cur}>Blog</a>
+      <a class="nav__blog" href="{p}blog/"{cur}>Blog</a>
     </nav>
     <nav class="lang-switch" aria-label="Idioma">
       <a href="{p}" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT<span class="visually-hidden"> · Português</span></a>
