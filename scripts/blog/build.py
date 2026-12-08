@@ -285,27 +285,16 @@ for i, post in enumerate(POSTS):
 
 # ---------- landing preview ----------
 p = ""
-f = POSTS[0]
 preview = f"""<section id="blog" class="section" aria-labelledby="blog-title">
     <div class="wrap">
       <div class="section-head">
         <h2 id="blog-title">Blog</h2>
         <p>{INTRO}</p>
       </div>
-      <div class="posts-preview">
-        <article class="post-feature">
-          <div class="post-media">{img(p, f, alt=False)}</div>
-          <h3><a href="blog/{f['slug']}/">{f['title']}</a></h3>
-          <p>{f['excerpt']}</p>
-          <p class="post-meta">{f['min']} min de leitura</p>
-        </article>
-        <div class="posts-preview__side">
-          <ul class="post-list" role="list">
-          {chr(10).join('          ' + mini(p, x) for x in POSTS[1:4]).strip()}
-          </ul>
-          <p class="blog-more"><a class="btn" href="blog/">Ver todos os artigos</a></p>
-        </div>
-      </div>
+      <ul class="post-list post-list--grid" role="list">
+        {chr(10).join('        ' + mini(p, x) for x in POSTS[:4]).strip()}
+      </ul>
+      <p class="blog-more"><a class="btn" href="blog/">Ver todos os artigos</a></p>
     </div>
   </section>
 

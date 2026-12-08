@@ -549,19 +549,16 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
 /* Blog: preview on the landing page, the index and the article pages. Whole items are clickable through the title link. */
 .post-media { overflow: hidden; border-radius: 24px; background: var(--lilac); }
 .post-media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.16, 1, .3, 1); }
-.post-feature, .post-mini, .post-row { position: relative; }
-.post-feature h3 a, .post-mini h3 a, .post-row h2 a { color: var(--plum); text-decoration: none; }
-.post-feature h3 a::after, .post-mini h3 a::after, .post-row h2 a::after { content: ""; position: absolute; inset: 0; }
+.post-mini, .post-row { position: relative; }
+.post-mini h3 a, .post-row h2 a { color: var(--plum); text-decoration: none; }
+.post-mini h3 a::after, .post-row h2 a::after { content: ""; position: absolute; inset: 0; }
 .post-meta { margin-top: var(--space-2); font-size: .9rem; color: var(--muted); }
-.posts-preview { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-8); align-items: start; }
-.post-feature .post-media { aspect-ratio: 4 / 3; }
-.post-feature h3 { margin-top: var(--space-5); font-size: clamp(1.75rem, 2.7vw, 2.3rem); line-height: 1.1; }
-.post-feature > p:not(.post-meta) { margin-top: var(--space-3); max-width: 36em; }
 .post-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .post-mini { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: var(--space-4); align-items: center; padding: var(--space-4) 0; border-bottom: 1px solid var(--line); }
 .post-mini .post-media { width: 104px; height: 104px; border-radius: 18px; }
 .post-mini h3 { font-size: 1.3rem; line-height: 1.2; }
-.blog-more { margin-top: var(--space-7); }
+.post-list--grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); }
+.blog-more { margin-top: var(--space-6); }
 .page-head { margin-bottom: var(--space-7); }
 .page-head h1 { margin-bottom: var(--space-4); }
 .post-rows { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--plum); }
@@ -589,17 +586,17 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
 .related .post-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-6); border-top: 0; }
 .related .post-mini { border-top: 1px solid var(--line); border-bottom: 0; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .post-feature:hover .post-media img, .post-mini:hover .post-media img, .post-row:hover .post-media img { transform: scale(1.04); }
+  .post-mini:hover .post-media img, .post-row:hover .post-media img { transform: scale(1.04); }
 }
 @media (hover: hover) {
-  .post-feature:hover h3 a, .post-mini:hover h3 a, .post-row:hover h2 a { text-decoration: underline; text-decoration-thickness: 2px; }
+  .post-mini:hover h3 a, .post-row:hover h2 a { text-decoration: underline; text-decoration-thickness: 2px; }
 }
 @media (max-width: 960px) {
-  .posts-preview { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
   .related .post-list { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 700px) {
   .post-row { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); padding: var(--space-5) 0; }
+  .post-list--grid { grid-template-columns: minmax(0, 1fr); }
   .post-mini { grid-template-columns: 84px minmax(0, 1fr); }
   .post-mini .post-media { width: 84px; height: 84px; border-radius: 14px; }
   .post-mini h3 { font-size: 1.2rem; }
@@ -624,7 +621,7 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
 }
 @media (hover: hover) {
   .condition:hover::after, .resources__list li:hover::before { transform: scaleX(1); }
-  .gallery img:hover, .post-feature:hover .post-media, .post-mini:hover .post-media, .post-row:hover .post-media { outline-color: var(--plum); outline-offset: 6px; }
+  .gallery img:hover, .post-mini:hover .post-media, .post-row:hover .post-media { outline-color: var(--plum); outline-offset: 6px; }
   #como-funciona .photo img:hover, #how-it-works .photo img:hover, .cta__photo img:hover { outline-color: var(--lilac); outline-offset: 6px; }
   .testimonial:hover { z-index: 1; border-color: var(--lilac); box-shadow: 0 14px 32px rgba(46, 32, 50, .14); }
   .areas li:hover::after { transform: scaleX(1); }
