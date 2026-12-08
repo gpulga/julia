@@ -209,7 +209,7 @@ blog_ld = [{
     "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE},
         {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + "blog/"}]}]
-html = head("Blog · Fisioterapia Veterinária | M.V. Julia Gross",
+html = head("Blog · Fisioterapia Veterinária | Fisio Vet Floripa",
             "Artigos da M.V. Julia Gross sobre fisioterapia veterinária: pós-operatório, pets idosos, cinesioterapia, eletroterapia e laserterapia, e o atendimento a domicílio.",
             BASE + "blog/", p, blog_ld, og(POSTS[0]))
 html += header(p, "index")
@@ -260,7 +260,7 @@ for i, post in enumerate(POSTS):
             {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": BASE + "blog/"},
             {"@type": "ListItem", "position": 3, "name": post["short"], "item": post["url"]}]}]
-    html = head(f"{post['title']} | M.V. Julia Gross", post["excerpt"], post["url"], p, ld, og(post), preload_img=f"{p}img/{post['image']}")
+    html = head(f"{post['title']} | Fisio Vet Floripa", post["excerpt"], post["url"], p, ld, og(post), preload_img=f"{p}img/{post['image']}")
     html += header(p, "post")
     related = "\n        ".join(mini(p, o) for o in others)
     html += f"""
