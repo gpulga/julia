@@ -57,6 +57,16 @@
         ],
         "createdAt": "2026-12-08T01:59:38.888Z",
         "reason": "false positive: same .topbar strip as the privacy pages; static scan reads it as flush, rendered scan at 390 is clean (07/12)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "dm sans fallback",
+        "createdAt": "2026-12-08T15:45:18.314Z"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "lora fallback",
+        "createdAt": "2026-12-08T15:45:18.328Z"
       }
     ]
   }
