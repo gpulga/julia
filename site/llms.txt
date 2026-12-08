@@ -20,3 +20,14 @@
 
 - [Português](https://gpulga.github.io/julia/): serviços, fotos de atendimentos, como funciona, sobre mim, região atendida e dúvidas frequentes.
 - [English](https://gpulga.github.io/julia/en/): services, photos of home visits, how it works, about me, area covered and FAQ.
+
+## Blog (Portuguese)
+
+- [Atendimento veterinário de fisioterapia e reabilitação animal em Florianópolis](https://gpulga.github.io/julia/blog/fisioterapia-veterinaria-florianopolis/): Fisioterapia e reabilitação para cães e gatos a domicílio no Sul da Ilha, em Florianópolis: quem sou, o que trato, os bairros atendidos e como agendar a primeira avaliação.
+- [Minha experiência trabalhando como médica veterinária no Sul da Ilha](https://gpulga.github.io/julia/blog/medica-veterinaria-no-sul-da-ilha/): De Curitiba a Florianópolis: a trajetória que me trouxe à fisioterapia veterinária a domicílio, o que aprendo entrando na casa de cada paciente e a vida no Sul da Ilha.
+- [Atendimento humanizado: como funciona a fisioterapia veterinária em casa](https://gpulga.github.io/julia/blog/atendimento-humanizado-fisioterapia-em-casa/): Sem transporte e sem sala de espera, a reabilitação acontece onde o pet vive. Veja como é cada etapa do atendimento a domicílio e por que o ambiente faz diferença no tratamento.
+- [Mitos e verdades sobre a fisioterapia veterinária](https://gpulga.github.io/julia/blog/mitos-e-verdades-fisioterapia-veterinaria/): Fisioterapia é só para depois de cirurgia? Gato pode fazer? Dói? Esclareço as dúvidas mais comuns de quem está pensando em começar o tratamento.
+- [Pós-operatório do seu pet: cuidados essenciais em casa](https://gpulga.github.io/julia/blog/pos-operatorio-cuidados-essenciais/): Repouso na medida certa, piso seguro e atenção aos sinais de alerta. Um guia prático para as primeiras semanas depois da cirurgia e o papel da fisioterapia na recuperação.
+- [Pets idosos: como cuidar da mobilidade e do conforto](https://gpulga.github.io/julia/blog/pets-idosos-como-cuidar/): Rigidez ao levantar, medo de escada, cansaço no passeio: nem tudo é “coisa da idade”. Veja os sinais de dor, as adaptações simples em casa e como a fisioterapia ajuda.
+- [Eletroterapia e laserterapia: como funcionam na fisioterapia veterinária](https://gpulga.github.io/julia/blog/eletroterapia-e-laserterapia/): Dois recursos que complementam os exercícios no controle da dor, da inflamação e da força muscular. Entenda o que são, quando são indicados e como é a sessão.
+- [Você conhece a cinesioterapia? A terapia pelo movimento](https://gpulga.github.io/julia/blog/cinesioterapia-exercicios-terapeuticos/): Exercícios planejados para recuperar força, equilíbrio e amplitude de movimento. Conheça os tipos de exercício, para quem a cinesioterapia é indicada e como continuar em casa.
