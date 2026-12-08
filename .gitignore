@@ -11,15 +11,7 @@ marketing/
 # Impeccable critique snapshots (local review notes)
 .impeccable/critique/
 
-# Kept in the private gpulga/julia-assets repo (see scripts/assets)
+# Photos, logos, fonts and private notes live in the private gpulga/julia-assets repo.
+# scripts/assets keeps them out of this repo through .git/info/exclude, not here: a
+# .gitignore entry would also hide new files from the assets repo, which shares this tree.
 .git-assets/
-site/img/
-site/fonts/
-site/favicon.svg
-site/apple-touch-icon.png
-identity/assets/
-identity/fonts/
-identity/examples/
-identity/copy/messages.md
-ROADMAP.md
-PRODUCT.md

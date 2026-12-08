@@ -14,7 +14,7 @@ gitdir="$root/.git-assets"
 write_exclude() {
   mkdir -p "$gitdir/info"
   cat > "$gitdir/info/exclude" <<'PATTERNS'
-# Everything except the asset paths (the same list as the block in .gitignore)
+# Everything except the asset paths (the same list write_public_exclude gives the public repo)
 /*
 !/site/
 /site/*
@@ -36,7 +36,32 @@ write_exclude() {
 PATTERNS
 }
 
+# The public repo ignores the asset paths through its own info/exclude (local, not versioned)
+write_public_exclude() {
+  f=$(git -C "$root" rev-parse --git-path info/exclude)
+  case "$f" in /*) ;; *) f="$root/$f" ;; esac
+  mkdir -p "$(dirname "$f")"; touch "$f"
+  sed '/^# >>> julia-assets/,/^# <<< julia-assets/d' "$f" > "$f.tmp"
+  cat >> "$f.tmp" <<'PATTERNS'
+# >>> julia-assets (written by scripts/assets: these paths belong to the private repo)
+/site/img/
+/site/fonts/
+/site/favicon.svg
+/site/apple-touch-icon.png
+/identity/assets/
+/identity/fonts/
+/identity/examples/
+/identity/copy/messages.md
+/ROADMAP.md
+/PRODUCT.md
+# <<< julia-assets
+PATTERNS
+  mv "$f.tmp" "$f"
+}
+
 g() { git --git-dir="$gitdir" --work-tree="$root" "$@"; }
+
+write_public_exclude
 
 case "${1:-}" in
   setup)
