@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T15:25:59+00:00",
+  "title": "Design System: Fisio Vet Floripa",
+  "extensions": {
+    "colorMeta": {
+      "plum": {
+        "role": "primary",
+        "displayName": "Plum",
+        "canonical": "oklch(34.6% 0.080 321.4)",
+        "tonalRamp": [
+          "#120614",
+          "#301D33",
+          "#513756",
+          "#75537A",
+          "#97749D",
+          "#B799BC",
+          "#D8BFDD",
+          "#FAE7FD"
+        ]
+      },
+      "plum-deep": {
+        "role": "primary",
+        "displayName": "Plum Deep",
+        "canonical": "oklch(29.6% 0.068 321.4)",
+        "tonalRamp": [
+          "#110713",
+          "#2E1E31",
+          "#4F3953",
+          "#725577",
+          "#947699",
+          "#B59BB9",
+          "#D6C1DA",
+          "#F9E8FB"
+        ]
+      },
+      "whatsapp": {
+        "role": "secondary",
+        "displayName": "WhatsApp Green",
+        "canonical": "oklch(52.7% 0.137 150.1)",
+        "tonalRamp": [
+          "#001100",
+          "#002F0C",
+          "#005121",
+          "#157438",
+          "#409758",
+          "#73B882",
+          "#A2D9AD",
+          "#D2FBD9"
+        ]
+      },
+      "whatsapp-deep": {
+        "role": "secondary",
+        "displayName": "WhatsApp Green Deep",
+        "canonical": "oklch(46.4% 0.119 150.4)",
+        "tonalRamp": [
+          "#001101",
+          "#002E10",
+          "#124F27",
+          "#28723E",
+          "#4C955F",
+          "#7AB687",
+          "#A8D7B1",
+          "#D6F9DC"
+        ]
+      },
+      "star": {
+        "role": "tertiary",
+        "displayName": "Google Star",
+        "canonical": "oklch(80.9% 0.167 82.3)",
+        "tonalRamp": [
+          "#1A0500",
+          "#3C1C00",
+          "#623700",
+          "#8B5400",
+          "#AF7600",
+          "#CC9C38",
+          "#EAC37A",
+          "#FFEAB5"
+        ]
+      },
+      "lavender": {
+        "role": "neutral",
+        "displayName": "Lavender",
+        "canonical": "oklch(94.0% 0.013 310.5)",
+        "tonalRamp": [
+          "#0C0A0D",
+          "#262428",
+          "#444146",
+          "#635F66",
+          "#858088",
+          "#A7A3AA",
+          "#CBC8CD",
+          "#F0EDF1"
+        ]
+      },
+      "lilac": {
+        "role": "neutral",
+        "displayName": "Light Lilac",
+        "canonical": "oklch(88.3% 0.034 316.9)",
+        "tonalRamp": [
+          "#0E0910",
+          "#29222C",
+          "#483E4B",
+          "#695C6D",
+          "#8A7D8F",
+          "#ACA0B0",
+          "#CFC5D2",
+          "#F3EBF6"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(26.8% 0.038 318.6)",
+        "tonalRamp": [
+          "#0E0910",
+          "#2A222C",
+          "#493D4C",
+          "#6A5B6E",
+          "#8C7C90",
+          "#ADA0B1",
+          "#D0C5D3",
+          "#F4EBF6"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "oklch(51.3% 0.029 317.7)",
+        "tonalRamp": [
+          "#0D090F",
+          "#29222B",
+          "#473E4A",
+          "#685D6B",
+          "#897E8D",
+          "#ABA1AE",
+          "#CEC6D1",
+          "#F2ECF4"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "oklch(87.0% 0.024 313.1)",
+        "tonalRamp": [
+          "#0D0A0F",
+          "#28232A",
+          "#453F49",
+          "#665E6A",
+          "#877F8C",
+          "#A9A2AE",
+          "#CCC6D0",
+          "#F1ECF4"
+        ]
+      },
+      "field-line": {
+        "role": "neutral",
+        "displayName": "Field Line",
+        "canonical": "oklch(62.2% 0.032 317.2)",
+        "tonalRamp": [
+          "#0E090F",
+          "#29222C",
+          "#483E4B",
+          "#685C6D",
+          "#8A7D8E",
+          "#ACA0B0",
+          "#CFC5D2",
+          "#F3ECF5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page h1. Landing hero capped at clamp(2.3rem, 3.7vw, 3.3rem) from 701px, 2.2rem at 600px and below."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2s."
+      },
+      "title-index": {
+        "displayName": "Title Index",
+        "purpose": "Service names in the conditions index."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h3 subheads; panel heads step up to 1.6rem."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "Review quotes."
+      },
+      "signature-name": {
+        "displayName": "Signature Name",
+        "purpose": "The brand or her name in the signature: header, footer, About, promise card."
+      },
+      "signature-title": {
+        "displayName": "Signature Title",
+        "purpose": "Italic license line under the name."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Italic step numbers; the 5,0 rating at display size."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero paragraph and section intros, max 30 to 34em."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 16px at 600px and below; paragraphs cap at 34 to 36em."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button labels; booking send button at 1.05rem / 700."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Header section links (.98rem below 961px)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Hero kicker only, uppercase with a 28px rule before it."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Top strip, preview captions, review sources, meta lines."
+      }
+    },
+    "shadows": [
+      {
+        "name": "header-lift",
+        "value": "0 6px 24px rgba(46, 32, 50, .22)",
+        "purpose": "Sticky plum header over scrolling content."
+      },
+      {
+        "name": "floating-pill",
+        "value": "0 8px 24px rgba(46, 32, 50, .28)",
+        "purpose": "Google rating pill over the hero photo (floating WhatsApp button uses .3)."
+      },
+      {
+        "name": "booking-glow",
+        "value": "0 6px 18px rgba(21, 128, 61, .25)",
+        "purpose": "Green send button inside the booking form."
+      },
+      {
+        "name": "hover-lift",
+        "value": "0 14px 32px rgba(46, 32, 50, .14)",
+        "purpose": "Review card on hover, with a 4px rise."
+      },
+      {
+        "name": "photo-matte",
+        "value": "0 0 0 10px #FFFFFF",
+        "purpose": "White matte separating the overlapping About photo from the one behind it."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-house",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Every authored motion: ring opening, hover tilts, underline growth, card lift."
+      },
+      {
+        "name": "state",
+        "value": ".15s ease",
+        "purpose": "Colour and background changes on hover."
+      },
+      {
+        "name": "underline-grow",
+        "value": ".32s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Nav underline growing in from the left."
+      },
+      {
+        "name": "ring-open",
+        "value": ".8s cubic-bezier(.16, 1, .3, 1) .2s",
+        "purpose": "Plum ring opening around the hero photo; replayed once on the promise card. Fades only under reduced motion."
+      },
+      {
+        "name": "rise-in",
+        "value": ".45s cubic-bezier(.16, 1, .3, 1) .55s",
+        "purpose": "Rating pill rising in after the ring."
+      },
+      {
+        "name": "press",
+        "value": "scale(.97) .12s ease-out",
+        "purpose": "Button active state."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "600px"
+      },
+      {
+        "name": "small",
+        "value": "700px"
+      },
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "desktop-tight",
+        "value": "1040px"
+      },
+      {
+        "name": "desktop-compact",
+        "value": "1100px"
+      },
+      {
+        "name": "container",
+        "value": "1120px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Plum pill for neutral actions such as 'See all posts'.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Ver todos os artigos</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; font-family: \"DM Sans\", Arial, sans-serif; font-size: 17px; font-weight: 600; text-decoration: none; cursor: pointer; background: var(--plum, #4C2A52); color: #FFFFFF; border: 2px solid var(--plum, #4C2A52); border-radius: 999px; transition: background-color .15s ease, border-color .15s ease, transform .12s ease-out; } .ds-btn:hover { background: var(--plum-deep, #3C2041); border-color: var(--plum-deep, #3C2041); } .ds-btn:active { transform: scale(.97); } .ds-btn:focus-visible { outline: 3px solid var(--ink, #2E2032); outline-offset: 3px; }"
+    },
+    {
+      "name": "WhatsApp Button",
+      "kind": "button",
+      "refersTo": "button-whatsapp",
+      "description": "Green pill for every booking or contact action; the glyph tilts toward the action on hover.",
+      "html": "<a class=\"ds-btn-wa\" href=\"#\"><svg viewBox=\"0 0 256 256\" width=\"22\" height=\"22\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M152.58,145.23l23,11.48A24,24,0,0,1,152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155ZM232,128A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-40,24a8,8,0,0,0-4.42-7.16l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88A40,40,0,0,0,192,152Z\"/></svg>Conversar pelo WhatsApp</a>",
+      "css": ".ds-btn-wa { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; font-family: \"DM Sans\", Arial, sans-serif; font-size: 17px; font-weight: 600; text-decoration: none; cursor: pointer; background: #15803D; color: #FFFFFF; border: 2px solid #15803D; border-radius: 999px; transition: background-color .15s ease, border-color .15s ease, transform .12s ease-out; } .ds-btn-wa svg { transition: transform .28s cubic-bezier(.16, 1, .3, 1); } .ds-btn-wa:hover { background: #116B33; border-color: #116B33; } .ds-btn-wa:hover svg { transform: rotate(-12deg) scale(1.1); } .ds-btn-wa:active { transform: scale(.97); } .ds-btn-wa:focus-visible { outline: 3px solid var(--ink, #2E2032); outline-offset: 3px; }"
+    },
+    {
+      "name": "Booking Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Labelled field of the booking form: lavender fill that turns white on focus.",
+      "html": "<label class=\"ds-field\">Nome do pet <span class=\"ds-field__opt\">(opcional)</span><input type=\"text\" placeholder=\"Ex.: Thor\"></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; max-width: 320px; font-family: \"DM Sans\", Arial, sans-serif; font-size: .9rem; font-weight: 600; color: #2E2032; } .ds-field__opt { font-weight: 400; color: #6E6272; } .ds-field input { font-family: \"DM Sans\", Arial, sans-serif; font-size: 16px; font-weight: 400; color: #2E2032; min-height: 48px; padding: 0 12px; background: #EEE9F2; border: 1px solid #8F8194; border-radius: 10px; } .ds-field input:focus-visible { outline: 3px solid #4C2A52; outline-offset: 1px; background: #FFFFFF; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "header",
+      "description": "Plum bar: lilac links whose underline grows in from the left, a lilac blog pill and the PT/EN switch.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Serviços</a><a href=\"#\" aria-current=\"true\">Como funciona</a><a href=\"#\">Sobre</a><a class=\"ds-nav__blog\" href=\"#\">Blog</a><span class=\"ds-lang\"><a href=\"#\" aria-current=\"page\">PT</a><a href=\"#\">EN</a></span></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 24px; padding: 16px 24px; background: #4C2A52; font-family: \"DM Sans\", Arial, sans-serif; box-shadow: 0 6px 24px rgba(46, 32, 50, .22); } .ds-nav > a:not(.ds-nav__blog) { color: #E2D2E8; text-decoration: none; font-size: .92rem; font-weight: 500; padding: 8px 0; background: linear-gradient(currentColor, currentColor) 0 calc(100% - 3px) / 0 2px no-repeat; transition: color .15s ease, background-size .32s cubic-bezier(.16, 1, .3, 1); } .ds-nav > a:not(.ds-nav__blog):hover, .ds-nav > a[aria-current] { color: #FFFFFF; background-size: 100% 2px; } .ds-nav__blog { padding: 6px 16px; border-radius: 999px; background: #E2D2E8; color: #3C2041; font-size: .92rem; font-weight: 600; text-decoration: none; transition: background-color .15s ease; } .ds-nav__blog:hover { background: #FFFFFF; } .ds-lang { display: flex; margin-left: auto; padding: 3px; border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px; } .ds-lang a { padding: 5px 11px; border-radius: 999px; font-size: .8rem; font-weight: 600; letter-spacing: .03em; color: #E2D2E8; text-decoration: none; } .ds-lang a[aria-current] { background: #FFFFFF; color: #4C2A52; } .ds-nav a:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }"
+    },
+    {
+      "name": "Conditions Index Row",
+      "kind": "custom",
+      "refersTo": "title-index",
+      "description": "One row per area of care on a hairline; a plum line draws across on hover, the icon tilts, the name slides.",
+      "html": "<div class=\"ds-cond\"><svg viewBox=\"0 0 256 256\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M231.67,60.89a35.82,35.82,0,0,0-23.82-12.74,36,36,0,1,0-66.37,22.92.25.25,0,0,1,0,.08L71.17,141.51s0,0-.1,0a36,36,0,1,0-22.92,66.37,36,36,0,1,0,66.37-22.92.54.54,0,0,1,0-.08l70.35-70.36s0,0,.1,0a36,36,0,0,0,46.74-53.63ZM219.1,97.16a20,20,0,0,1-25.67,3.8,16,16,0,0,0-19.88,2.19l-70.4,70.4A16,16,0,0,0,101,193.43a20,20,0,1,1-36.75,7.5,8,8,0,0,0-7.91-9.24,8.5,8.5,0,0,0-1.23.1A20,20,0,1,1,62.57,155a16,16,0,0,0,19.88-2.19l70.4-70.4A16,16,0,0,0,155,62.57a20,20,0,1,1,36.75-7.5,8,8,0,0,0,9.14,9.14,20,20,0,0,1,18.17,33Z\"/></svg><h3>Ortopedia</h3><p>Controle e manutenção em casos de artrose, displasia de quadril e de cotovelo, luxação de patela.</p></div>",
+      "css": ".ds-cond { position: relative; display: grid; grid-template-columns: 48px minmax(0, 14rem) minmax(0, 1fr); column-gap: 32px; align-items: center; padding: 32px 0; border-top: 2px solid #4C2A52; border-bottom: 1px solid #DAD0E0; color: #4C2A52; } .ds-cond::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: #4C2A52; transform: scaleX(0); transform-origin: left; transition: transform .5s cubic-bezier(.16, 1, .3, 1); } .ds-cond svg, .ds-cond h3 { transition: transform .4s cubic-bezier(.16, 1, .3, 1); } .ds-cond h3 { margin: 0; font-family: \"Lora\", Georgia, serif; font-weight: 600; font-size: 2.1rem; line-height: 1; letter-spacing: -.015em; color: #4C2A52; } .ds-cond p { margin: 0; font-family: \"DM Sans\", Arial, sans-serif; font-size: 1.05rem; line-height: 1.6; color: #2E2032; } .ds-cond:hover::after { transform: scaleX(1); } .ds-cond:hover svg { transform: rotate(-8deg) scale(1.08); } .ds-cond:hover h3 { transform: translateX(10px); }"
+    },
+    {
+      "name": "Leaf Photo with Ring",
+      "kind": "custom",
+      "refersTo": "rating-pill",
+      "description": "The Embrace: leaf-shaped photo, plum ring offset 10px that opens on load, white rating pill in the corner. Lilac stands in for the photograph.",
+      "html": "<figure class=\"ds-leaf\"><div class=\"ds-leaf__photo\" role=\"img\" aria-label=\"Foto da Julia com paciente\"></div><a class=\"ds-leaf__rating\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.53L12 17.5l-5.87 3.07 1.12-6.53L2.5 9.41l6.56-.95z\"/></svg><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.53L12 17.5l-5.87 3.07 1.12-6.53L2.5 9.41l6.56-.95z\"/></svg><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.53L12 17.5l-5.87 3.07 1.12-6.53L2.5 9.41l6.56-.95z\"/></svg><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.53L12 17.5l-5.87 3.07 1.12-6.53L2.5 9.41l6.56-.95z\"/></svg><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.53L12 17.5l-5.87 3.07 1.12-6.53L2.5 9.41l6.56-.95z\"/></svg><strong>5,0</strong> no Google</a></figure>",
+      "css": "@keyframes ds-ring-open { from { outline-color: transparent; outline-offset: 0; } } .ds-leaf { position: relative; width: 280px; margin: 12px; } .ds-leaf__photo { aspect-ratio: 4 / 5; background: #E2D2E8; border-radius: 34% 18px 34% 18px / 26% 18px 26% 18px; outline: 2px solid #4C2A52; outline-offset: 10px; animation: ds-ring-open .8s cubic-bezier(.16, 1, .3, 1) .2s backwards; } .ds-leaf__rating { position: absolute; right: 24px; top: 24px; display: inline-flex; align-items: center; gap: 4px; min-height: 48px; padding: 0 16px 0 12px; background: #FFFFFF; color: #2E2032; border-radius: 999px; font-family: \"DM Sans\", Arial, sans-serif; font-size: .9rem; font-weight: 600; text-decoration: none; box-shadow: 0 8px 24px rgba(46, 32, 50, .28); } .ds-leaf__rating svg { color: #F5B400; } .ds-leaf__rating strong { margin-left: 4px; font-family: \"Lora\", Georgia, serif; font-size: 1.45rem; line-height: 1; color: #4C2A52; } .ds-leaf__rating:hover strong { text-decoration: underline; } .ds-leaf__rating:focus-visible { outline: 3px solid var(--ink, #2E2032); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-leaf__photo { animation: none; } }"
+    },
+    {
+      "name": "Review Card",
+      "kind": "card",
+      "refersTo": "card-testimonial",
+      "description": "White card with a Lora quote; lifts and gains a soft ink shadow on hover.",
+      "html": "<figure class=\"ds-review\"><blockquote>Com seu atendimento humanizado e excelência profissional, ela devolveu os movimentos e a alegria de viver do Charlie.</blockquote><figcaption>Avaliação no Google</figcaption></figure>",
+      "css": ".ds-review { display: flex; flex-direction: column; gap: 16px; max-width: 340px; margin: 0; padding: 24px; background: #FFFFFF; border: 1px solid #DAD0E0; border-radius: 14px; box-shadow: 0 14px 32px rgba(46, 32, 50, 0); transition: transform .4s cubic-bezier(.16, 1, .3, 1), box-shadow .4s ease, border-color .3s ease; } .ds-review blockquote { margin: 0; font-family: \"Lora\", Georgia, serif; font-size: 1.3rem; line-height: 1.35; color: #2E2032; } .ds-review figcaption { font-family: \"DM Sans\", Arial, sans-serif; font-size: .85rem; color: #6E6272; } .ds-review:hover { transform: translateY(-4px) scale(1.02); border-color: #E2D2E8; box-shadow: 0 14px 32px rgba(46, 32, 50, .14); }"
+    },
+    {
+      "name": "Promise Card",
+      "kind": "card",
+      "refersTo": "card-promise",
+      "description": "Lilac card on the plum band with leaf-sibling corners and a lilac ring, closed by her signature.",
+      "html": "<div class=\"ds-band\"><div class=\"ds-promise\"><h3>Cada caso é um caso.</h3><p>Cada paciente tem a sua história, o seu ritmo e o seu plano.</p><span class=\"ds-promise__sig\">M.V. Julia Gross</span></div></div>",
+      "css": ".ds-band { padding: 48px 32px; background: #4C2A52; } .ds-promise { display: grid; gap: 16px; max-width: 40rem; margin: 0 auto; padding: 48px 64px; background: #E2D2E8; color: #2E2032; border-radius: 120px 18px 120px 18px; outline: 2px solid #E2D2E8; outline-offset: 10px; } .ds-promise h3 { margin: 0; font-family: \"Lora\", Georgia, serif; font-weight: 600; font-size: 2.4rem; line-height: 1.05; color: #4C2A52; } .ds-promise p { margin: 0; font-family: \"DM Sans\", Arial, sans-serif; font-size: 1.15rem; line-height: 1.6; } .ds-promise__sig { margin-top: 16px; font-family: \"Lora\", Georgia, serif; font-weight: 700; font-size: 1.45rem; color: #4C2A52; }"
+    },
+    {
+      "name": "Message Preview Bubble",
+      "kind": "custom",
+      "refersTo": "chat-bubble",
+      "description": "Live WhatsApp message preview in the booking form; the line being typed shows a blinking plum caret.",
+      "html": "<p class=\"ds-bubble\"><span>Olá! Vim pelo site.</span><span class=\"ds-bubble__typing\">Meu pet se chama Thor</span></p>",
+      "css": "@keyframes ds-caret { 50% { opacity: 0; } } .ds-bubble { max-width: 320px; margin: 0 0 0 auto; padding: 12px 16px; background: #E2D2E8; color: #2E2032; border-radius: 18px 18px 4px 18px; font-family: \"DM Sans\", Arial, sans-serif; font-size: .95rem; line-height: 1.45; } .ds-bubble span { display: block; } .ds-bubble__typing::after { content: ''; display: inline-block; width: 2px; height: 1.1em; margin-left: 2px; vertical-align: -.2em; background: #4C2A52; animation: ds-caret 1s steps(1) infinite; } @media (prefers-reduced-motion: reduce) { .ds-bubble__typing::after { animation: none; } }"
+    },
+    {
+      "name": "Signature",
+      "kind": "custom",
+      "refersTo": "signature-name",
+      "description": "The brand or her name over an italic title line, the way she signs her cards: Lora bold over Lora italic.",
+      "html": "<span class=\"ds-sig\"><span class=\"ds-sig__name\">M.V. Julia Gross</span><span class=\"ds-sig__title\">Fisioterapia Veterinária · CRMV/SC 12253</span></span>",
+      "css": ".ds-sig { display: inline-flex; flex-direction: column; line-height: 1.15; font-family: \"Lora\", Georgia, serif; } .ds-sig__name { font-weight: 700; font-size: 1.45rem; color: #4C2A52; } .ds-sig__title { font-style: italic; font-weight: 600; font-size: .98rem; color: #6E6272; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Embrace",
+    "overview": "The site is built around one gesture: a plum ring that opens around Julia with a patient in her arms, the way her care surrounds a pet at home. That ring, drawn as an outline offset from a soft leaf-shaped photo, is the system's signature. It appears at the hero, around the cut-out photos in About, and once more around the promise card at the end of How it works. Everything else stays quiet so those moments can hold.\n\nThe mood is warm and serene. Lavender paper, plum ink, a serif that reads like her own signature, and real photos of her at work. Clinical credibility comes from structure, not coldness: services read as a typographic index on hairline rules, credentials as a ruled list, the visit as numbered italic steps. Density is calm and generous (96px between sections, 17px body at 1.6 line height), closer to a well-set letter than a clinic brochure.\n\nColor works in bands rather than effects. Lavender is the ground, white marks the reference sections, plum holds the in-home visit and the closing call, and a near-black ink closes the page. A sparse paw watermark tiles behind the hero and the coloured bands at 5 to 9 percent. Motion has one authored moment (the ring opening) and a small hover vocabulary; everything is visible without it.\n\nThis DESIGN.md covers the website. The WhatsApp cards share the palette but use their own type pairing (Inter and Crimson Text) and are governed by `identity/README.md`.",
+    "keyCharacteristics": [
+      "Plum and lavender, with WhatsApp green reserved for booking actions",
+      "Lora for her voice (headings, name, numerals, quotes, neighborhoods), DM Sans for everything functional",
+      "Leaf-shaped photos with an offset plum ring, kept for a few moments only",
+      "Lists as hairline rows under a 2px plum rule, not grids of cards",
+      "Flat colour bands; shadows only on things that float",
+      "Real photographs of Julia and her patients, never illustration or stock"
+    ],
+    "rules": [
+      {
+        "name": "The Green Means WhatsApp Rule",
+        "body": "Green appears only on controls that open WhatsApp or book a visit. It is never decoration, never a success state, never an icon tint elsewhere.",
+        "section": "colors"
+      },
+      {
+        "name": "The Star Is Only for Stars Rule",
+        "body": "Gold is used for the Google rating stars and nowhere else.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Reads, Plum Speaks Rule",
+        "body": "Running text is Ink; Plum carries headings, links, icons and structure. Plum is never the colour of a paragraph on a light ground.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signature Rule",
+        "body": "Lora is her voice: headings, her name, numerals, quotes, neighborhood names. DM Sans does the work: body, menu, buttons, forms, labels. A heading is never set in DM Sans and a button is never set in Lora.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Uppercase Rule",
+        "body": "Uppercase with wide tracking is reserved for the hero kicker. Everything else is sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Only Floating Things Rule",
+        "body": "Static cards and sections never carry a shadow. If it does not overlap other content or respond to a pointer, it is flat.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Embrace Rule",
+        "body": "The leaf with its offset ring belongs to the hero, the About cut-outs and the promise card. Any other photo gets 24px corners; a ring appears elsewhere only as a hover response.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** set running text in Ink (#2E2032) and reserve Plum (#4C2A52) for headings, links, icons, rules and focus.",
+      "**Do** make every booking or contact action a green WhatsApp pill, at least 48px tall (56px in the booking form).",
+      "**Do** present services, steps, credentials, FAQ and neighborhoods as rows on 1px Line hairlines under a 2px plum rule.",
+      "**Do** use real photographs of Julia with patients, 4:5, with 24px corners.",
+      "**Do** keep a visible focus ring everywhere: 3px outline offset 3px, plum on light grounds, white on plum and ink.",
+      "**Do** keep touch targets at 44px or more, extending small links with an invisible hit area when needed.",
+      "**Do** put hover motion behind `(hover: hover)` and `prefers-reduced-motion: no-preference`, using `cubic-bezier(.16, 1, .3, 1)`.",
+      "**Do** draw icons from the Phosphor sprite, regular weight, one colour via `currentColor`."
+    ],
+    "donts": [
+      "**Don't** add badges, ornaments, decorative gradients or emoji; nothing that reads as AI-generated.",
+      "**Don't** use cream backgrounds or generic blue and green palettes.",
+      "**Don't** use green on anything that does not open WhatsApp, or gold on anything but the rating stars.",
+      "**Don't** use the leaf shape or the offset ring outside the hero, the About cut-outs and the promise card.",
+      "**Don't** set headings in DM Sans or buttons in Lora, and don't bring the cards' Inter and Crimson Text onto the site.",
+      "**Don't** put shadows on static cards or sections.",
+      "**Don't** add uppercase labels beyond the hero kicker."
+    ]
+  }
+}
