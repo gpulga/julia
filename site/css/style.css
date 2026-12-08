@@ -224,10 +224,6 @@ p { margin: 0; text-wrap: pretty; }
 .stack > .btn { align-self: flex-start; }
 
 /* Conditions: a typographic index, one row per area of care */
-/* Services: the veterinary medicine symbol, in plum at low strength, centered behind the list */
-.section--crest { isolation: isolate; }
-.section--crest .conditions { position: relative; }
-.section--crest .conditions::before { content: ""; position: absolute; z-index: -1; top: 50%; left: 50%; width: min(560px, 92%); aspect-ratio: 1; transform: translate(-50%, -50%); background: url("../img/vet-symbol.png") center / contain no-repeat; opacity: .07; pointer-events: none; }
 .conditions { border-top: 2px solid var(--plum); }
 .condition {
   display: grid; grid-template-columns: 48px minmax(0, 23rem) minmax(0, 1fr); column-gap: var(--space-6); align-items: center;
@@ -301,6 +297,9 @@ p { margin: 0; text-wrap: pretty; }
 /* Sign-off in the About section */
 .sign-off { margin-top: var(--space-3); }
 .sign-off .signature__title { font-size: 1rem; }
+/* The veterinary medicine symbol beside the signature, like the seal on a vet's stamp */
+.signature.sign-off { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: center; column-gap: var(--space-3); }
+.sign-off__seal { grid-row: 1 / span 2; width: 52px; height: 52px; }
 
 /* Area */
 .area-intro { display: flex; align-items: center; gap: var(--space-3); }
