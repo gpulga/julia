@@ -1,5 +1,7 @@
 # Fisio Vet Floripa
 
+I built this for my fiancée's veterinary physiotherapy practice: in-home rehab for dogs and cats in Florianópolis, Brazil. Website, brand assets and local search, in Portuguese and English.
+
 **Live:** https://gpulga.github.io/julia/
 
 <p>
