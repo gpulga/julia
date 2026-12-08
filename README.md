@@ -1,7 +1,5 @@
 # Fisio Vet Floripa
 
-Website and brand system for an in-home veterinary physiotherapy practice in Florianópolis, Brazil. It is a static, bilingual site built to be found: by people searching Google, and by AI assistants that answer local questions.
-
 **Live:** https://gpulga.github.io/julia/
 
 ![Landing page: hero with booking form and Google rating](docs/screenshots/landing.jpg)
