@@ -1,5 +1,5 @@
 """
-Generates the WhatsApp marketing cards for Dra. Julia Gross ("Plum and lavender" identity).
+Generates the WhatsApp marketing cards for M.V. Julia Gross ("Plum and lavender" identity).
 
 Usage:
     pip install pillow qrcode numpy
@@ -21,8 +21,8 @@ HERE = Path(__file__).resolve().parent
 OUTPUT_DIR = HERE / "output"
 
 # ---------------------------------------------------------------- data
-NAME = "Dra. Julia Gross"
-CREDENTIAL = "Médica Veterinária  ·  CRMV/SC 12253"
+NAME = "M.V. Julia Gross"
+CREDENTIAL = "Fisioterapia Veterinária  ·  CRMV/SC 12253"
 PHONE = "(48) 99210-6721"
 REGION = "Região de Florianópolis / Sul da Ilha"
 GOOGLE_URL = "https://maps.app.goo.gl/WXrHWiCMvnmarcji8"
