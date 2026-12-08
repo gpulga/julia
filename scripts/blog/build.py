@@ -160,7 +160,7 @@ def footer(p, message):
   </div>
   <nav class="wrap site-footer__nav" aria-label="Rodapé"><a href="{p}#servicos">Serviços</a><a href="{p}#como-funciona">Como funciona</a><a href="{p}#sobre">Sobre</a><a href="{p}#regiao">Região</a><a href="{p}#duvidas">Dúvidas</a><a href="{p}blog/">Blog</a></nav>
   <div class="wrap site-footer__legal">
-    <p>© 2026 M.V. Julia Gross. Todos os direitos reservados. · <a href="{p}privacidade/">Política de privacidade</a></p>
+    <p>© 2026 M.V. Julia Gross. Todos os direitos reservados. · <a href="{p}privacidade/">Política de privacidade</a> · <a href="{p}termos/">Termos de uso</a></p>
     <p><a href="{wa_link(GREETING)}" rel="noopener" target="_blank">WhatsApp (48) 99210-6721<span class="visually-hidden"> (abre em nova aba)</span></a> · Florianópolis, SC</p>
   </div>
 </footer>
