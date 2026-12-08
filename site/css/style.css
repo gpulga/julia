@@ -436,8 +436,8 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 .cta :focus-visible { outline-color: var(--white); }
 
 /* Top strip: contact line above the header, in the palette's lightest tone */
-.topbar { background: var(--lilac); color: var(--plum-deep); font-size: .85rem; font-weight: 500; }
-.topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 40px; }
+.topbar { padding-block: var(--space-1); background: var(--lilac); color: var(--plum-deep); font-size: .85rem; font-weight: 500; }
+.topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 32px; }
 .topbar__info { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-6); list-style: none; margin: 0; padding: 0; }
 .topbar__info li, .topbar__info a { display: inline-flex; align-items: center; gap: var(--space-2); }
 .topbar a { color: inherit; text-decoration: none; }
