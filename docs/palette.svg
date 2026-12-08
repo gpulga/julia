@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="120" viewBox="0 0 1080 120" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="120" height="120" fill="#4C2A52"/>
+<text x="12" y="86" font-size="14" font-weight="600" fill="#FFFFFF">Plum</text>
+<text x="12" y="106" font-size="12" fill="#FFFFFF" opacity=".85">#4C2A52</text>
+<rect x="120" y="0" width="120" height="120" fill="#3C2041"/>
+<text x="132" y="86" font-size="14" font-weight="600" fill="#FFFFFF">Plum deep</text>
+<text x="132" y="106" font-size="12" fill="#FFFFFF" opacity=".85">#3C2041</text>
+<rect x="240" y="0" width="120" height="120" fill="#2E2032"/>
+<text x="252" y="86" font-size="14" font-weight="600" fill="#FFFFFF">Ink</text>
+<text x="252" y="106" font-size="12" fill="#FFFFFF" opacity=".85">#2E2032</text>
+<rect x="360" y="0" width="120" height="120" fill="#E2D2E8"/>
+<text x="372" y="86" font-size="14" font-weight="600" fill="#3C2041">Lilac</text>
+<text x="372" y="106" font-size="12" fill="#3C2041" opacity=".85">#E2D2E8</text>
+<rect x="480" y="0" width="120" height="120" fill="#EEE9F2"/>
+<text x="492" y="86" font-size="14" font-weight="600" fill="#3C2041">Lavender</text>
+<text x="492" y="106" font-size="12" fill="#3C2041" opacity=".85">#EEE9F2</text>
+<rect x="600" y="0" width="120" height="120" fill="#DAD0E0"/>
+<text x="612" y="86" font-size="14" font-weight="600" fill="#3C2041">Line</text>
+<text x="612" y="106" font-size="12" fill="#3C2041" opacity=".85">#DAD0E0</text>
+<rect x="720" y="0" width="120" height="120" fill="#6E6272"/>
+<text x="732" y="86" font-size="14" font-weight="600" fill="#FFFFFF">Muted</text>
+<text x="732" y="106" font-size="12" fill="#FFFFFF" opacity=".85">#6E6272</text>
+<rect x="840" y="0" width="120" height="120" fill="#15803D"/>
+<text x="852" y="86" font-size="14" font-weight="600" fill="#FFFFFF">Action</text>
+<text x="852" y="106" font-size="12" fill="#FFFFFF" opacity=".85">#15803D</text>
+<rect x="960" y="0" width="120" height="120" fill="#F5B400"/>
+<text x="972" y="86" font-size="14" font-weight="600" fill="#3C2041">Star</text>
+<text x="972" y="106" font-size="12" fill="#3C2041" opacity=".85">#F5B400</text>
+</svg>
