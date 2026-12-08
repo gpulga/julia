@@ -126,7 +126,7 @@ def header(p, current):
 
 def cta(p, message):
     return f"""
-  <section class="section cta cta--text" aria-labelledby="contato-title">
+  <section class="section cta cta--text paws" aria-labelledby="contato-title">
     <div class="wrap">
       <div class="stack">
         <h2 id="contato-title">Vamos conversar sobre o seu pet?</h2>
