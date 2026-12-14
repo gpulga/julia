@@ -357,14 +357,15 @@ def status(p):
 # ================================================================ cards
 # crop boxes: (left, top, right, bottom) in original photo pixels
 
-LABRADOR_PHOTO = "assets/photos/main-labrador.png"
+# Julia with a black dog on the peanut ball, the site's hero photo since 13/12/2026 (Julia asked for it on the cards).
+PHOTO = "assets/photos/garden-peanut-ball-original.jpg"
 
 PIECES = {
     "promo": {
         "file": "promo",
-        "photo": LABRADOR_PHOTO,
-        "crop_square": (0, 295, 765, 622),
-        "crop_status": (0, 120, 765, 892),
+        "photo": PHOTO,
+        "crop_square": (0, 960, 3120, 2224),
+        "crop_status": (90, 800, 3030, 3740),
         "label": None,
         "title": ["Fisioterapia e Reabilitação", "para Cães e Gatos"],
         "subtitle": ["Atendimento a domicílio,", "personalizado e acolhedor"],
@@ -372,9 +373,9 @@ PIECES = {
     },
     "partnership": {
         "file": "partnership",
-        "photo": LABRADOR_PHOTO,
-        "crop_square": (0, 295, 765, 622),
-        "crop_status": (0, 120, 765, 892),
+        "photo": PHOTO,
+        "crop_square": (0, 960, 3120, 2224),
+        "crop_status": (90, 800, 3030, 3740),
         "label": "PARCERIA",
         "title": ["Fisioterapia e Reabilitação", "para Cães e Gatos"],
         "subtitle": ["Atendimento a domicílio", "para os seus clientes"],
