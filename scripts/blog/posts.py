@@ -23,7 +23,7 @@ POSTS = [
 ("h2", "Por que o atendimento é em casa"),
 ("p", "Sem transporte e sem sala de espera, o pet fica mais tranquilo, o que é especialmente importante para gatos, pets idosos e pacientes no pós-operatório. Em casa, também consigo avaliar o ambiente real do pet, como o piso, as escadas e os móveis, e adaptar os exercícios à rotina da família. Expliquei cada etapa em <a href=\"../atendimento-humanizado-fisioterapia-em-casa/\">como funciona a fisioterapia veterinária em casa</a>."),
 ("h2", "Bairros atendidos em Florianópolis"),
-("p", "Atendo no Sul da Ilha: Campeche, Novo Campeche, Rio Tavares, Morro das Pedras, Armação, Pântano do Sul, Ribeirão da Ilha, Tapera, Carianos e Costeira do Pirajubaé. Se você mora em outro bairro, me chame no WhatsApp para verificarmos a possibilidade de atendimento."),
+("p", "Atendo no Sul da Ilha (Campeche, Novo Campeche, Rio Tavares, Morro das Pedras, Armação, Pântano do Sul, Ribeirão da Ilha, Tapera, Carianos e Costeira do Pirajubaé), além de Lagoa da Conceição, Barra da Lagoa e Itacorubi. Se você mora em outro bairro, me chame no WhatsApp para verificarmos a possibilidade de atendimento."),
 ("h2", "Atendimento em português e em inglês"),
 ("p", "As consultas podem ser em português ou em inglês, o que facilita o atendimento de famílias estrangeiras que vivem em Florianópolis."),
 ("h2", "Formação"),
