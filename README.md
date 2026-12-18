@@ -1,6 +1,6 @@
 # Fisio Vet Floripa
 
-I built this for my fiancée's veterinary physiotherapy practice: in-home rehab for dogs and cats in Florianópolis, Brazil. Website, brand assets and local search, in Portuguese and English.
+I built this for my fiancée's veterinary physiotherapy practice: in-home rehab for dogs and cats in Florianópolis, Brazil.
 
 **Live:** https://fisiovetfloripa.com.br
 
@@ -11,14 +11,7 @@ I built this for my fiancée's veterinary physiotherapy practice: in-home rehab 
 
 ## Design
 
-A calm, clinical-but-warm look, built to read as a professional practice rather than a template.
-
 ![Palette](docs/palette.svg)
-
-- **Palette.** Plum and lavender carry the brand; plum surfaces anchor the header, the method section and the footer. WhatsApp green is the only color outside the palette, and it is used only for the action.
-- **Type.** Lora (serif) for headings and the signature, DM Sans for body, navigation, buttons and forms. Both are self-hosted variable fonts with metric-matched fallback faces (`size-adjust` and ascent/descent overrides measured with fontTools), so text does not shift while the fonts load.
-- **Details.** Leaf-shaped photo frames, background-removed photo cutouts, a faint paw-print watermark drawn with a CSS mask and tinted per surface, a paw cursor on mouse devices, and illustrated blog covers derived from the practice's own photos.
-- **Responsive.** One header row on every desktop width, a scrollable section menu on phones, and a floating WhatsApp button that carries its label at first, shrinks to an icon and steps aside when another WhatsApp button is on screen.
 
 ## Engineering
 
