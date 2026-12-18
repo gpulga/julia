@@ -1,6 +1,6 @@
 # Fisio Vet Floripa
 
-I built this for my fiancée's veterinary physiotherapy practice: in-home rehab for dogs and cats in Florianópolis, Brazil.
+I built this for my fiancée's : in-home rehab for dogs and cats in Brazil.
 
 **Live:** https://fisiovetfloripa.com.br
 
