@@ -208,7 +208,7 @@
       },
       "signature-name": {
         "displayName": "Signature Name",
-        "purpose": "The brand or her name in the signature: header, footer, About, promise card."
+        "purpose": "The brand or her name in the signature: header, footer, promise card."
       },
       "signature-title": {
         "displayName": "Signature Title",
@@ -386,7 +386,7 @@
       "kind": "card",
       "refersTo": "card-promise",
       "description": "Lilac card on the plum band with leaf-sibling corners and a lilac ring, closed by her signature.",
-      "html": "<div class=\"ds-band\"><div class=\"ds-promise\"><h3>Cada caso é um caso.</h3><p>Cada paciente tem a sua história, o seu ritmo e o seu plano.</p><span class=\"ds-promise__sig\">M.V. Julia Gross</span></div></div>",
+      "html": "<div class=\"ds-band\"><div class=\"ds-promise\"><h3>Cada atendimento é único.</h3><p>Cada pet tem a sua história e evolui no seu tempo.</p><span class=\"ds-promise__sig\">M.V. Julia Gross</span></div></div>",
       "css": ".ds-band { padding: 48px 32px; background: #4C2A52; } .ds-promise { display: grid; gap: 16px; max-width: 40rem; margin: 0 auto; padding: 48px 64px; background: #E2D2E8; color: #2E2032; border-radius: 120px 18px 120px 18px; outline: 2px solid #E2D2E8; outline-offset: 10px; } .ds-promise h3 { margin: 0; font-family: \"Lora\", Georgia, serif; font-weight: 600; font-size: 2.4rem; line-height: 1.05; color: #4C2A52; } .ds-promise p { margin: 0; font-family: \"DM Sans\", Arial, sans-serif; font-size: 1.15rem; line-height: 1.6; } .ds-promise__sig { margin-top: 16px; font-family: \"Lora\", Georgia, serif; font-weight: 700; font-size: 1.45rem; color: #4C2A52; }"
     },
     {

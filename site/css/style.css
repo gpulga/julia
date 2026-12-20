@@ -327,14 +327,9 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 
 /* About me */
 .stack h3 { margin-top: var(--space-4); }
-/* About: text column + graduation photo */
-.about { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-5) var(--space-9); align-items: start; }
+/* About: credentials + graduation photo */
+.about { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-5) var(--space-9); align-items: center; }
 .about__title { grid-column: 1 / -1; }
-.about__text > * + * { margin-top: var(--space-4); }
-.about__text h3 { margin-top: var(--space-7); }
-.about__text h2 + h3 { margin-top: var(--space-5); }
-.about__text p { max-width: 36em; }
-.about .signature { padding-top: var(--space-3); }
 .about__photos { position: sticky; top: 120px; display: flex; flex-direction: column; align-items: flex-end; padding: 12px 12px 0 0; }
 .about__photos img { aspect-ratio: auto; object-fit: fill; background: var(--lilac); border-radius: var(--leaf); outline: 2px solid var(--plum); outline-offset: 10px; }
 .about__main { width: 88%; }
@@ -347,13 +342,6 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 .vets h3 { grid-row: span 2; margin: 0; font-size: 1.6rem; line-height: 1.15; color: var(--white); }
 .vets p { margin: 0; }
 .vets a { justify-self: start; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 4px; }
-
-/* Sign-off in the About section */
-.sign-off { margin-top: var(--space-3); }
-.sign-off .signature__title { font-size: 1rem; }
-/* The veterinary medicine symbol beside the signature, like the seal on a vet's stamp */
-.signature.sign-off { display: grid; grid-template-columns: auto auto; justify-content: start; align-items: center; column-gap: var(--space-3); }
-.sign-off__seal { grid-row: 1 / span 2; width: 52px; height: 52px; }
 
 /* Area */
 .area-intro { display: flex; align-items: center; gap: var(--space-3); }
