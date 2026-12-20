@@ -133,7 +133,6 @@ def cta(p, message):
         <p>Me conte o que está acontecendo. Respondo pelo WhatsApp e combinamos a primeira avaliação na sua casa.</p>
         <div class="cta__action">
           <a class="btn btn--whatsapp" href="{wa_link(message)}" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>Conversar pelo WhatsApp<span class="visually-hidden"> (abre em nova aba)</span></a>
-          <p class="cta__number">WhatsApp (48) 99210-6721</p>
         </div>
       </div>
     </div>

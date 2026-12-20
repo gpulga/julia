@@ -436,7 +436,6 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 }
 .cta .wrap { position: relative; }
 .cta .split { align-items: center; }
-.cta__number { font-size: .95rem; }
 .cta--text .stack { max-width: 40rem; }
 .cta--text .stack { max-width: 40rem; }
 .cta h2 { color: var(--white); }
