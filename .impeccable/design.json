@@ -263,11 +263,6 @@
         "name": "hover-lift",
         "value": "0 14px 32px rgba(46, 32, 50, .14)",
         "purpose": "Review card on hover, with a 4px rise."
-      },
-      {
-        "name": "photo-matte",
-        "value": "0 0 0 10px #FFFFFF",
-        "purpose": "White matte separating the overlapping About photo from the one behind it."
       }
     ],
     "motion": [
@@ -455,7 +450,7 @@
       },
       {
         "name": "The One Embrace Rule",
-        "body": "The leaf with its offset ring belongs to the hero, the About cut-outs and the promise card. Any other photo gets 24px corners; a ring appears elsewhere only as a hover response.",
+        "body": "The leaf with its offset ring belongs to the hero, the About cut-out and the promise card. Any other photo gets 24px corners; a ring appears elsewhere only as a hover response.",
         "section": "shapes"
       }
     ],
@@ -473,7 +468,7 @@
       "**Don't** add badges, ornaments, decorative gradients or emoji; nothing that reads as AI-generated.",
       "**Don't** use cream backgrounds or generic blue and green palettes.",
       "**Don't** use green on anything that does not open WhatsApp, or gold on anything but the rating stars.",
-      "**Don't** use the leaf shape or the offset ring outside the hero, the About cut-outs and the promise card.",
+      "**Don't** use the leaf shape or the offset ring outside the hero, the About cut-out and the promise card.",
       "**Don't** set headings in DM Sans or buttons in Lora, and don't bring the cards' Inter and Crimson Text onto the site.",
       "**Don't** put shadows on static cards or sections.",
       "**Don't** add uppercase labels beyond the hero kicker."

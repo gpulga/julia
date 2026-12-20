@@ -222,7 +222,7 @@ Rules:
 - The Signature Rule. Lora is her voice: headings, her name, numerals, quotes, neighborhood names.
 - The One Uppercase Rule. Uppercase with wide tracking is reserved for the hero kicker.
 - The Only Floating Things Rule. Static cards and sections never carry a shadow.
-- The One Embrace Rule. The leaf with its offset ring belongs to the hero, the About cut-outs and the promise card.
+- The One Embrace Rule. The leaf with its offset ring belongs to the hero, the About cut-out and the promise card.
 Elevation:
 - Header lift: 0 6px 24px rgba(46, 32, 50, .22)
 - Floating pill: 0 8px 24px rgba(46, 32, 50, .28)
@@ -232,7 +232,7 @@ Don't:
 - Don't add badges, ornaments, decorative gradients or emoji; nothing that reads as AI-generated.
 - Don't use cream backgrounds or generic blue and green palettes.
 - Don't use green on anything that does not open WhatsApp, or gold on anything but the rating stars.
-- Don't use the leaf shape or the offset ring outside the hero, the About cut-outs and the promise card.
+- Don't use the leaf shape or the offset ring outside the hero, the About cut-out and the promise card.
 - Don't set headings in DM Sans or buttons in Lora, and don't bring the cards' Inter and Crimson Text onto the site.
 - Don't put shadows on static cards or sections.
 - Don't add uppercase labels beyond the hero kicker.

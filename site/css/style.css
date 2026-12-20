@@ -327,20 +327,17 @@ li, blockquote, figcaption, summary { text-wrap: pretty; }
 
 /* About me */
 .stack h3 { margin-top: var(--space-4); }
-/* About: text column + overlapping photo pair; the jump photo floats into the text along a soft matte */
+/* About: text column + graduation photo */
 .about { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-5) var(--space-9); align-items: start; }
 .about__title { grid-column: 1 / -1; }
 .about__text > * + * { margin-top: var(--space-4); }
 .about__text h3 { margin-top: var(--space-7); }
 .about__text h2 + h3 { margin-top: var(--space-5); }
 .about__text p { max-width: 36em; }
-.about__jump { float: left; width: min(26%, 160px); height: auto; margin: var(--space-1) var(--space-5) var(--space-2) 0; }
-.about .signature { clear: left; padding-top: var(--space-3); }
+.about .signature { padding-top: var(--space-3); }
 .about__photos { position: sticky; top: 120px; display: flex; flex-direction: column; align-items: flex-end; padding: 12px 12px 0 0; }
 .about__photos img { aspect-ratio: auto; object-fit: fill; background: var(--lilac); border-radius: var(--leaf); outline: 2px solid var(--plum); outline-offset: 10px; }
 .about__main { width: 88%; }
-.about__run { width: 46%; align-self: flex-start; margin-top: -24%; position: relative; }
-.about__run img { box-shadow: 0 0 0 10px var(--white); }
 .credentials { list-style: none; margin: var(--space-5) 0 0; padding: 0; border-top: 1px solid var(--line); max-width: 36em; }
 .credentials li { padding: var(--space-3) 0; border-bottom: 1px solid var(--line); font-weight: 500; color: var(--ink); }
 .vets {
@@ -635,7 +632,6 @@ a { transition: text-decoration-thickness .2s ease, text-underline-offset .2s cu
   }
   .gallery img { scroll-snap-align: start; }
   .gallery img:nth-child(2) { margin-top: 0; }
-  .about__jump { width: 36%; }
   .brand img { height: 36px; }
   .whatsapp-float { right: 16px; bottom: 16px; width: 58px; height: 58px; }
 }
